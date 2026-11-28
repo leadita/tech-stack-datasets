@@ -1,5 +1,63 @@
 [
   {
+    "domain": "ellisonmallardcreek.com",
+    "title": "Apartments & Townhomes in Charlotte | Ellison Mallard Creek",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 95012,
+    "crawled_at": "2026-11-28T18:38:54.745167236Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "DAV",
+      "Follow Up Boss",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "K2F",
+      "MeetElise",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "QUIC",
+      "RealPage",
+      "SightMap",
+      "Silicon Valley Web Hosting",
+      "UTF-8",
+      "University or College",
+      "Yelp Badge"
+    ]
+  },
+  {
+    "domain": "tailor.video",
+    "title": "Tailor — Every lead hears from you first, by name, on video",
+    "business_name": "Tailor",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 24992,
+    "crawled_at": "2026-11-28T07:00:35.355326617Z",
+    "technologies": [
+      "Astro",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "DAV",
+      "Follow Up Boss",
+      "KVH",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Tailwind CSS"
+    ]
+  },
+  {
     "domain": "theflatsatroseland.com",
     "title": "Home | The Flats at 3981 Roseland",
     "business_name": "",
@@ -101,28 +159,6 @@
       "UTF-8",
       "Wolfnet",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "gotailoredvideo.com",
-    "title": "Tailor — Every lead hears from you first, by name, on video",
-    "business_name": "Tailor",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 24992,
-    "crawled_at": "2026-11-27T04:15:29.066677714Z",
-    "technologies": [
-      "Astro",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "DAV",
-      "Follow Up Boss",
-      "KVH",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Tailwind CSS"
     ]
   },
   {
@@ -3753,6 +3789,26 @@
       "Underscores",
       "YouTube",
       "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "gotailorvideo.com",
+    "title": "Tailor — Every lead hears from you first, by name, on video",
+    "business_name": "Tailor",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 4992,
+    "crawled_at": "2026-09-05T13:29:47.977853911Z",
+    "technologies": [
+      "Astro",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "DAV",
+      "Follow Up Boss",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Tailwind CSS"
     ]
   },
   {
@@ -14112,44 +14168,6 @@
       "YouTube",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "ellisoncoolsprings.com",
-    "title": "Luxury Franklin TN Apartments | Ellison Cool Springs",
-    "business_name": "",
-    "country": "ZAF",
-    "seo_score": 77,
-    "tech_spend": 78512,
-    "crawled_at": "2026-04-09T13:32:20.022208279Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "DAV",
-      "Follow Up Boss",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Heroku",
-      "Instagram Follow Button",
-      "MeetElise",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Negate",
-      "QUIC",
-      "RealPage",
-      "SightMap",
-      "Silicon Valley Web Hosting",
-      "Subversion",
-      "UTF-8",
-      "University or College",
-      "Yelp Badge"
     ]
   }
 ]
