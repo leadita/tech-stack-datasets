@@ -1,5 +1,33 @@
 [
   {
+    "domain": "rwanetwork.com.au",
+    "title": "Rural Workforce Agency",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 128628,
+    "crawled_at": "2026-11-28T08:56:40.593076321Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Apache",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "IcoMoon",
+      "InitiativeS",
+      "Outreach Pro",
+      "QUIC",
+      "Salesforce Experience Cloud",
+      "UTF-8",
+      "University or College",
+      "Vector Internet Services"
+    ]
+  },
+  {
     "domain": "culturalartsalliance.com",
     "title": "CULTURAL ARTS ALLIANCE OF WALTON COUNTY",
     "business_name": "Cultural Arts Alliance of Walton County",
@@ -18684,38 +18712,6 @@
       "UTF-8",
       "Weglot",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "helpinghandshawaii.org",
-    "title": "Home - Helping Hands Hawaii",
-    "business_name": "Helping Hands Hawaii",
-    "country": "",
-    "seo_score": 82,
-    "tech_spend": 4627,
-    "crawled_at": "2026-08-21T13:53:19.21962648Z",
-    "technologies": [
-      "Adult Content",
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Elementor",
-      "EmbedPress",
-      "Fastly",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Hello Elementor",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Outreach Pro",
-      "PHP",
-      "Theme In WP",
-      "UTF-8",
-      "WP Rocket",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]
