@@ -1,5 +1,34 @@
 [
   {
+    "domain": "cityofcourtland.com",
+    "title": "Home | City of Courtland",
+    "business_name": "City of Courtland",
+    "country": "GBR",
+    "seo_score": 82,
+    "tech_spend": 3419,
+    "crawled_at": "2026-11-28T04:54:09.903702558Z",
+    "technologies": [
+      "Apache",
+      "ArvanCloud",
+      "Font Awesome",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Impact",
+      "Microdata for Google Shopping",
+      "PHP",
+      "QUIC",
+      "SiteW",
+      "Tailwind CSS",
+      "USPS",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "xinsilu2019.com",
     "title": "新思路移民入籍丨 线上办理助您成功丨专业效率 成功率高",
     "business_name": "",
@@ -19056,43 +19085,6 @@
       "UTF-8",
       "Unsplash",
       "eLand"
-    ]
-  },
-  {
-    "domain": "escapeesmailservice.com",
-    "title": "Escapees Mail Service - Home - escapeesmailservice.com",
-    "business_name": "",
-    "country": "PHL",
-    "seo_score": 77,
-    "tech_spend": 4397,
-    "crawled_at": "2026-05-19T04:35:20.01960353Z",
-    "technologies": [
-      "Alternate Protocol",
-      "App Store",
-      "Corporate Governance and Regulatory Compliance",
-      "Elementor",
-      "EmbedPress",
-      "Essential Addons for Elementor",
-      "Express",
-      "Fastly",
-      "Font Awesome",
-      "GZIP Module",
-      "Google My Business",
-      "Google Play",
-      "Hello Elementor",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Nginx",
-      "PHP",
-      "Perl",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Theme In WP",
-      "USPS",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]

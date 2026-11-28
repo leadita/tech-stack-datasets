@@ -5401,36 +5401,5 @@
       "hCaptcha",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "freshtowel.com",
-    "title": "Fresh Towel - High Quality Towels and Wipes",
-    "business_name": "Fresh Towel",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 40212,
-    "crawled_at": "2026-04-09T11:29:20.013876564Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Deliverr",
-      "Drift",
-      "Express",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "PageFly",
-      "Shopify",
-      "Shopify Collabs",
-      "Shopify Payments",
-      "Twitter Ads",
-      "UTF-8",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
   }
 ]
