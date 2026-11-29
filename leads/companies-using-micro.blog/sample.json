@@ -1,5 +1,24 @@
 [
   {
+    "domain": "readingourleaves.org",
+    "title": "Johnny Sagan aka Snowy Wilderness - Johnny Sagan aka Snowy Wilderness",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 60,
+    "tech_spend": 60,
+    "crawled_at": "2026-11-29T08:33:27.137924671Z",
+    "technologies": [
+      "Alternate Protocol",
+      "DAV",
+      "Express",
+      "Hugo",
+      "Micro.blog",
+      "Tailwind CSS",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "miscellanian.ca",
     "title": "A Mess of Miscellany - A Mess of Miscellany",
     "business_name": "",
@@ -7323,74 +7342,6 @@
       "Parcel",
       "Svelte",
       "Unsplash"
-    ]
-  },
-  {
-    "domain": "readingourleaves.org",
-    "title": "Johnny Sagan aka Snowy Wilderness - Johnny Sagan aka Snowy Wilderness",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 60,
-    "tech_spend": 60,
-    "crawled_at": "2026-04-09T18:32:20.013588281Z",
-    "technologies": [
-      "Alternate Protocol",
-      "DAV",
-      "Express",
-      "Hugo",
-      "Micro.blog",
-      "Tailwind CSS",
-      "UTF-8",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "reedandpickup.com",
-    "title": "The Reed and Pickup - The Reed and Pickup",
-    "business_name": "",
-    "country": "VEN",
-    "seo_score": 70,
-    "tech_spend": 21660,
-    "crawled_at": "2026-04-09T16:11:19.9925222Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Automattic",
-      "Band Camp",
-      "Camp",
-      "Cisco/Arrowpoint Content Service Switch",
-      "DAV",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Hugo",
-      "Micro.blog",
-      "Perl",
-      "QUIC",
-      "Say what",
-      "UTF-8",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "sameoldstory.co",
-    "title": "sameoldstory co",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 183,
-    "crawled_at": "2026-04-09T14:56:20.018585418Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cloudflare",
-      "Content Delivery Network",
-      "Digital Ocean Spaces",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Heroku",
-      "Micro.blog",
-      "Microdata for Google Shopping",
-      "UTF-8"
     ]
   }
 ]

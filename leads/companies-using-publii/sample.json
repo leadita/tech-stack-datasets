@@ -7860,21 +7860,5 @@
       "UTF-8",
       "WordPress SEO Structured Data Schema Plugin"
     ]
-  },
-  {
-    "domain": "sdanywhere.com",
-    "title": "sdAnywhere LLC",
-    "business_name": "sdAnywhere LLC",
-    "country": "",
-    "seo_score": 40,
-    "tech_spend": 49,
-    "crawled_at": "2026-04-09T17:32:19.988022999Z",
-    "technologies": [
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
   }
 ]
