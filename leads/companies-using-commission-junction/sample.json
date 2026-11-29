@@ -1,5 +1,31 @@
 [
   {
+    "domain": "bookitcj.com",
+    "title": "Book It CJ - We Get Your Voice Heard",
+    "business_name": "Book It CJ",
+    "country": "",
+    "seo_score": 82,
+    "tech_spend": 23312,
+    "crawled_at": "2026-11-29T05:09:15.014969656Z",
+    "technologies": [
+      "Cisco/Arrowpoint Content Service Switch",
+      "Commission Junction",
+      "GoDaddy",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Line2",
+      "Microdata for Google Shopping",
+      "PWA",
+      "Rumble Player",
+      "UTF-8",
+      "Wangsu",
+      "Website Tonight",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "comicbookworkersunited.co",
     "title": "COMIC BOOK WORKERS UNITED",
     "business_name": "Comics Book Workers Union",
@@ -11912,32 +11938,6 @@
       "YouTube",
       "hCaptcha",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "bookitcj.com",
-    "title": "Book It CJ - We Get Your Voice Heard",
-    "business_name": "Book It CJ",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 23552,
-    "crawled_at": "2026-04-09T17:06:08.455405886Z",
-    "technologies": [
-      "Cisco/Arrowpoint Content Service Switch",
-      "Commission Junction",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Line2",
-      "Microdata for Google Shopping",
-      "PWA",
-      "Rumble Player",
-      "UTF-8",
-      "Vimeo",
-      "Wangsu",
-      "Website Tonight",
-      "YouTube"
     ]
   }
 ]
