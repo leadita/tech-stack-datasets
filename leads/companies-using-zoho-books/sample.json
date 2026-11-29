@@ -1769,25 +1769,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "truvimcpa.com",
-    "title": "Business Valuation, Litigation Support, and Forensing Accountant | ALASKA | United States | TruVim",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": 264,
-    "crawled_at": "2026-04-09T16:50:19.984375167Z",
-    "technologies": [
-      "Alternate Protocol",
-      "DAV",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Twitter Ads",
-      "UTF-8",
-      "Zoho Books",
-      "Zoho SalesIQ",
-      "Zoho Sites"
-    ]
   }
 ]
