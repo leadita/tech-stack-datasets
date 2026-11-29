@@ -1,5 +1,30 @@
 [
   {
+    "domain": "praktika.co.jp",
+    "title": "株式会社プラクティカ",
+    "business_name": "",
+    "country": "",
+    "seo_score": 45,
+    "tech_spend": 30003,
+    "crawled_at": "2026-11-29T06:22:48.692719439Z",
+    "technologies": [
+      "AAPT",
+      "Content Delivery Network",
+      "DAV",
+      "Financial Services Guide",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "K2F",
+      "KVH",
+      "Netlify",
+      "PHP",
+      "SMC",
+      "Subversion",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "ramzy.tech",
     "title": "RamzyTech | Your Partner in Digital Solutions",
     "business_name": "RamzyTech",
@@ -11958,20 +11983,6 @@
       "UTF-8",
       "eLand",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "gb-t.ch",
-    "title": "gb&t Gebäudebestand & Technik GmbH - gb&t Gebäudebestand & Technik GmbH",
-    "business_name": "",
-    "country": "DEU",
-    "seo_score": 55,
-    "tech_spend": 15000,
-    "crawled_at": "2026-04-15T10:14:20.009608088Z",
-    "technologies": [
-      "Gridsome",
-      "SMC",
-      "Tailwind CSS"
     ]
   }
 ]
