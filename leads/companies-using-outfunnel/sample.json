@@ -7200,42 +7200,5 @@
       "UTF-8",
       "Vector Internet Services"
     ]
-  },
-  {
-    "domain": "revolutionoffice.com",
-    "title": "Revolution Office",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 1904,
-    "crawled_at": "2026-04-09T16:20:20.008014596Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Barchart",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Contact Form Plugin",
-      "DuracellTomi Google Tag Manager for WordPress",
-      "Elementor",
-      "EmbedPress",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Microsoft 365",
-      "MonsterInsights",
-      "Outfunnel",
-      "PHP",
-      "Tailwind CSS",
-      "Theme In WP",
-      "UTF-8",
-      "Vimeo",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
-    ]
   }
 ]
