@@ -1,5 +1,32 @@
 [
   {
+    "domain": "herriman.org",
+    "title": "Herriman City",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 21112,
+    "crawled_at": "2026-11-29T11:51:07.487521431Z",
+    "technologies": [
+      "Apache",
+      "Cognito Forms",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "NFOrce Internet",
+      "PWA",
+      "Pantheon",
+      "Smartsheet",
+      "Twitter Ads",
+      "UTF-8",
+      "Vista Cloud",
+      "WP Lightbox 2",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "rocketcenter.com",
     "title": "Home - U.S. Space & Rocket Center",
     "business_name": "U.S. Space & Rocket Center",
@@ -16759,35 +16786,6 @@
       "Wix Media",
       "Yelp Badge",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "herriman.org",
-    "title": "Herriman City",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 21602,
-    "crawled_at": "2026-04-09T19:48:03.902446669Z",
-    "technologies": [
-      "Apache",
-      "Cognito Forms",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "NFOrce Internet",
-      "PWA",
-      "Pagekit",
-      "Pantheon",
-      "Smartsheet",
-      "Twitter Ads",
-      "UTF-8",
-      "Vista Cloud",
-      "WP Lightbox 2",
-      "YouTube",
-      "accessiBe"
     ]
   }
 ]
