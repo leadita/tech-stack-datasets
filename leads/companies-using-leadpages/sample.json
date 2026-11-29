@@ -1,5 +1,36 @@
 [
   {
+    "domain": "elliottneff.net",
+    "title": "National Master Elliott Neff",
+    "business_name": "",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 925,
+    "crawled_at": "2026-11-29T11:00:13.850227998Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Aruba",
+      "Express",
+      "FormSubmit",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "LeadPages",
+      "Line2",
+      "Microdata for Google Shopping",
+      "Newsletter for Wordpress",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "Thank You",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "courtneybrein.com",
     "title": "Happy High Achiever | Career Coach",
     "business_name": "",
@@ -2341,40 +2372,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "elliottneff.com",
-    "title": "National Master Elliott Neff",
-    "business_name": "",
-    "country": "",
-    "seo_score": 55,
-    "tech_spend": 988,
-    "crawled_at": "2026-04-13T23:17:20.017425634Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Aruba",
-      "Express",
-      "FormSubmit",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "LeadPages",
-      "Line2",
-      "Microdata for Google Shopping",
-      "Newsletter for Wordpress",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Thank You",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube",
-      "eLand"
     ]
   },
   {
