@@ -1,5 +1,32 @@
 [
   {
+    "domain": "factpattern.ai",
+    "title": "Tranquility AI",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 32280,
+    "crawled_at": "2026-11-29T01:24:13.734422986Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Financial Services Guide",
+      "Framer Sites",
+      "Google",
+      "Google Analytics",
+      "Google Cloud CDN",
+      "Google Tag Manager",
+      "Gusto",
+      "Harbor",
+      "Instagram Follow Button",
+      "KVH",
+      "NFOrce Internet",
+      "Ntent",
+      "QUIC",
+      "Yandex Hosting",
+      "Zeald"
+    ]
+  },
+  {
     "domain": "manupandgo.org",
     "title": "Man Up",
     "business_name": "",
@@ -2141,34 +2168,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "timecopilot.ai",
-    "title": "Tranquility AI",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 32392,
-    "crawled_at": "2026-11-05T06:31:07.670901121Z",
-    "technologies": [
-      "1Password",
-      "Alternate Protocol",
-      "Financial Services Guide",
-      "Framer Sites",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Tag Manager",
-      "Gusto",
-      "Harbor",
-      "Instagram Follow Button",
-      "KVH",
-      "NFOrce Internet",
-      "Ntent",
-      "QUIC",
-      "Yandex Hosting",
-      "Zeald"
     ]
   },
   {
