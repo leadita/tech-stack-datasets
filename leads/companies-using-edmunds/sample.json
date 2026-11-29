@@ -1,5 +1,69 @@
 [
   {
+    "domain": "auto-records.com",
+    "title": "Auto-Records - Vehicle Check",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 7659,
+    "crawled_at": "2026-11-29T05:37:32.558662891Z",
+    "technologies": [
+      "Braintree",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "Coming Soon Page",
+      "DAV",
+      "Edmunds",
+      "Fireblade",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "IcoMoon",
+      "PWA",
+      "Thank You",
+      "UTF-8",
+      "Way"
+    ]
+  },
+  {
+    "domain": "rayedmunds.com",
+    "title": "Ray Edmunds - Voice Actor",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 55059,
+    "crawled_at": "2026-11-29T03:13:59.152499962Z",
+    "technologies": [
+      "Apache",
+      "Apture Linking Platform",
+      "Carrd",
+      "Edmunds",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "SMC",
+      "Twitter Ads",
+      "Vector Internet Services",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "safecarsearch.com",
+    "title": "Safecarsearch",
+    "business_name": "",
+    "country": "",
+    "seo_score": 30,
+    "tech_spend": "",
+    "crawled_at": "2026-11-28T18:55:49.613074931Z",
+    "technologies": [
+      "Edmunds",
+      "Nginx"
+    ]
+  },
+  {
     "domain": "anthrodesign.com",
     "title": "anthrodesign | a conversation about ethnographic methods",
     "business_name": "anthrodesign",
@@ -5271,68 +5335,6 @@
       "WordPress SEO Structured Data Schema Plugin",
       "YouTube",
       "eLand"
-    ]
-  },
-  {
-    "domain": "auto-records.com",
-    "title": "Auto-Records - Vehicle Check",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 7659,
-    "crawled_at": "2026-04-09T17:17:20.021699706Z",
-    "technologies": [
-      "Braintree",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Coming Soon Page",
-      "Edmunds",
-      "Fireblade",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "IcoMoon",
-      "PWA",
-      "Thank You",
-      "UTF-8",
-      "Way"
-    ]
-  },
-  {
-    "domain": "rayedmunds.com",
-    "title": "Ray Edmunds - Voice Actor",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 55040,
-    "crawled_at": "2026-04-09T16:26:20.003907389Z",
-    "technologies": [
-      "Apache",
-      "Apture Linking Platform",
-      "Edmunds",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "SMC",
-      "Twitter Ads",
-      "Vector Internet Services",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "safecarsearch.com",
-    "title": "Safecarsearch",
-    "business_name": "",
-    "country": "",
-    "seo_score": 25,
-    "tech_spend": "",
-    "crawled_at": "2026-04-09T13:32:20.001092099Z",
-    "technologies": [
-      "Edmunds",
-      "Nginx"
     ]
   }
 ]
