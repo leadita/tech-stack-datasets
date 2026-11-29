@@ -1,5 +1,39 @@
 [
   {
+    "domain": "udaykp.dev",
+    "title": "Uday Kiran Portfolio",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 75608,
+    "crawled_at": "2026-11-29T08:33:27.12663205Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Amazon WAF Blocked",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "Content ad",
+      "DAV",
+      "Gainsight",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Hugging Face Space",
+      "IcoMoon",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "PWA",
+      "Pico CSS",
+      "Python",
+      "QUIC",
+      "University or College",
+      "Vector Internet Services"
+    ]
+  },
+  {
     "domain": "jamfnation.com",
     "title": "Jamf Nation | Community",
     "business_name": "",
@@ -1133,31 +1167,6 @@
       "YouTube",
       "jQuery",
       "uScreen"
-    ]
-  },
-  {
-    "domain": "udaykp.dev",
-    "title": "Uday Kiran Portfolio",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 67908,
-    "crawled_at": "2026-04-09T18:32:19.999685357Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "Gainsight",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "IcoMoon",
-      "Python",
-      "University or College"
     ]
   }
 ]
