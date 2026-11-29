@@ -1,5 +1,59 @@
 [
   {
+    "domain": "sufler.ai",
+    "title": "Sufler.ai — AI assistant for B2B sales teams",
+    "business_name": "Sufler.ai",
+    "country": "POL",
+    "seo_score": 92,
+    "tech_spend": 77400,
+    "crawled_at": "2026-11-29T18:24:59.681052023Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon",
+      "Apture Linking Platform",
+      "Content Delivery Network",
+      "Fireblade",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "QUIC",
+      "Seismic",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vector Internet Services",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "scallio.com",
+    "title": "Scallio | A software company.",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 44922,
+    "crawled_at": "2026-11-29T04:12:38.893080478Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "CloudFront",
+      "Content Delivery Network",
+      "ContentBox",
+      "Eber",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Microsoft Clarity",
+      "Nginx",
+      "Seismic",
+      "Styled Components",
+      "Systeme",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "imscre.net",
     "title": "Investor Management Services (IMS) | Realpage",
     "business_name": "RealPage",
@@ -2675,35 +2729,6 @@
       "Yardi Systems",
       "eLand",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "scallio.com",
-    "title": "Scallio | A software company.",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 44922,
-    "crawled_at": "2026-04-09T16:44:26.6358317Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "CloudFront",
-      "Content Delivery Network",
-      "ContentBox",
-      "Eber",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Microsoft Clarity",
-      "Nginx",
-      "Seismic",
-      "Styled Components",
-      "Systeme",
-      "Thank You",
-      "UTF-8"
     ]
   }
 ]
