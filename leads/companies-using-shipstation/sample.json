@@ -1,5 +1,41 @@
 [
   {
+    "domain": "dadio.com",
+    "title": "Dadio The Best Diaper Bags, Carriers, and Gear for Parents – Dadio LLC",
+    "business_name": "Dadio LLC",
+    "country": "SYC",
+    "seo_score": 87,
+    "tech_spend": 32994,
+    "crawled_at": "2026-11-29T05:54:31.122325987Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Apture Linking Platform",
+      "Baidu Cloud",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Express",
+      "Facebook Pixel",
+      "Google Related Website Sites",
+      "Hotjar",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Intelligems",
+      "Klaviyo",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "QUIC",
+      "ShipStation",
+      "Shipping Rates Calculator",
+      "Shopify",
+      "Shopify Collabs",
+      "Tailwind CSS",
+      "UTF-8",
+      "Yandex Hosting",
+      "hCaptcha",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "affordablemeds.com",
     "title": "Affordable Meds",
     "business_name": "",
@@ -3517,39 +3553,6 @@
       "Yet Another Related Posts Plugin",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "dadio.com",
-    "title": "Dadio The Best Diaper Bags, Carriers, and Gear for Parents – Dadio LLC",
-    "business_name": "Dadio LLC",
-    "country": "SYC",
-    "seo_score": 87,
-    "tech_spend": 26694,
-    "crawled_at": "2026-04-09T17:25:57.808886508Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Express",
-      "Facebook Pixel",
-      "Google Related Website Sites",
-      "Hotjar",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Intelligems",
-      "Klaviyo",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "ShipStation",
-      "Shipping Rates Calculator",
-      "Shopify",
-      "Shopify Collabs",
-      "Tailwind CSS",
-      "UTF-8",
-      "hCaptcha",
-      "reCAPTCHA"
     ]
   }
 ]
