@@ -4717,38 +4717,5 @@
       "UTF-8",
       "YouTube"
     ]
-  },
-  {
-    "domain": "phonologic.ca",
-    "title": "PhonoLogic – Structured Literacy Toolkit: Decodable Stories, Assessments, and Progress Tracking",
-    "business_name": "PhonoLogic",
-    "country": "GBR",
-    "seo_score": 82,
-    "tech_spend": 20620,
-    "crawled_at": "2026-04-09T15:44:20.00056534Z",
-    "technologies": [
-      "Better Stack",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Crisp",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Recommendations AI",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "PWA",
-      "Pico CSS",
-      "Sentry",
-      "Stripe",
-      "UTF-8",
-      "Vercel",
-      "jsDelivr",
-      "reCAPTCHA"
-    ]
   }
 ]
