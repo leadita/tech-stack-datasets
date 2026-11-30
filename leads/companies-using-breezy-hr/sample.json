@@ -1,5 +1,24 @@
 [
   {
+    "domain": "realmvp.co",
+    "title": "MVP — Product management done right",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 3443,
+    "crawled_at": "2026-11-30T01:03:36.639811205Z",
+    "technologies": [
+      "Breezy HR",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Next.js",
+      "QUIC",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "theadaptationmethod.com",
     "title": "Home | Pompa Program",
     "business_name": "Pompa Program",
@@ -16758,25 +16777,6 @@
       "Vector Internet Services",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "realmvp.co",
-    "title": "MVP — Product management done right",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 1716,
-    "crawled_at": "2026-04-10T00:47:20.001175126Z",
-    "technologies": [
-      "Breezy HR",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Next.js",
-      "QUIC",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
