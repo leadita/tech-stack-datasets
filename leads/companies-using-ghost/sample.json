@@ -1,5 +1,35 @@
 [
   {
+    "domain": "denagoev.com",
+    "title": "Denago EV",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 5792,
+    "crawled_at": "2026-11-30T10:07:49.148838992Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "ArvanCloud",
+      "Content Delivery Network",
+      "DAV",
+      "Fastly",
+      "GZIP Module",
+      "Ghost",
+      "Google My Business",
+      "Instagram Follow Button",
+      "K2F",
+      "Microdata for Google Shopping",
+      "Microsoft 365",
+      "OpenResty",
+      "UTF-8",
+      "Wistia",
+      "WordPress Related Posts",
+      "YouTube",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "smftradinghk.com",
     "title": "CONFIANCE TRADING LIMITED",
     "business_name": "",
@@ -862,36 +892,6 @@
       "Vimeo",
       "jsDelivr",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "evolutiond6.com",
-    "title": "Denago EV",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 32610,
-    "crawled_at": "2026-11-15T06:56:23.306531905Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "ArvanCloud",
-      "Content Delivery Network",
-      "DAV",
-      "Fastly",
-      "GZIP Module",
-      "Ghost",
-      "Google My Business",
-      "Instagram Follow Button",
-      "K2F",
-      "Microdata for Google Shopping",
-      "Microsoft 365",
-      "OpenResty",
-      "UTF-8",
-      "Wistia",
-      "WordPress Related Posts",
-      "YouTube",
-      "jsDelivr"
     ]
   },
   {

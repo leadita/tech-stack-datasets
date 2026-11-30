@@ -1,5 +1,46 @@
 [
   {
+    "domain": "tantek.com",
+    "title": "Tantek Çelik",
+    "business_name": "",
+    "country": "VEN",
+    "seo_score": 60,
+    "tech_spend": 8800,
+    "crawled_at": "2026-11-30T01:35:34.074855968Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Bing Cashback",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Express",
+      "Fastly CDN",
+      "GitHub Hosting",
+      "Google My Business",
+      "Instagram Follow Button",
+      "KVH",
+      "Mastodon",
+      "Micro.blog",
+      "NFOrce Internet",
+      "OpenAI",
+      "PHP",
+      "Perl",
+      "QUIC",
+      "Share Link",
+      "Subversion",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8",
+      "University or College",
+      "Vector Internet Services",
+      "WordPress",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "readingourleaves.org",
     "title": "Johnny Sagan aka Snowy Wilderness - Johnny Sagan aka Snowy Wilderness",
     "business_name": "",
@@ -7318,30 +7359,6 @@
       "QUIC",
       "Tailwind CSS",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "afterword.blog",
-    "title": "Bryan Robb",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 21704,
-    "crawled_at": "2026-04-10T02:35:20.004572218Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "DAV",
-      "Micro.blog",
-      "NFOrce Internet",
-      "Neighborhoods",
-      "Parcel",
-      "Svelte",
-      "Unsplash"
     ]
   }
 ]

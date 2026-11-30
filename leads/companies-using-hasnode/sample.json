@@ -1,5 +1,58 @@
 [
   {
+    "domain": "abhishekrajpurohit.in",
+    "title": "Abhishek Rajpurohit - WhatsApp & n8n Automation for Small Businesses",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 588,
+    "crawled_at": "2026-11-30T11:00:16.324069977Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Hasnode",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Perl",
+      "Python",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "mihirsavla.com",
+    "title": "Mihir Savla — Live Ops Engineer · Prime Video",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 23028,
+    "crawled_at": "2026-11-29T21:09:02.997238416Z",
+    "technologies": [
+      "Apache",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Hasnode",
+      "Next.js",
+      "Nginx",
+      "Python",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "Waveform Technology",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "googpt.ai",
     "title": "GPTGO - ChatGPT Free combined Search Engine",
     "business_name": "",
