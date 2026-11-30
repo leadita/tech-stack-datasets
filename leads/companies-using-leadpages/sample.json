@@ -1,5 +1,33 @@
 [
   {
+    "domain": "evolvingmindfully.com",
+    "title": "Evolving Mindfully",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 1185,
+    "crawled_at": "2026-11-30T09:58:55.658093693Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "LeadPages",
+      "Line2",
+      "Microdata for Google Shopping",
+      "Newsletter for Wordpress",
+      "Pico CSS",
+      "QUIC",
+      "Squarespace",
+      "Tailwind CSS",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "elliottneff.net",
     "title": "National Master Elliott Neff",
     "business_name": "",
@@ -2501,38 +2529,6 @@
       "UTF-8",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "evolvingmindfully.com",
-    "title": "Evolving Mindfully",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 1308,
-    "crawled_at": "2026-04-10T04:08:20.0099528Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Express",
-      "FormSubmit",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "LeadPages",
-      "Line2",
-      "Microdata for Google Shopping",
-      "Newsletter for Wordpress",
-      "Pico CSS",
-      "QUIC",
-      "Squarespace",
-      "Tailwind CSS",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
