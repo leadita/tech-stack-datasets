@@ -1,5 +1,33 @@
 [
   {
+    "domain": "eaglemoneyadvisors.com",
+    "title": "Investment Advisor / Wealth Manager / Financial Advisor",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 105749,
+    "crawled_at": "2026-11-30T15:52:02.716242001Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Contento",
+      "Express",
+      "FormSubmit",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand",
+      "eMoney"
+    ]
+  },
+  {
     "domain": "ashta.ai",
     "title": "Ashta.ai | Fund Operations Software for Private Equity & Private Markets",
     "business_name": "Ashta.ai",
@@ -580,34 +608,6 @@
       "UTF-8",
       "Vimeo",
       "Vimeo CDN",
-      "eMoney"
-    ]
-  },
-  {
-    "domain": "eaglemoneyadvisers.com",
-    "title": "Investment Advisor / Wealth Manager / Financial Advisor",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 105749,
-    "crawled_at": "2026-06-05T03:54:44.65247769Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Contento",
-      "Express",
-      "FormSubmit",
-      "GZIP Module",
-      "Instagram Follow Button",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand",
       "eMoney"
     ]
   },
