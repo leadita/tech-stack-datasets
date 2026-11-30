@@ -1,5 +1,28 @@
 [
   {
+    "domain": "skaevt.com",
+    "title": "Forside - Skævt Reklamebureau | Full service kommunikations- og reklamebureau - Skævt Reklamebureau",
+    "business_name": "",
+    "country": "DNK",
+    "seo_score": 60,
+    "tech_spend": 120,
+    "crawled_at": "2026-11-30T00:53:38.934200505Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Cybot",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Gridsome",
+      "Netlify",
+      "UTF-8",
+      "WordPress"
+    ]
+  },
+  {
     "domain": "praktika.co.jp",
     "title": "株式会社プラクティカ",
     "business_name": "",
@@ -11957,32 +11980,6 @@
       "Google Font API",
       "Gridsome",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "mccaguelandscape.com",
-    "title": "McCague Landscape Construction",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 67,
-    "tech_spend": 48058,
-    "crawled_at": "2026-04-15T11:11:20.01898804Z",
-    "technologies": [
-      "Content Delivery Network",
-      "DAV",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Gridsome",
-      "Idaq",
-      "Instagram Follow Button",
-      "K2F",
-      "KVH",
-      "Netlify",
-      "No-Q",
-      "Tailwind CSS",
-      "UTF-8",
-      "eLand",
-      "shadcn ui"
     ]
   }
 ]
