@@ -1,5 +1,34 @@
 [
   {
+    "domain": "quickreviewspro.com",
+    "title": "Quick Reviews - The Growth Engine for Local Businesses",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 4478,
+    "crawled_at": "2026-11-30T06:53:06.919248661Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Alternate Protocol",
+      "Authorize.net",
+      "Better Lead Generation Services",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Cloud Storage",
+      "Google Customer Reviews",
+      "Google Font API",
+      "Google Maps",
+      "No-Q",
+      "Nuxt.js",
+      "Pabbly",
+      "QUIC",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "furdeco.in",
     "title": "Furdeco 2-Person Home Delivery",
     "business_name": "Furdeco",
@@ -5656,65 +5685,6 @@
       "Visual Studio",
       "YouTube",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "quickreviewspro.com",
-    "title": "Quick Reviews - The Growth Engine for Local Businesses",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 4478,
-    "crawled_at": "2026-04-10T02:59:19.988999315Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Alternate Protocol",
-      "Authorize.net",
-      "Better Lead Generation Services",
-      "Content Delivery Network",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Customer Reviews",
-      "Google Font API",
-      "Google Maps",
-      "No-Q",
-      "Nuxt.js",
-      "Pabbly",
-      "QUIC",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "reviewsautomated.com",
-    "title": "- The Growth Engine for Local Businesses",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 19148,
-    "crawled_at": "2026-04-09T23:11:19.998379532Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Alternate Protocol",
-      "Authorize.net",
-      "Better Lead Generation Services",
-      "Cloudflare",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "Fireblade",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Customer Reviews",
-      "Google Font API",
-      "Google Maps",
-      "Nuxt.js",
-      "Pabbly",
-      "Thank You",
-      "UTF-8"
     ]
   }
 ]
