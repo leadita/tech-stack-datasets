@@ -1,5 +1,29 @@
 [
   {
+    "domain": "appsupport.team",
+    "title": "Your mobile app",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 62,
+    "tech_spend": 11850,
+    "crawled_at": "2026-11-30T00:20:57.476464481Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "CloudFront",
+      "Content Delivery Network",
+      "Covery",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Semantic UI",
+      "jQuery",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "momentusmemories.com",
     "title": "Momentus — Capture, Share & Preserve Family Memories",
     "business_name": "",
@@ -14987,28 +15011,6 @@
       "Twitter Ads",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "goldenbookdepot.com",
-    "title": "Golden Book Depot",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 62,
-    "tech_spend": 340,
-    "crawled_at": "2026-05-13T02:37:37.049702184Z",
-    "technologies": [
-      "Dialpad",
-      "Express",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "LiteSpeed",
-      "PHP",
-      "QUIC",
-      "Semantic UI",
-      "UTF-8"
     ]
   }
 ]
