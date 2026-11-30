@@ -2781,48 +2781,5 @@
       "Wix Media",
       "mlcom"
     ]
-  },
-  {
-    "domain": "whatsyourebitda.com",
-    "title": "EBITDA | Exit Stage Left Advisors",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 28079,
-    "crawled_at": "2026-04-10T03:00:20.947050051Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "DAV",
-      "DC74",
-      "Express",
-      "Fastly",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Related Website Sites",
-      "Instagram Follow Button",
-      "NFOrce Internet",
-      "Ntent",
-      "POWr",
-      "PWA",
-      "PandaDoc",
-      "Perl",
-      "QUIC",
-      "SMC",
-      "Sentry",
-      "SiteW",
-      "Thank You",
-      "UTF-8",
-      "UpContent",
-      "Vector Internet Services",
-      "WP Booking Calendar",
-      "Wix",
-      "Wix Media",
-      "YouTube",
-      "mlcom"
-    ]
   }
 ]
