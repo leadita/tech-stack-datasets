@@ -1,5 +1,38 @@
 [
   {
+    "domain": "atlantic-works.com",
+    "title": "AI Adoption & Technology Systems | Atlantic Canada | AtlanticWorks",
+    "business_name": "AtlanticWorks Digital Solutions",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 171040,
+    "crawled_at": "2026-12-01T19:44:37.863420635Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Better Stack",
+      "Content Delivery Network",
+      "DoubleClick Bid Manager",
+      "Facebook Reseller",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Microsoft Clarity",
+      "Next.js",
+      "On The Map",
+      "QUIC",
+      "Salesforce Hosted",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "mrslearningbee.com",
     "title": "Making teaching easier - Mrs Learning Bee",
     "business_name": "",

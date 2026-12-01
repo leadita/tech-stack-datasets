@@ -1,6 +1,6 @@
 # Companies Using New Relic (Live Dataset 2026)
 
-This folder contains an active list of 23,353 companies using **New Relic**. 
+This folder contains an active list of 23,269 companies using **New Relic**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 23,353
+- **Total Leads:** 23,269
 - **Verified:** Yes
-- **Last Updated:** 2026-11-30 20:00 UTC
+- **Last Updated:** 2026-12-01 20:00 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **23,353+** companies using New Relic.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **23,269+** companies using New Relic.
 
 [**⚡ Unlock the Full New Relic List with Contact Details**](https://leadita.com/leads/companies-using-new-relic)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-11-30 20:00 UTC*
+*Last updated: 2026-12-01 20:00 UTC*
 *Data source: Leadita Technographic Intelligence*
