@@ -8367,57 +8367,5 @@
       "YouTube",
       "Zyro"
     ]
-  },
-  {
-    "domain": "thedrycleaningco.uk",
-    "title": "The Dry Cleaning Co., Altrincham",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 960,
-    "crawled_at": "2026-04-10T12:56:19.979789911Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "App Store",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Dialogflow",
-      "Express",
-      "Fancybox for WordPress",
-      "Google Analytics",
-      "Google My Business",
-      "Google Play",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Nuxt.js",
-      "Perl",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "mountclub.space",
-    "title": "MountClub",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 63,
-    "crawled_at": "2026-04-10T08:26:19.984761329Z",
-    "technologies": [
-      "Dialogflow",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Nginx",
-      "PHP",
-      "UTF-8"
-    ]
   }
 ]
