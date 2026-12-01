@@ -1,5 +1,85 @@
 [
   {
+    "domain": "mcinniscpa.com",
+    "title": "Home | The McInnis Company Certified Public Accountants",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 13840,
+    "crawled_at": "2026-11-30T21:55:38.147288201Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Amazon WAF Blocked",
+      "Cloudinary",
+      "Dext",
+      "Fastly CDN",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "QUIC",
+      "QuickBooks Online",
+      "Tailwind CSS",
+      "UTF-8",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "stellarroofandext.com",
+    "title": "HOME | Bbtconstruction",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 26856,
+    "crawled_at": "2026-11-30T17:03:56.353642186Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "Cloudflare",
+      "Content Delivery Network",
+      "DC74",
+      "Dext",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "PWA",
+      "QUIC",
+      "SMC",
+      "Sentry",
+      "SiteW",
+      "UTF-8",
+      "Vector Internet Services",
+      "Wix",
+      "Wix Media",
+      "mlcom"
+    ]
+  },
+  {
+    "domain": "imsridhar.com",
+    "title": "Sridhar Tiwari — Portfolio",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 5960,
+    "crawled_at": "2026-11-30T13:13:11.689336042Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Dext",
+      "GitHub Hosting",
+      "Next.js",
+      "Python",
+      "SAP Ariba Network",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "fab.uk",
     "title": "FAB 2027 | Finance, Accounting & Bookkeeping Show",
     "business_name": "Bright",
@@ -1854,38 +1934,6 @@
       "Xero",
       "jQuery",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "bbtconstructionllc.com",
-    "title": "HOME | Bbtconstruction",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 26656,
-    "crawled_at": "2026-08-15T16:18:05.276472451Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Content Delivery Network",
-      "Dext",
-      "Fastly",
-      "Fastly CDN",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PWA",
-      "QUIC",
-      "SMC",
-      "Sentry",
-      "SiteW",
-      "UTF-8",
-      "Vector Internet Services",
-      "Wix",
-      "Wix Media",
-      "mlcom"
     ]
   },
   {
@@ -5656,33 +5704,6 @@
       "Xero",
       "jsDelivr",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "mcinniscpa.com",
-    "title": "Home | The McInnis Company Certified Public Accountants",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 18840,
-    "crawled_at": "2026-04-10T08:35:20.019368499Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Cloudinary",
-      "Dext",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "QUIC",
-      "QuickBooks Online",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vector Internet Services",
-      "reCAPTCHA"
     ]
   }
 ]
