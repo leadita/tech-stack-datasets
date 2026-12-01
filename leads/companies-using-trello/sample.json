@@ -1,5 +1,53 @@
 [
   {
+    "domain": "getcorrello.com",
+    "title": "Dashboards for Scrum and Kanban teams using Trello - Blue Cat Reports",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 4890,
+    "crawled_at": "2026-12-01T16:34:51.315527398Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "Bulma",
+      "CloudFront",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Trello"
+    ]
+  },
+  {
+    "domain": "marketbasically.com",
+    "title": "Market Basically",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 34172,
+    "crawled_at": "2026-12-01T02:21:13.581734317Z",
+    "technologies": [
+      "Calendly",
+      "Framer Sites",
+      "Google",
+      "Google Cloud CDN",
+      "KVH",
+      "Ntent",
+      "PayPal",
+      "Trello",
+      "Vector Internet Services",
+      "Yandex Hosting",
+      "Zeald"
+    ]
+  },
+  {
     "domain": "streaterpainting.com",
     "title": "Professional Painting Services in Bloomsburg, PA",
     "business_name": "Streater&#039;s Painting",
@@ -19889,61 +19937,6 @@
       "QUIC",
       "SMC",
       "Trello"
-    ]
-  },
-  {
-    "domain": "swiftreply.net",
-    "title": "SwiftReply - Canned Responses Work Everywhere",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 7020,
-    "crawled_at": "2026-05-06T21:20:19.995569452Z",
-    "technologies": [
-      "App Store",
-      "CDN JS",
-      "Calendly",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Crisp",
-      "ElementUI",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Play",
-      "Google Tag Manager",
-      "Hotjar",
-      "Netlify",
-      "QUIC",
-      "Replyco",
-      "Tailwind CSS",
-      "Trello",
-      "UTF-8",
-      "Yandex Hosting",
-      "ePly",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "nyaxxy.com",
-    "title": "Nyaxxy's Links",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": 16203,
-    "crawled_at": "2026-05-06T11:01:33.78556687Z",
-    "technologies": [
-      "Adult Content",
-      "Apache",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "SMC",
-      "Trello",
-      "Twitter Ads",
-      "Vector Internet Services"
     ]
   }
 ]
