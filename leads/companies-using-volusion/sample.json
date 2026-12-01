@@ -1,5 +1,23 @@
 [
   {
+    "domain": "ltctrainertest.info",
+    "title": "Long-Term Care Learning Center:Multimedia Training - CNA, Nursing Facilities, Assisted Living",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 7884,
+    "crawled_at": "2026-11-30T22:58:40.561123469Z",
+    "technologies": [
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Fireblade",
+      "Tailwind CSS",
+      "UTF-8",
+      "Volusion Live Chat"
+    ]
+  },
+  {
     "domain": "free-house-floor-plan-software.com",
     "title": "Easy To Use House Floor Plan Drawing Software",
     "business_name": "",
@@ -99,24 +117,6 @@
       "Yandex Hosting",
       "Yelp Badge",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "ltctrainer.com",
-    "title": "Long-Term Care Learning Center:Multimedia Training - CNA, Nursing Facilities, Assisted Living",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 7884,
-    "crawled_at": "2026-11-15T05:03:26.690854251Z",
-    "technologies": [
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Fireblade",
-      "Tailwind CSS",
-      "UTF-8",
-      "Volusion Live Chat"
     ]
   },
   {
