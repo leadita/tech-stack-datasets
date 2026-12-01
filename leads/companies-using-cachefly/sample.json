@@ -2126,26 +2126,5 @@
       "Zendesk Embeddables",
       "elevio"
     ]
-  },
-  {
-    "domain": "houseallies.com",
-    "title": "House Allies - House Allies",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 5943,
-    "crawled_at": "2026-04-10T12:50:20.005377092Z",
-    "technologies": [
-      "CacheFly",
-      "CacheFly CDN",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microsoft Azure",
-      "Microsoft IIS",
-      "QUIC",
-      "UTF-8",
-      "Visual Studio"
-    ]
   }
 ]
