@@ -1,5 +1,29 @@
 [
   {
+    "domain": "tipsforkyototravel.jp",
+    "title": "Tips for Kyoto travel",
+    "business_name": "",
+    "country": "JPN",
+    "seo_score": 70,
+    "tech_spend": 30792,
+    "crawled_at": "2026-12-01T00:49:21.553694943Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Express",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Hatena Blog",
+      "Microdata for Google Shopping",
+      "The Fresh",
+      "Twitter Ads",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "komiya-sports.co.jp",
     "title": "KOMIYA SPORTS CENTER",
     "business_name": "",
@@ -122,31 +146,6 @@
       "Thank You",
       "Twitter Ads",
       "YouTube",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "tipsforkyototravel.jp",
-    "title": "Tips for Kyoto travel",
-    "business_name": "",
-    "country": "JPN",
-    "seo_score": 70,
-    "tech_spend": 30792,
-    "crawled_at": "2026-04-10T09:41:25.08671149Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Hatena Blog",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "The Fresh",
-      "Twitter Ads",
-      "UTF-8",
       "jQuery"
     ]
   }

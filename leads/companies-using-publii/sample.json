@@ -1,5 +1,27 @@
 [
   {
+    "domain": "melodyverityart.com",
+    "title": "Welcome - melodyverityart.com",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 2549,
+    "crawled_at": "2026-12-01T06:59:01.5642602Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Publii",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "amberja.in",
     "title": "Hi 👋 I’m Amber Jain! - Amber's Journal",
     "business_name": "",
@@ -7837,28 +7859,6 @@
       "Thank You",
       "The Fresh",
       "Zyro"
-    ]
-  },
-  {
-    "domain": "melodyverityart.com",
-    "title": "Welcome - melodyverityart.com",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 2549,
-    "crawled_at": "2026-04-10T11:59:20.030494432Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Publii",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin"
     ]
   }
 ]

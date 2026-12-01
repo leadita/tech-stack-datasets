@@ -1,5 +1,57 @@
 [
   {
+    "domain": "dubaitechguy.com",
+    "title": "Dubai Tech Guy · Your IT Department in Dubai · From AED 99",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 77,
+    "tech_spend": 30348,
+    "crawled_at": "2026-12-01T12:00:18.867466745Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Fireblade",
+      "Hasnode",
+      "Instagram Follow Button",
+      "Medium",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Pleroma",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Telegram",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "mohit-pandey.com",
+    "title": "Mohit Pandey - Software Engineer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 672,
+    "crawled_at": "2026-12-01T06:48:14.785156236Z",
+    "technologies": [
+      "Appium",
+      "Content Delivery Network",
+      "Express",
+      "GitHub Hosting",
+      "Hasnode",
+      "Next.js",
+      "Nginx",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "Unsplash",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "abhishekrajpurohit.in",
     "title": "Abhishek Rajpurohit - WhatsApp & n8n Automation for Small Businesses",
     "business_name": "",
@@ -11221,58 +11273,6 @@
       "Google Font API",
       "Hasnode",
       "UTF-8",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "dubaitechguy.com",
-    "title": "DubaiTechGuy | Your IT Department in Dubai",
-    "business_name": "",
-    "country": "AE",
-    "seo_score": 82,
-    "tech_spend": 15348,
-    "crawled_at": "2026-04-10T13:53:20.015057692Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Fireblade",
-      "Hasnode",
-      "Instagram Follow Button",
-      "Medium",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pleroma",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "Telegram",
-      "UTF-8",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "mohit-pandey.com",
-    "title": "Mohit Pandey - Software Engineer",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 672,
-    "crawled_at": "2026-04-10T11:56:19.989849845Z",
-    "technologies": [
-      "Appium",
-      "Content Delivery Network",
-      "Express",
-      "GitHub Hosting",
-      "Hasnode",
-      "Next.js",
-      "Nginx",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "Unsplash",
-      "Vercel",
       "shadcn ui"
     ]
   }
