@@ -1,5 +1,32 @@
 [
   {
+    "domain": "cnmipssoci.org",
+    "title": "CNMI Public School System Office of Curriculum and Instruction",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 24283,
+    "crawled_at": "2026-12-01T01:47:25.666546473Z",
+    "technologies": [
+      "Apache",
+      "Blackboard Open LMS",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Clever",
+      "Contento",
+      "Express",
+      "GoDaddy",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "PWA",
+      "UTF-8",
+      "University or College",
+      "Wangsu",
+      "Website Tonight"
+    ]
+  },
+  {
     "domain": "admiralnurse.com",
     "title": "Admiral Nurse Academy - Dementia UK",
     "business_name": "Dementia UK",
@@ -3261,33 +3288,6 @@
       "Tailwind CSS",
       "Ubuntu",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "cnmipssoci.org",
-    "title": "CNMI Public School System Office of Curriculum and Instruction",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 24283,
-    "crawled_at": "2026-04-10T10:04:21.903218451Z",
-    "technologies": [
-      "Apache",
-      "Blackboard Open LMS",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Clever",
-      "Contento",
-      "Express",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "PWA",
-      "UTF-8",
-      "University or College",
-      "Wangsu",
-      "Website Tonight"
     ]
   }
 ]
