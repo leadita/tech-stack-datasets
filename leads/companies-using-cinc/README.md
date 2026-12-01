@@ -1,6 +1,6 @@
 # Companies Using CINC (Live Dataset 2026)
 
-This folder contains an active list of 1,034 companies using **CINC**. 
+This folder contains an active list of 1,031 companies using **CINC**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 1,034
+- **Total Leads:** 1,031
 - **Verified:** Yes
-- **Last Updated:** 2026-11-30 21:30 UTC
+- **Last Updated:** 2026-12-01 21:30 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **1,034+** companies using CINC.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **1,031+** companies using CINC.
 
 [**⚡ Unlock the Full CINC List with Contact Details**](https://leadita.com/leads/companies-using-cinc)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-11-30 21:30 UTC*
+*Last updated: 2026-12-01 21:30 UTC*
 *Data source: Leadita Technographic Intelligence*
