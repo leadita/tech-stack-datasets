@@ -1,5 +1,108 @@
 [
   {
+    "domain": "vjpnegocios.com.uy",
+    "title": "VJP Negocios - Inicio - VJP Negocios",
+    "business_name": "",
+    "country": "URY",
+    "seo_score": 72,
+    "tech_spend": 110598,
+    "crawled_at": "2026-12-01T14:42:16.408642066Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Financial Services Guide",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Idaq",
+      "Instagram Follow Button",
+      "K2F",
+      "KVH",
+      "Netlify",
+      "No-Q",
+      "Phew",
+      "Pico CSS",
+      "SMC",
+      "Subversion",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "roguecreative.io",
+    "title": "Home - A Blog By Tony Junkes",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 5516,
+    "crawled_at": "2026-12-01T04:19:23.221075248Z",
+    "technologies": [
+      "Adobe ColdFusion",
+      "Content Delivery Network",
+      "Formspree",
+      "GitHub Hosting",
+      "Google Adsense",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Funding Choices",
+      "Google Matched Content",
+      "Google Reseller",
+      "Gridsome",
+      "Idaq",
+      "Netlify",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "advanced-isys.com",
+    "title": "AIS - Advanced Intelligent Systems",
+    "business_name": "",
+    "country": "MOZ",
+    "seo_score": 57,
+    "tech_spend": "",
+    "crawled_at": "2026-12-01T02:48:21.809486669Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "CloudFront",
+      "Content Delivery Network",
+      "Gridsome",
+      "Netlify",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "yoga.co.il",
+    "title": "פורטל היוגה והיוגה תרפיה - פורטל היוגה והיוגה תרפיה",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 117870,
+    "crawled_at": "2026-12-01T01:32:05.192590042Z",
+    "technologies": [
+      "DAV",
+      "Financial Services Guide",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Gridsome",
+      "Idaq",
+      "Instagram Follow Button",
+      "K2F",
+      "KVH",
+      "LiteSpeed",
+      "Nationwide Mortgage Licensing System and Registry",
+      "No-Q",
+      "O2MC Dimml",
+      "SMC",
+      "Subversion",
+      "Tailwind CSS"
+    ]
+  },
+  {
     "domain": "skaevt.com",
     "title": "Forside - Skævt Reklamebureau | Full service kommunikations- og reklamebureau - Skævt Reklamebureau",
     "business_name": "",
@@ -2306,33 +2409,6 @@
       "Vector Internet Services",
       "WordPress SEO Structured Data Schema Plugin",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "tonycreates.dev",
-    "title": "Home - A Blog By Tony Junkes",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 3651,
-    "crawled_at": "2026-10-10T18:50:40.840585978Z",
-    "technologies": [
-      "Adobe ColdFusion",
-      "Content Delivery Network",
-      "Formspree",
-      "GitHub Hosting",
-      "Google Adsense",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Funding Choices",
-      "Google Matched Content",
-      "Google Reseller",
-      "Gridsome",
-      "Idaq",
-      "Netlify",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8"
     ]
   },
   {
@@ -11928,58 +12004,6 @@
       "UTF-8",
       "WhatsApp Sharing",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "n-vyro.io",
-    "title": "Home - n-vyro.io",
-    "business_name": "",
-    "country": "",
-    "seo_score": 45,
-    "tech_spend": 162,
-    "crawled_at": "2026-04-15T17:14:19.984015735Z",
-    "technologies": [
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Heroku",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "jumbosfx.com",
-    "title": "Decades of experience in creating sets, props and effects for the movie, advertising and TV industries - JumboSFX",
-    "business_name": "",
-    "country": "BGR",
-    "seo_score": 42,
-    "tech_spend": "",
-    "crawled_at": "2026-04-15T17:08:20.016918509Z",
-    "technologies": [
-      "GZIP Module",
-      "Gridsome",
-      "Nginx"
-    ]
-  },
-  {
-    "domain": "footnote.net.au",
-    "title": "Home - Footnote Consultancy, Innovative Solutions",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": 603,
-    "crawled_at": "2026-04-15T16:35:19.99215486Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Fastly",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "UTF-8"
     ]
   }
 ]

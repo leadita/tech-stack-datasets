@@ -1,5 +1,29 @@
 [
   {
+    "domain": "drafft.dev",
+    "title": "Plan Your Game | Drafft",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 2400,
+    "crawled_at": "2026-12-01T17:52:36.30597389Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Headless UI",
+      "Perl",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube",
+      "itch.io",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "vidsy.ai",
     "title": "Vidsy AI — Offline AI Pipe Inspection Software",
     "business_name": "",
@@ -12848,36 +12872,6 @@
       "OpenSSL",
       "Perl",
       "Unix"
-    ]
-  },
-  {
-    "domain": "cyclops-ui.com",
-    "title": "Developer friendly Kubernetes | Cyclops",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 15192,
-    "crawled_at": "2026-04-22T03:53:19.983079043Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Ant Design Vue",
-      "Calendly",
-      "Discord",
-      "Docusaurus",
-      "Financial Services Guide",
-      "GitHub Hosting",
-      "Google Adsense",
-      "Google Analytics",
-      "Google Funding Choices",
-      "Google Matched Content",
-      "Google Reseller",
-      "Google Tag Manager",
-      "Nginx",
-      "Ntent",
-      "Perl",
-      "Product Hunt",
-      "RawGit"
     ]
   }
 ]
