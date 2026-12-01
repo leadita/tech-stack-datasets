@@ -1,5 +1,37 @@
 [
   {
+    "domain": "myexpeditiontraveljournal.com",
+    "title": "National Geographic-Lindblad Expeditions | Lindblad Expeditions",
+    "business_name": "Lindblad Expeditions",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 16540,
+    "crawled_at": "2026-12-01T04:19:23.214826574Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Cloudflare",
+      "Cloudflare Stream",
+      "Content Delivery Network",
+      "DAV",
+      "Harbor",
+      "Headless UI",
+      "Investor Relations",
+      "Lever",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Perl",
+      "Pleroma",
+      "QUIC",
+      "Styled Components",
+      "UTF-8",
+      "Vector Internet Services",
+      "Vercel",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "merklescience.com",
     "title": "The Predictive Crypto Risk & Intelligence Platform | Merkle Science",
     "business_name": "",
@@ -162,40 +194,6 @@
       "accessiBe",
       "hCaptcha",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "expeditionscruise.com",
-    "title": "National Geographic-Lindblad Expeditions | Lindblad Expeditions",
-    "business_name": "Lindblad Expeditions",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 31540,
-    "crawled_at": "2026-11-26T20:43:36.032292743Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Cloudflare",
-      "Cloudflare Stream",
-      "Content Delivery Network",
-      "DAV",
-      "Fireblade",
-      "Harbor",
-      "Headless UI",
-      "Instagram Follow Button",
-      "Investor Relations",
-      "Lever",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Perl",
-      "Pleroma",
-      "QUIC",
-      "Styled Components",
-      "UTF-8",
-      "Vector Internet Services",
-      "Vercel",
-      "YouTube",
-      "eLand"
     ]
   },
   {
