@@ -2743,43 +2743,5 @@
       "Wix Media",
       "mlcom"
     ]
-  },
-  {
-    "domain": "divorcecentersonline.com",
-    "title": "Divorcenters Inc. | Online Divorce",
-    "business_name": "Divorcenters Inc.",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 96521,
-    "crawled_at": "2026-04-10T14:47:20.01160388Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Calendly",
-      "Content Delivery Network",
-      "DAV",
-      "Fastly",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Related Website Sites",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PWA",
-      "PandaDoc",
-      "Perl",
-      "QUIC",
-      "RM Education",
-      "SMC",
-      "Sentry",
-      "SiteW",
-      "Sitelinks Search Box",
-      "UTF-8",
-      "Vector Internet Services",
-      "WP Booking Calendar",
-      "Wix",
-      "Wix Media",
-      "mlcom"
-    ]
   }
 ]
