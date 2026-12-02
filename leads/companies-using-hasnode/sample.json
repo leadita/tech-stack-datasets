@@ -1,5 +1,22 @@
 [
   {
+    "domain": "newarc.pro",
+    "title": "New Arc Consulting",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 63,
+    "crawled_at": "2026-12-02T01:15:25.661308999Z",
+    "technologies": [
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Hasnode",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "dubaitechguy.com",
     "title": "Dubai Tech Guy · Your IT Department in Dubai · From AED 99",
     "business_name": "",
@@ -11257,23 +11274,6 @@
       "Twitter Ads",
       "UTF-8",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "newarc.pro",
-    "title": "New Arc Consulting",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": 63,
-    "crawled_at": "2026-04-10T19:20:20.005349393Z",
-    "technologies": [
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Hasnode",
-      "UTF-8",
-      "shadcn ui"
     ]
   }
 ]

@@ -1,5 +1,52 @@
 [
   {
+    "domain": "learnwithivo.com",
+    "title": "Learn with Ivo",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 732,
+    "crawled_at": "2026-12-01T19:12:43.071373859Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "Ghost",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Share Link",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "jewishpeninsula.org",
+    "title": "Home | Jewish Peninsula",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 62,
+    "tech_spend": 10340,
+    "crawled_at": "2026-12-01T13:17:59.305438418Z",
+    "technologies": [
+      "GZIP Module",
+      "Ghost",
+      "GivingFuel",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "OpenResty",
+      "PHP",
+      "RM Education",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "robinrobot.co",
     "title": "Therapeutic Robot for Healthcare Teams | Robin by Expper Technologies",
     "business_name": "",
@@ -13179,60 +13226,6 @@
       "Tailwind CSS",
       "UTF-8",
       "Unsplash",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "brxmobila.ro",
-    "title": "BRX Mobila",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 816,
-    "crawled_at": "2026-04-18T16:32:19.978168362Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "Ghost",
-      "Google My Business",
-      "Google Workspace",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Tailwind CSS",
-      "UTF-8",
-      "Unsplash",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "writtenforus.net",
-    "title": "Written for Us",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 13132,
-    "crawled_at": "2026-04-18T15:56:19.983450607Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Bunny Fonts",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "Ghost",
-      "Linktree",
-      "Microdata for Google Shopping",
-      "Onyx Internet",
-      "OpenResty",
-      "QUIC",
-      "UTF-8",
       "jsDelivr"
     ]
   }

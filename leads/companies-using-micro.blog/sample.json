@@ -7340,25 +7340,5 @@
       "eLand",
       "jQuery"
     ]
-  },
-  {
-    "domain": "xbm.se",
-    "title": "Per Axbom - Creative Director & Communication Theorist • UX & Ethics",
-    "business_name": "",
-    "country": "SWE",
-    "seo_score": 62,
-    "tech_spend": 120,
-    "crawled_at": "2026-04-10T20:24:54.113183535Z",
-    "technologies": [
-      "Alternate Protocol",
-      "GZIP Module",
-      "Micro.blog",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Pico CSS",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
   }
 ]

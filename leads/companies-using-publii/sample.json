@@ -1,5 +1,53 @@
 [
   {
+    "domain": "1uppublishing.com",
+    "title": "1UP Publishing: Books, Virtual Reality Greeting Cards, GIFs, Art | 1uppublishing.com",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 32509,
+    "crawled_at": "2026-12-02T06:44:08.202511555Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon Widgets",
+      "Apture Linking Platform",
+      "Coming Soon Page",
+      "Express",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "Perl",
+      "Publii",
+      "Tailwind CSS",
+      "Thank You",
+      "The Fresh",
+      "Zyro"
+    ]
+  },
+  {
+    "domain": "karlfernandes.com",
+    "title": "Karl Fernandes — Product Designer",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 72,
+    "tech_spend": 3000,
+    "crawled_at": "2026-12-01T20:15:43.182500017Z",
+    "technologies": [
+      "Amazon Link Enchancer",
+      "Amazon Widgets",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "Community",
+      "DAV",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Publii",
+      "Tailwind CSS"
+    ]
+  },
+  {
     "domain": "melodyverityart.com",
     "title": "Welcome - melodyverityart.com",
     "business_name": "",
@@ -7108,26 +7156,6 @@
     ]
   },
   {
-    "domain": "karlfernandes.work",
-    "title": "Karl Fernandes • Selected Work",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": "",
-    "crawled_at": "2026-04-19T01:53:19.98538038Z",
-    "technologies": [
-      "Amazon Link Enchancer",
-      "Amazon Widgets",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Google Analytics",
-      "Google Tag Manager",
-      "InitiativeS",
-      "Publii",
-      "Tailwind CSS"
-    ]
-  },
-  {
     "domain": "chainplayr.com",
     "title": "ChainPlayr — Global Luxury Property Network (€1M+)",
     "business_name": "ChainPlayr — Global Luxury Property Network (€1M+)",
@@ -7832,33 +7860,6 @@
       "Webflow",
       "Website Tonight",
       "ashop"
-    ]
-  },
-  {
-    "domain": "1uppublishing.com",
-    "title": "1UP Publishing: Books, Virtual Reality Greeting Cards, GIFs, Art | 1uppublishing.com",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 32509,
-    "crawled_at": "2026-04-10T21:29:19.986654933Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon Widgets",
-      "Apture Linking Platform",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Express",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Publii",
-      "Tailwind CSS",
-      "Thank You",
-      "The Fresh",
-      "Zyro"
     ]
   }
 ]
