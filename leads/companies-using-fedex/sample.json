@@ -1,5 +1,35 @@
 [
   {
+    "domain": "tracktaco.com",
+    "title": "TrackTaco — Tracking numbers, on demand.",
+    "business_name": "TrackTaco",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 300,
+    "crawled_at": "2026-12-02T14:02:22.72303677Z",
+    "technologies": [
+      "Astro",
+      "DHL Parcel",
+      "DoubleClick Bid Manager",
+      "Express",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "FedEx",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Tailwind CSS",
+      "UPS",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "hmstools.co.in",
     "title": "car motorcycle auto rickshaw special tools puller for bike Special tools for motorcycle car repair and maintenance special purpose tools",
     "business_name": "",
@@ -19533,31 +19563,6 @@
       "WordPress Related Posts",
       "YouTube",
       "eLand",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "fatigueconference2017.com",
-    "title": "10th International Conference on Managing Fatigue",
-    "business_name": "",
-    "country": "BEL",
-    "seo_score": 70,
-    "tech_spend": 141328,
-    "crawled_at": "2026-05-02T22:08:20.005564311Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Apache",
-      "FedEx",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Related Website Sites",
-      "IcoMoon",
-      "M247",
-      "Salesforce Experience Cloud",
-      "University or College",
       "jQuery"
     ]
   }
