@@ -1,5 +1,47 @@
 [
   {
+    "domain": "builtwithcode.com",
+    "title": "- Built With Code",
+    "business_name": "",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 1334,
+    "crawled_at": "2026-12-02T22:37:09.830518426Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Content Delivery Network",
+      "Gridsome",
+      "Idaq",
+      "Instagram Follow Button",
+      "Netlify",
+      "Subversion",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Unsplash",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "bonbox.ca",
+    "title": "Home | BonBox - Staff gifts they’ll love",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 348,
+    "crawled_at": "2026-12-02T00:04:10.08345934Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Gridsome",
+      "Netlify",
+      "Shopify",
+      "Shopify Collabs",
+      "Tailwind CSS",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "vjpnegocios.com.uy",
     "title": "VJP Negocios - Inicio - VJP Negocios",
     "business_name": "",
@@ -11942,68 +11984,6 @@
       "Tailwind CSS",
       "UTF-8",
       "WhatsApp Sharing"
-    ]
-  },
-  {
-    "domain": "gaeldestrem.com",
-    "title": "Gaël Destrem | Senior Full Stack Engineer & Technical Leader",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 24290,
-    "crawled_at": "2026-04-16T00:53:20.018273089Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Express",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Perl",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "Vector Internet Services",
-      "YouTube",
-      "shadcn ui",
-      "symfony PHP Framework"
-    ]
-  },
-  {
-    "domain": "agioweb.com",
-    "title": "Maximize the potential of your most important digital asset -your website. - agioweb",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 95598,
-    "crawled_at": "2026-04-15T23:27:41.863530209Z",
-    "technologies": [
-      "Content Delivery Network",
-      "DAV",
-      "Financial Services Guide",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Instagram Follow Button",
-      "K2F",
-      "KVH",
-      "Netlify",
-      "No-Q",
-      "PWA",
-      "Perl",
-      "QUIC",
-      "SMC",
-      "Subversion",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8",
-      "WhatsApp Sharing",
-      "shadcn ui"
     ]
   }
 ]
