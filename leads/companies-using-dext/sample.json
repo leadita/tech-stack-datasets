@@ -1,5 +1,34 @@
 [
   {
+    "domain": "vanmaliandco.com",
+    "title": "Welcome | Vanmali & Co.",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 3520,
+    "crawled_at": "2026-12-01T14:12:40.928447787Z",
+    "technologies": [
+      "Apache",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "CookieConsent",
+      "DAV",
+      "Dext",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Hugo",
+      "Tailwind CSS",
+      "Xero",
+      "jsDelivr",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "mcinniscpa.com",
     "title": "Home | The McInnis Company Certified Public Accountants",
     "business_name": "",
@@ -5675,35 +5704,6 @@
       "WordPress Related Posts",
       "YouTube",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "vanmaliandco.com",
-    "title": "Welcome | Vanmali & Co.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 3520,
-    "crawled_at": "2026-04-10T14:43:42.053945795Z",
-    "technologies": [
-      "Apache",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "CookieConsent",
-      "DAV",
-      "Dext",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Hugo",
-      "Tailwind CSS",
-      "Xero",
-      "jsDelivr",
-      "shadcn ui"
     ]
   }
 ]
