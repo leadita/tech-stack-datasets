@@ -3269,25 +3269,5 @@
       "Vercel",
       "shadcn ui"
     ]
-  },
-  {
-    "domain": "johnsavory.com",
-    "title": "The Online Portfolio of John Savory",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 10503,
-    "crawled_at": "2026-04-10T23:44:19.983592829Z",
-    "technologies": [
-      "Apache",
-      "Blackboard Open LMS",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "NFOrce Internet",
-      "Tailwind CSS",
-      "Ubuntu",
-      "jQuery"
-    ]
   }
 ]
