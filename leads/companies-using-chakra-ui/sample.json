@@ -1,5 +1,149 @@
 [
   {
+    "domain": "reshiadavan.me",
+    "title": "Reshi Adavan",
+    "business_name": "",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 500,
+    "crawled_at": "2026-12-02T11:56:43.501531117Z",
+    "technologies": [
+      "Chakra UI",
+      "Content Delivery Network",
+      "DAV",
+      "GitHub Hosting",
+      "NFOrce Internet",
+      "Netlify",
+      "Next.js",
+      "Pleroma",
+      "Python",
+      "UTF-8",
+      "University or College",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "kevinpatel.com",
+    "title": "Kevin Patel's OVOU Profile",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 55,
+    "tech_spend": 1960,
+    "crawled_at": "2026-12-02T10:21:40.272938697Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Calendly",
+      "Chakra UI",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Digital Ocean Spaces",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Maps",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Next.js",
+      "PWA",
+      "Pleroma",
+      "Realtor Canada",
+      "Telegram",
+      "Twitter Ads",
+      "UTF-8",
+      "Vector Internet Services",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "reeddelivers.com",
+    "title": "REED",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 20240,
+    "crawled_at": "2026-12-02T03:50:06.18699464Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Chakra UI",
+      "Content Delivery Network",
+      "Instagram Follow Button",
+      "Next.js",
+      "Pleroma",
+      "UTF-8",
+      "Vector Internet Services",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "lulaby.id",
+    "title": "Lulaby - AI Story Diary for Kids | Create Personalized Children's Books",
+    "business_name": "Lulaby",
+    "country": "IDN",
+    "seo_score": 87,
+    "tech_spend": 2400,
+    "crawled_at": "2026-12-02T02:07:57.77027391Z",
+    "technologies": [
+      "Amazon",
+      "Apture Linking Platform",
+      "Chakra UI",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "PWA",
+      "Pleroma",
+      "Sitelinks Search Box",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "felipesq.dev",
+    "title": "Felipe Slaughter-Quintero",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 87,
+    "tech_spend": 3360,
+    "crawled_at": "2026-12-01T23:27:45.621638983Z",
+    "technologies": [
+      "Chakra UI",
+      "Content Delivery Network",
+      "Express",
+      "GitHub Hosting",
+      "Google Related Website Sites",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "UTF-8",
+      "Vercel",
+      "Yandex Hosting"
+    ]
+  },
+  {
+    "domain": "kelly.co.th",
+    "title": "Kelly Agro-Products | Manufacturer of Dehydrated Longan",
+    "business_name": "",
+    "country": "THA",
+    "seo_score": 67,
+    "tech_spend": 2440,
+    "crawled_at": "2026-12-01T17:02:34.489679202Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Chakra UI",
+      "Content Delivery Network",
+      "Financial Services Guide",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "Next.js",
+      "Pleroma",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "qicraft.ee",
     "title": "Home Gym equipment & Commercial Gym machines | Technogym International",
     "business_name": "",
@@ -13127,132 +13271,6 @@
       "Next.js",
       "PWA",
       "Pleroma"
-    ]
-  },
-  {
-    "domain": "faktorreality.sk",
-    "title": "FAKTOR Reality | realitná kancelária",
-    "business_name": "",
-    "country": "SVK",
-    "seo_score": 55,
-    "tech_spend": "",
-    "crawled_at": "2026-08-11T22:27:36.146538964Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Chakra UI",
-      "DAV",
-      "Instagram Follow Button",
-      "Next.js",
-      "OpenResty",
-      "Pleroma"
-    ]
-  },
-  {
-    "domain": "ferilukmansyah.dev",
-    "title": "Feri Lukmansyah",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": 2400,
-    "crawled_at": "2026-08-11T15:42:29.718028371Z",
-    "technologies": [
-      "Chakra UI",
-      "Content Delivery Network",
-      "Next.js",
-      "Onyx Internet",
-      "Pleroma",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "boringautomation.co.uk",
-    "title": "Start Scaling Your Business | Boring Automation",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 240,
-    "crawled_at": "2026-08-11T12:01:51.138555025Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "Better Lead Generation Services",
-      "Chakra UI",
-      "Content Delivery Network",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Next.js",
-      "Pico CSS",
-      "Pleroma",
-      "QUIC",
-      "UTF-8",
-      "Vercel"
-    ]
-  },
-  {
-    "domain": "cassetteai.com",
-    "title": "CassetteAI · Real-time generative audio, on device",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 87,
-    "tech_spend": 3640,
-    "crawled_at": "2026-08-11T10:41:57.647535493Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Chakra UI",
-      "Content Delivery Network",
-      "Express",
-      "Figma",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pleroma",
-      "Python",
-      "Twitter Ads",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "bytelag.com",
-    "title": "Bytelag | Stand out now",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": "",
-    "crawled_at": "2026-08-11T09:43:23.214639319Z",
-    "technologies": [
-      "Chakra UI",
-      "Content Delivery Network",
-      "Instagram Follow Button",
-      "Next.js",
-      "Pleroma",
-      "UTF-8",
-      "Vercel"
-    ]
-  },
-  {
-    "domain": "tgraewe.dev",
-    "title": "Tom's - Homepage",
-    "business_name": "",
-    "country": "DEU",
-    "seo_score": 50,
-    "tech_spend": 3,
-    "crawled_at": "2026-08-11T08:51:02.811523096Z",
-    "technologies": [
-      "Chakra UI",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Next.js",
-      "UTF-8",
-      "University or College",
-      "Vercel"
     ]
   }
 ]
