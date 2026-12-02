@@ -2490,48 +2490,5 @@
       "WordPress Multisite",
       "jQuery"
     ]
-  },
-  {
-    "domain": "thrive.nz",
-    "title": "Thrive CA | Chartered Accountants | Business Advisors",
-    "business_name": "Thrive CA",
-    "country": "NZL",
-    "seo_score": 77,
-    "tech_spend": 8408,
-    "crawled_at": "2026-04-10T17:06:12.89978556Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Active Campaign",
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Aruba",
-      "Circle.so",
-      "Express",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "Font Awesome",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "LeadPages",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand",
-      "jQuery"
-    ]
   }
 ]
