@@ -1,5 +1,75 @@
 [
   {
+    "domain": "smartpricing.uk",
+    "title": "Smartness | Revolutionize your hotel and vacation rental management",
+    "business_name": "Smartness",
+    "country": "ITA",
+    "seo_score": 82,
+    "tech_spend": 1956,
+    "crawled_at": "2026-12-02T09:45:39.346172567Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Booking Affiliate",
+      "Content Delivery Network",
+      "Instagram Follow Button",
+      "Little Hotelier",
+      "Microdata for Google Shopping",
+      "Netlify",
+      "Nuxt.js",
+      "Prismic",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "carlyonbayslsc.com",
+    "title": "Carlyon Bay SLSC",
+    "business_name": "",
+    "country": "",
+    "seo_score": 42,
+    "tech_spend": "",
+    "crawled_at": "2026-12-02T07:42:13.143857359Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Netlify",
+      "Next.js",
+      "Pleroma",
+      "Prismic",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "costanoavc.com",
+    "title": "Costanoa | Costanoa Ventures | Early-stage venture capital firm",
+    "business_name": "",
+    "country": "VEN",
+    "seo_score": 77,
+    "tech_spend": 22820,
+    "crawled_at": "2026-12-02T01:48:43.261887469Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adult Content",
+      "Alternate Protocol",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Content Delivery Network",
+      "Corporate Governance and Regulatory Compliance",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "Nuxt.js",
+      "Oracle Cloud",
+      "Prismic",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "University or College",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "wisemac.com",
     "title": "Experience smart and scalable IoT and Vision solutions",
     "business_name": "",
@@ -278,30 +348,6 @@
       "Twitter Ads",
       "UTF-8",
       "jsDelivr",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "smartness.com",
-    "title": "Smartness | Revolutionize your hotel and vacation rental management",
-    "business_name": "Smartness",
-    "country": "ITA",
-    "seo_score": 77,
-    "tech_spend": 1956,
-    "crawled_at": "2026-11-29T00:55:45.186573849Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Booking Affiliate",
-      "Content Delivery Network",
-      "Instagram Follow Button",
-      "Little Hotelier",
-      "Microdata for Google Shopping",
-      "Netlify",
-      "Nuxt.js",
-      "Prismic",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube",
       "shadcn ui"
     ]
   },
@@ -13276,33 +13322,6 @@
     ]
   },
   {
-    "domain": "costanoa.vc",
-    "title": "Costanoa | Bold Ideas Enduring Companies",
-    "business_name": "",
-    "country": "VEN",
-    "seo_score": 77,
-    "tech_spend": 22820,
-    "crawled_at": "2026-05-13T15:22:20.779597732Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adult Content",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Content Delivery Network",
-      "Corporate Governance and Regulatory Compliance",
-      "DAV",
-      "Google My Business",
-      "Nuxt.js",
-      "Oracle Cloud",
-      "Prismic",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "Vercel"
-    ]
-  },
-  {
     "domain": "digitalsix.co.uk",
     "title": "Digital Six® | Ecommerce Web Development Agency Edinburgh, UK",
     "business_name": "",
@@ -13946,23 +13965,6 @@
       "Pleroma",
       "Prismic",
       "Twitter Ads",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "mdconstruction.biz",
-    "title": "MD Construction | Local Construction in Nebraska | Ogallala, NE",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 47,
-    "tech_spend": "",
-    "crawled_at": "2026-05-11T00:05:55.902532014Z",
-    "technologies": [
-      "Content Delivery Network",
-      "GZIP Module",
-      "Netlify",
-      "Next.js",
-      "Prismic",
       "UTF-8"
     ]
   }

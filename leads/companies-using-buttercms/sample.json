@@ -1,5 +1,31 @@
 [
   {
+    "domain": "devignlabs.com",
+    "title": "DevignLabs | Transforming Ideas into Digital Experiences | DevignLabs",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 2748,
+    "crawled_at": "2026-12-02T08:43:35.239349572Z",
+    "technologies": [
+      "ArvanCloud",
+      "Automattic",
+      "ButterCMS",
+      "Content Delivery Network",
+      "Express",
+      "Google My Business",
+      "Google Workspace",
+      "Microdata for Google Shopping",
+      "Nuxt.js",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "YouTube",
+      "jsDelivr",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "flowersfromyou.net",
     "title": "Flower Delivery - Send Flowers - From You Flowers",
     "business_name": "From You Flowers",
