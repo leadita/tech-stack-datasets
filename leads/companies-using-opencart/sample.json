@@ -1,5 +1,106 @@
 [
   {
+    "domain": "chododo.com",
+    "title": "Your Store",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 30243,
+    "crawled_at": "2026-12-02T14:54:54.805236765Z",
+    "technologies": [
+      "Apache",
+      "Cart.com",
+      "DAV",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "PHP",
+      "QUIC",
+      "StackPath",
+      "Tailwind CSS",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "viva-coffee.eu",
+    "title": "Фабрика за кафе ВИВА А и М ООД",
+    "business_name": "",
+    "country": "BRA",
+    "seo_score": 72,
+    "tech_spend": 75280,
+    "crawled_at": "2026-12-02T08:55:29.247563274Z",
+    "technologies": [
+      "Agoda",
+      "Alternate Protocol",
+      "Cart.com",
+      "Content Delivery Network",
+      "Facebook Conversion Tracking",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "MailChimp",
+      "Nginx",
+      "OpenCart",
+      "QUIC",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "stelov.gr",
+    "title": "Stelov",
+    "business_name": "",
+    "country": "",
+    "seo_score": 40,
+    "tech_spend": 30003,
+    "crawled_at": "2026-12-02T01:48:43.300732363Z",
+    "technologies": [
+      "Cart.com",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Nginx",
+      "OpenCart",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "rpm3d.nl",
+    "title": "RPM 3D | Dé expert in 3D-printer onderdelen & Filament",
+    "business_name": "RPM 3D | Dé expert in 3D-printer onderdelen &amp; Filament",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 75195,
+    "crawled_at": "2026-12-01T22:57:52.905484073Z",
+    "technologies": [
+      "Cart.com",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "OpenCart",
+      "PHP",
+      "Parcel",
+      "Tailwind CSS",
+      "UTF-8",
+      "Webwinkel Keurmerk",
+      "YouTube",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "easylay.xin",
     "title": "Aurora Cloud Intelligent Technology Limited",
     "business_name": "",
@@ -5340,27 +5441,6 @@
       "Twitter Ads",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "benddungplaza.com",
-    "title": "Super Market Grocery Theme",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 75040,
-    "crawled_at": "2026-10-28T04:54:19.790396301Z",
-    "technologies": [
-      "Cart.com",
-      "DAV",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "jQuery"
     ]
   },
   {
@@ -12283,74 +12363,6 @@
       "UTF-8",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "beautytit.com",
-    "title": "We sell cosmetic products",
-    "business_name": "",
-    "country": "CHN",
-    "seo_score": 55,
-    "tech_spend": 30159,
-    "crawled_at": "2026-09-05T01:48:08.025206781Z",
-    "technologies": [
-      "AutoComplete",
-      "Cart.com",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "IcoMoon",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "pathforexport.com",
-    "title": "Path for Export",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 30202,
-    "crawled_at": "2026-09-04T07:14:10.07967804Z",
-    "technologies": [
-      "3 Products",
-      "Apache",
-      "Cart.com",
-      "Express",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "License Buttons",
-      "OpenCart",
-      "QUIC",
-      "Subversion",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "smartplasticware.com",
-    "title": "Smart Plastic Ware",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 67,
-    "tech_spend": 75040,
-    "crawled_at": "2026-09-04T06:19:38.616102669Z",
-    "technologies": [
-      "Apache",
-      "Cart.com",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "jQuery"
     ]
   }
 ]
