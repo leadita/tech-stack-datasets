@@ -1,5 +1,35 @@
 [
   {
+    "domain": "porngpt.cc",
+    "title": "PORNGPT.CC",
+    "business_name": "",
+    "country": "DEU",
+    "seo_score": 60,
+    "tech_spend": 32500,
+    "crawled_at": "2026-12-01T14:02:01.004098071Z",
+    "technologies": [
+      "Adult Content",
+      "Alternate Protocol",
+      "Apple Pay JS",
+      "Bulma",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "EmbedPress",
+      "Endis",
+      "Fireblade",
+      "Google My Business",
+      "KVH",
+      "PHP",
+      "SMC",
+      "Theme In WP",
+      "UTF-8",
+      "University or College",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "westernwildfiresystems.com",
     "title": "Western Wildfire Systems - Premier Wildfire Protection Services | Malibu, CA",
     "business_name": "Western Wildfire Systems, LLC",
@@ -1718,37 +1748,6 @@
       "WordPress",
       "WordPress Multisite",
       "eLand",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "porncum.cc",
-    "title": "PORNCUM.CC",
-    "business_name": "",
-    "country": "ITA",
-    "seo_score": 65,
-    "tech_spend": 125049,
-    "crawled_at": "2026-10-29T19:44:49.181613514Z",
-    "technologies": [
-      "Adult Content",
-      "Alternate Protocol",
-      "Apple Pay JS",
-      "Bulma",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "EmbedPress",
-      "Endis",
-      "Fireblade",
-      "Google My Business",
-      "K2F",
-      "KVH",
-      "PHP",
-      "SMC",
-      "Theme In WP",
-      "UTF-8",
-      "University or College",
-      "WordPress",
-      "WordPress Multisite",
       "jQuery"
     ]
   },
@@ -11099,41 +11098,6 @@
       "eLand",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "weken.cn",
-    "title": "Soccer Jerseys,Basketball Jerseys,Sports Shirts,Soccer Socks,Sports Wear",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 82,
-    "tech_spend": 79168,
-    "crawled_at": "2026-04-10T20:42:41.242850816Z",
-    "technologies": [
-      "17TRACK",
-      "51.la",
-      "Alternate Protocol",
-      "Apple Pay JS",
-      "Aruba",
-      "Cart.com",
-      "Cloudflare",
-      "ETranslate",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Google Analytics",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Subversion",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube",
-      "eLand",
-      "jQuery"
     ]
   }
 ]
