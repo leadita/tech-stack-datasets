@@ -1,12 +1,12 @@
 [
   {
-    "domain": "thetencommandments.org",
+    "domain": "greatwebaddress.com",
     "title": "Digital Real Estate Specialist",
     "business_name": "",
     "country": "",
     "seo_score": 62,
     "tech_spend": 780,
-    "crawled_at": "2026-11-30T12:06:56.758371317Z",
+    "crawled_at": "2026-12-02T05:28:07.146097807Z",
     "technologies": [
       "Amazon CloudFront",
       "ArvanCloud",
@@ -17,6 +17,30 @@
       "GZIP Module",
       "Microdata for Google Shopping",
       "OpenResty",
+      "QUIC",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "muntinlupa.net",
+    "title": "Welcome to PhilippineProperties.com",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 7780,
+    "crawled_at": "2026-12-02T00:34:20.428279658Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Prospective",
       "QUIC",
       "UTF-8",
       "jsDelivr"
@@ -189,30 +213,6 @@
       "Website Tonight",
       "ePages",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "anilao.org",
-    "title": "Welcome to PhilippineProperties.com",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 7780,
-    "crawled_at": "2026-11-26T20:17:36.963689779Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "ArvanCloud",
-      "CloudFront",
-      "Content Delivery Network",
-      "Dynadot",
-      "ElementUI",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Prospective",
-      "QUIC",
-      "UTF-8",
-      "jsDelivr"
     ]
   },
   {
