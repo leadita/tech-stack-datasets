@@ -1,5 +1,28 @@
 [
   {
+    "domain": "norwoodind.com",
+    "title": "Custom Crates New Jersey | Norwood Industries",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 18468,
+    "crawled_at": "2026-12-01T12:27:36.418024568Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Ethy",
+      "Fancybox for WordPress",
+      "Fireblade",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "iongenny.com",
     "title": "IonGenny - Continuous power during outages",
     "business_name": "",
@@ -8274,51 +8297,6 @@
       "QUIC",
       "Twitter Ads",
       "University or College",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "teamm8.tm8.ai",
-    "title": "Sign In",
-    "business_name": "",
-    "country": "",
-    "seo_score": 20,
-    "tech_spend": 189,
-    "crawled_at": "2026-04-10T15:06:34.415872985Z",
-    "technologies": [
-      "Alpine.js",
-      "Django",
-      "ElementUI",
-      "Flat Icon",
-      "Font Awesome",
-      "GZIP Module",
-      "Nginx",
-      "Pleroma",
-      "Tailwind CSS",
-      "UTF-8",
-      "Ubuntu"
-    ]
-  },
-  {
-    "domain": "norwoodind.com",
-    "title": "Custom Crates New Jersey | Norwood Industries",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 18468,
-    "crawled_at": "2026-04-10T14:02:19.985391086Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Ethy",
-      "Fancybox for WordPress",
-      "Fireblade",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
       "reCAPTCHA"
     ]
   }
