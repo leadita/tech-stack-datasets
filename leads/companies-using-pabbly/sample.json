@@ -1,5 +1,28 @@
 [
   {
+    "domain": "scaleacres.in",
+    "title": "Scaleacer",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 60,
+    "tech_spend": 363,
+    "crawled_at": "2026-12-02T07:52:25.101296856Z",
+    "technologies": [
+      "Better Lead Generation Services",
+      "Bulma",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "IcoMoon",
+      "LiteSpeed",
+      "PHP",
+      "Pabbly",
+      "Thank You",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "govindafoundation.org",
     "title": "Shree Ram Vidhyalaya - Best School in Palanpur, N. Gujarat",
     "business_name": "",
@@ -5663,30 +5686,6 @@
       "UTF-8",
       "Vimeo",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "scaleacres.in",
-    "title": "Scaleacer",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 60,
-    "tech_spend": 363,
-    "crawled_at": "2026-04-10T21:59:19.985215056Z",
-    "technologies": [
-      "Better Lead Generation Services",
-      "Bulma",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "IcoMoon",
-      "LiteSpeed",
-      "PHP",
-      "Pabbly",
-      "QUIC",
-      "Thank You",
-      "jsDelivr"
     ]
   }
 ]
