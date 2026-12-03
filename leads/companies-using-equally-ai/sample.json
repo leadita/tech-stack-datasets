@@ -14632,40 +14632,5 @@
       "jsDelivr",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "topnotchtreats.com",
-    "title": "Top Notch Treats | West Georgia vending machines",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 7491,
-    "crawled_at": "2026-04-11T06:14:20.001661609Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Adobe Creative Cloud WebFonts",
-      "Amazon",
-      "Amazon CloudFront",
-      "CDN JS",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Equally AI",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "WF Cookie Consent",
-      "jQuery",
-      "jsDelivr"
-    ]
   }
 ]
