@@ -1,5 +1,31 @@
 [
   {
+    "domain": "longdrivemotors.ca",
+    "title": "Toronto Used Car Dealer | New and Used Car For Sale | Long Drive Motors",
+    "business_name": "TDOT CARS",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 38668,
+    "crawled_at": "2026-12-03T03:44:31.209036048Z",
+    "technologies": [
+      "Carpathia Hosting",
+      "Content Delivery Network",
+      "Dealer.com",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Harbor",
+      "Microdata for Google Shopping",
+      "Netlify",
+      "Next.js",
+      "Onyx Internet",
+      "Perl",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "shedsofliberal.com",
     "title": "Storage Sheds & Trailers in Liberal | Scuba Ventures",
     "business_name": "Scuba Ventures",
@@ -19256,28 +19282,6 @@
       "jQuery",
       "jsDelivr",
       "uPress"
-    ]
-  },
-  {
-    "domain": "yaskawaacdrivedealer.com",
-    "title": "YASKAWA Drive Coimbatore | YASKAWA AC Drive | Servo Motor",
-    "business_name": "Powermag Yaskawa Ac Drive and Servo Motor Dealer in Coimbatore",
-    "country": "IND",
-    "seo_score": 77,
-    "tech_spend": 6000,
-    "crawled_at": "2026-06-02T06:27:45.819271166Z",
-    "technologies": [
-      "Apache",
-      "Dealer.com",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Tailwind CSS",
-      "Vector Internet Services",
-      "WhatsApp Sharing"
     ]
   }
 ]
