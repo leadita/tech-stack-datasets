@@ -10215,34 +10215,5 @@
       "Zoom Video Conferencing",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "oneplusbusinessandtax.com",
-    "title": "Home | One Plus Tax & Accounting, Inc",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 18532,
-    "crawled_at": "2026-04-11T01:08:19.977729708Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Calendly",
-      "Cloudinary",
-      "Express",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "QUIC",
-      "QuickBooks Online",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vector Internet Services",
-      "Zoom Video Conferencing",
-      "reCAPTCHA"
-    ]
   }
 ]
