@@ -1,5 +1,94 @@
 [
   {
+    "domain": "sharmodels.ru",
+    "title": "SHAR Models",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 30216,
+    "crawled_at": "2026-12-03T14:01:32.368847748Z",
+    "technologies": [
+      "Cart.com",
+      "IcoMoon",
+      "OpenCart",
+      "Tailwind CSS",
+      "UTF-8",
+      "Yandex Hosting",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "respect-store.com.ua",
+    "title": "Respect",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": "",
+    "crawled_at": "2026-12-03T12:35:27.708657005Z",
+    "technologies": [
+      "Instagram Follow Button",
+      "Nginx",
+      "OpenCart",
+      "QUIC",
+      "Telegram",
+      "UTF-8",
+      "WhatsApp Sharing",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "dizelstore.ru",
+    "title": "Топливная аппаратура в Ногинске",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 84096,
+    "crawled_at": "2026-12-02T21:24:22.01789451Z",
+    "technologies": [
+      "ADFOX",
+      "Cart.com",
+      "GZIP Module",
+      "IcoMoon",
+      "JivoSite",
+      "Nginx",
+      "OpenCart",
+      "PHP",
+      "Tailwind CSS",
+      "UTF-8",
+      "Yandex Hosting",
+      "Yandex Metrika",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "indushairextensions.com",
+    "title": "Indus Hair Extensions - Shop Now",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 75508,
+    "crawled_at": "2026-12-02T17:14:44.984894557Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Apache",
+      "AutoComplete",
+      "Cart.com",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Mautic",
+      "OpenCart",
+      "QUIC",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "chododo.com",
     "title": "Your Store",
     "business_name": "",
@@ -12261,108 +12350,6 @@
       "Wangsu",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "braceljewels.com",
-    "title": "Bracel Jewels",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 30003,
-    "crawled_at": "2026-09-06T06:32:22.861628198Z",
-    "technologies": [
-      "Cart.com",
-      "Express",
-      "Google Cloud DNS",
-      "Google Font API",
-      "LiteSpeed",
-      "OpenCart",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "loter.com.ua",
-    "title": "«Лотер» — якісні вироби з дерева",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 76708,
-    "crawled_at": "2026-09-06T04:17:27.024907789Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Apache",
-      "AutoComplete",
-      "Cart.com",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "ethoscreations.com",
-    "title": "Ethos Creations",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 30280,
-    "crawled_at": "2026-09-05T19:43:56.293995072Z",
-    "technologies": [
-      "Aruba",
-      "CDN JS",
-      "Cart.com",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Elfsight",
-      "Font Awesome",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Lightwidget",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "W3.CSS",
-      "eLand",
-      "jQuery",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "crawleyshedsandcabins.co.uk",
-    "title": "Crawley Sheds and Cabins",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 75040,
-    "crawled_at": "2026-09-05T09:01:12.713823915Z",
-    "technologies": [
-      "Apache",
-      "Cart.com",
-      "Google Cloud DNS",
-      "Google Font API",
-      "OpenCart",
-      "PHP",
-      "Tailwind CSS",
-      "UTF-8",
-      "jQuery",
-      "jsDelivr"
     ]
   }
 ]
