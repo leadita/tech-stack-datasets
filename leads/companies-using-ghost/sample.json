@@ -1,5 +1,27 @@
 [
   {
+    "domain": "eio-strategies.com",
+    "title": "Enterprise Infrastructure & Operations Strategies",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 65,
+    "tech_spend": 3060,
+    "crawled_at": "2026-12-02T22:45:56.613834857Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "Ghost",
+      "InitiativeS",
+      "OpenResty",
+      "QUIC",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "learnwithivo.com",
     "title": "Learn with Ivo",
     "business_name": "",
@@ -4914,29 +4936,6 @@
       "QUIC",
       "UTF-8",
       "Ubuntu",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "axistra.co",
-    "title": "Axistra Group – Improving enterprise I&O outcomes and business impact",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 3060,
-    "crawled_at": "2026-09-05T13:43:06.847304053Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "Ghost",
-      "InitiativeS",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "QUIC",
-      "UTF-8",
       "jsDelivr"
     ]
   },

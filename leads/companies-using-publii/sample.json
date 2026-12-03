@@ -1,5 +1,63 @@
 [
   {
+    "domain": "gorgerowing.ca",
+    "title": "Gorge Narrows Rowing - GNRC",
+    "business_name": "",
+    "country": "SYC",
+    "seo_score": 77,
+    "tech_spend": 2549,
+    "crawled_at": "2026-12-03T05:10:00.860233932Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Fastly",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Publii",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "seven17systems.com",
+    "title": "Customer Experience - Seven17 Systems",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 15377,
+    "crawled_at": "2026-12-03T00:32:53.872527666Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Microdata for Google Shopping",
+      "Netlify",
+      "Ntent",
+      "Publii",
+      "RawGit",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
+    "domain": "less-project.com",
+    "title": "LESS project",
+    "business_name": "LESS project",
+    "country": "",
+    "seo_score": 25,
+    "tech_spend": 49,
+    "crawled_at": "2026-12-02T15:18:53.289392542Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "1uppublishing.com",
     "title": "1UP Publishing: Books, Virtual Reality Greeting Cards, GIFs, Art | 1uppublishing.com",
     "business_name": "",
@@ -7775,91 +7833,6 @@
       "WordPress SEO Structured Data Schema Plugin",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "gorgerowing.ca",
-    "title": "Gorge Narrows Rowing - GNRC",
-    "business_name": "",
-    "country": "SYC",
-    "seo_score": 67,
-    "tech_spend": 2549,
-    "crawled_at": "2026-04-11T06:50:19.978135605Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Fastly",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Publii",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "less-project.com",
-    "title": "LESS project",
-    "business_name": "LESS project",
-    "country": "",
-    "seo_score": 30,
-    "tech_spend": 49,
-    "crawled_at": "2026-04-11T01:02:19.977471998Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "cmscrawler.com",
-    "title": "Discover top CMS and web builders",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 382095,
-    "crawled_at": "2026-04-11T00:50:19.99043254Z",
-    "technologies": [
-      "Adobe Experience Manager",
-      "Adobe GoLive",
-      "BunnyCDN",
-      "BunnyCDN General",
-      "CDN JS",
-      "Cart.com",
-      "Clearbit",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Contentful",
-      "Contentstack",
-      "Craft",
-      "Directus",
-      "Drupal",
-      "GoDaddy",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Gridsome",
-      "Hexo",
-      "Jekyll",
-      "Netlify",
-      "PHP",
-      "PrestaShop",
-      "Publii",
-      "RM Education",
-      "Sanity",
-      "Shopify",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Unicorn Platform",
-      "Volusion Live Chat",
-      "Webflow",
-      "Website Tonight",
-      "ashop"
     ]
   }
 ]

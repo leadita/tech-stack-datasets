@@ -1,5 +1,27 @@
 [
   {
+    "domain": "kariukigeorge.me",
+    "title": "Kariuki George",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 19588,
+    "crawled_at": "2026-12-02T21:36:14.713634334Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Cloudinary",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Hasnode",
+      "Instagram Follow Button",
+      "Next.js",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "newarc.pro",
     "title": "New Arc Consulting",
     "business_name": "",
@@ -11252,28 +11274,6 @@
       "Vercel",
       "eLand",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "kariukigeorge.me",
-    "title": "Kariuki George",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 19588,
-    "crawled_at": "2026-04-11T03:41:20.003027007Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cloudinary",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Hasnode",
-      "Instagram Follow Button",
-      "Next.js",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vercel"
     ]
   }
 ]
