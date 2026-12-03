@@ -8272,32 +8272,5 @@
       "QUIC",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "mirandatrainingsolutions.com",
-    "title": "Miranda Training Solutions - Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 32308,
-    "crawled_at": "2026-04-11T01:29:50.307509297Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "B12",
-      "DAV",
-      "Django",
-      "Fireblade",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "InitiativeS",
-      "Instagram Follow Button",
-      "Perl",
-      "QUIC",
-      "Twitter Ads",
-      "University or College",
-      "reCAPTCHA"
-    ]
   }
 ]
