@@ -1,5 +1,27 @@
 [
   {
+    "domain": "temple-group.com",
+    "title": "Temple Financial Group -",
+    "business_name": "",
+    "country": "",
+    "seo_score": 42,
+    "tech_spend": 100000,
+    "crawled_at": "2026-12-02T19:51:32.346282836Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Broadridge",
+      "EmbedPress",
+      "Express",
+      "PHP",
+      "Theme In WP",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "advisorstream.com",
     "title": "AdvisorStream - Digital Marketing Automation for Financial Advisors",
     "business_name": "",
@@ -2972,27 +2994,6 @@
       "UTF-8",
       "Yahoo Image CDN",
       "Yahoo Web Analytics"
-    ]
-  },
-  {
-    "domain": "temple-group.com",
-    "title": "Temple Financial Group -",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 100000,
-    "crawled_at": "2026-04-11T02:53:20.015141434Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Broadridge",
-      "Express",
-      "PHP",
-      "Theme In WP",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]
