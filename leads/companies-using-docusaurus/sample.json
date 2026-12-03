@@ -1,5 +1,89 @@
 [
   {
+    "domain": "damia.ai",
+    "title": "AuxoAI - Build Your Next AI Solutions | AuxoAI",
+    "business_name": "AuxoAI",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 663,
+    "crawled_at": "2026-12-03T20:16:40.783095723Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "LinkedIn Insights",
+      "LinkedIn Pixel",
+      "Microdata for Google Shopping",
+      "Microsoft Clarity",
+      "Perl",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "predragtasevski.com",
+    "title": "Predrag Tasevski",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 17520,
+    "crawled_at": "2026-12-03T13:05:10.132957646Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apache",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "Fireblade",
+      "GZIP Module",
+      "GitHub Hosting",
+      "GoatCounter",
+      "License Buttons",
+      "Mastodon",
+      "Microdata for Google Shopping",
+      "PWA",
+      "Python",
+      "QUIC",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "jsDelivr",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "stefangerasch.de",
+    "title": "Stefan Gerasch — Freelance Senior Software Engineer",
+    "business_name": "",
+    "country": "DEU",
+    "seo_score": 77,
+    "tech_spend": 2390,
+    "crawled_at": "2026-12-03T00:23:20.099593314Z",
+    "technologies": [
+      "ASP.NET Core",
+      "Alternate Protocol",
+      "Apache",
+      "DAV",
+      "Docusaurus",
+      "GitHub Hosting",
+      "Java EE",
+      "Nginx",
+      "PHP",
+      "Twitter Ads",
+      "Visual Studio",
+      "symfony PHP Framework"
+    ]
+  },
+  {
     "domain": "hoefler-it-solutions.de",
     "title": "Hoefler IT Solutions",
     "business_name": "",
@@ -12818,65 +12902,6 @@
       "Twitter Ads",
       "UTF-8",
       "University or College"
-    ]
-  },
-  {
-    "domain": "autumnai.com",
-    "title": "Autumn AI — The AI maximalist sales platform.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 471,
-    "crawled_at": "2026-04-23T04:43:40.135933137Z",
-    "technologies": [
-      "Calendly",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Docusaurus",
-      "GitHub Hosting",
-      "Next.js",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "gamerank.io",
-    "title": "GameRank",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": "",
-    "crawled_at": "2026-04-22T22:23:19.977437257Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Docusaurus",
-      "GZIP Module",
-      "Perl",
-      "Tailwind CSS",
-      "UTF-8",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "archischool.in",
-    "title": "Archi School | Archi School",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": "",
-    "crawled_at": "2026-04-22T22:16:52.621586671Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Perl",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel"
     ]
   }
 ]
