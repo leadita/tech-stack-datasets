@@ -1,5 +1,23 @@
 [
   {
+    "domain": "paweljw.al",
+    "title": "Hi! | Paweł J. Wal",
+    "business_name": "",
+    "country": "",
+    "seo_score": 42,
+    "tech_spend": "",
+    "crawled_at": "2026-12-03T10:27:37.818524054Z",
+    "technologies": [
+      "Better Stack",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Next.js",
+      "Pleroma",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "atlantic-works.com",
     "title": "AI Adoption & Technology Systems | Atlantic Canada | AtlanticWorks",
     "business_name": "AtlanticWorks Digital Solutions",
@@ -4440,24 +4458,6 @@
       "UTF-8",
       "YouTube",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "steamshard.net",
-    "title": "Hi! | Paweł J. Wal",
-    "business_name": "",
-    "country": "",
-    "seo_score": 27,
-    "tech_spend": "",
-    "crawled_at": "2026-04-19T03:26:19.98453385Z",
-    "technologies": [
-      "Better Stack",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Next.js",
-      "Pleroma",
-      "UTF-8",
-      "Vercel"
     ]
   },
   {
