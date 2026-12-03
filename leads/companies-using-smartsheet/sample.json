@@ -16676,48 +16676,5 @@
       "jsDelivr",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "mn-ca.org",
-    "title": "Minnesota Corrections Association - Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 65,
-    "tech_spend": 106440,
-    "crawled_at": "2026-04-11T03:38:19.984210526Z",
-    "technologies": [
-      "501c3 Status Nonprofit",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Contento",
-      "DoubleClick Bid Manager",
-      "Ecwid Ecommerce Shopping Cart",
-      "Font Awesome",
-      "Forethought",
-      "GZIP Module",
-      "GetResponse",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Maps",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Kitco",
-      "Smartsheet",
-      "Storyblocks",
-      "Twitter Ads",
-      "UTF-8",
-      "UserVoice",
-      "Wild Apricot",
-      "YouTube",
-      "Zendesk Embeddables",
-      "elevio",
-      "reCAPTCHA"
-    ]
   }
 ]

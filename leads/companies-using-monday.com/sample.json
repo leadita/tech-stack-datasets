@@ -1,5 +1,53 @@
 [
   {
+    "domain": "shyinbar.com",
+    "title": "Shy Inbar",
+    "business_name": "",
+    "country": "",
+    "seo_score": 42,
+    "tech_spend": "",
+    "crawled_at": "2026-12-03T20:04:39.791269465Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Instagram Follow Button",
+      "Netlify",
+      "UTF-8",
+      "monday.com"
+    ]
+  },
+  {
+    "domain": "brokersfirst.ca",
+    "title": "RFA - Brokers",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 22896,
+    "crawled_at": "2026-12-03T15:27:01.138739843Z",
+    "technologies": [
+      "Apture Linking Platform",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Corporate Governance and Regulatory Compliance",
+      "Directus",
+      "Fireblade",
+      "Formstack",
+      "Google",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "InitiativeS",
+      "Instagram Follow Button",
+      "NFOrce Internet",
+      "Next.js",
+      "Radix UI",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube",
+      "monday.com",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "axiomadjusters.com",
     "title": "Axiom Insurance Adjusters",
     "business_name": "Axiom Insurance Adjusters",
@@ -17900,59 +17948,6 @@
       "WordPress Multisite",
       "jQuery",
       "jsDelivr",
-      "monday.com"
-    ]
-  },
-  {
-    "domain": "jameshatt.com",
-    "title": "James Hatt",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 60,
-    "tech_spend": 5369,
-    "crawled_at": "2026-11-01T02:56:47.585402642Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "DAV",
-      "Fabrik",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Instagram Follow Button",
-      "K2F",
-      "Microsoft Azure",
-      "No-Q",
-      "QUIC",
-      "Show.co",
-      "UTF-8",
-      "University or College",
-      "eLand",
-      "jQuery",
-      "monday.com"
-    ]
-  },
-  {
-    "domain": "bridgebotai.com",
-    "title": "Bridge Bot AI - AI-Powered monday.com Integration & Automation",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 7890,
-    "crawled_at": "2026-11-01T02:35:56.768871423Z",
-    "technologies": [
-      "AI Log",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Amazon S3 CDN",
-      "CDN JS",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microdata for Google Shopping",
       "monday.com"
     ]
   }
