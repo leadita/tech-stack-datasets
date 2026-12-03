@@ -1,5 +1,32 @@
 [
   {
+    "domain": "cactuscreekanimalhospital.com",
+    "title": "Veterinarian in Henderson, NV | Cactus Creek Animal Hospital – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 65380,
+    "crawled_at": "2026-12-02T14:20:30.955118975Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Express",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "Monetate",
+      "QUIC",
+      "Tailwind CSS",
+      "Visual Studio",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "littlethrashers.com",
     "title": "Thursday Boot Company | Handcrafted with Integrity",
     "business_name": "Thursday Boot Company",
@@ -17533,34 +17560,6 @@
     "seo_score": 77,
     "tech_spend": 65380,
     "crawled_at": "2026-04-11T19:47:19.979739307Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Microsoft Azure",
-      "Microsoft IIS",
-      "Monetate",
-      "Tailwind CSS",
-      "Visual Studio",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "cactuscreekanimalhospital.com",
-    "title": "Veterinarian in Henderson, NV | Cactus Creek Animal Hospital – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 65380,
-    "crawled_at": "2026-04-11T00:38:20.009699584Z",
     "technologies": [
       "AJAX Libraries API",
       "Express",
