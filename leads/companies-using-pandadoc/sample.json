@@ -1,5 +1,68 @@
 [
   {
+    "domain": "lawfirmarchitect.com",
+    "title": "Law Firm Architects | Firms That Don't Run on Burnout®",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 87,
+    "tech_spend": 13048,
+    "crawled_at": "2026-12-04T09:53:59.170859229Z",
+    "technologies": [
+      "Airtable",
+      "Asana",
+      "Calendly",
+      "ClickUp",
+      "Content Delivery Network",
+      "Facebook Conversion Tracking",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Google Workspace",
+      "Microsoft Clarity",
+      "Netlify",
+      "Next.js",
+      "OpenAI",
+      "PandaDoc",
+      "Slack",
+      "UTF-8",
+      "Vine Embed",
+      "monday.com"
+    ]
+  },
+  {
+    "domain": "mgproposaluploadscc.com",
+    "title": "MG Proposal Uploads",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 55,
+    "tech_spend": 728,
+    "crawled_at": "2026-12-04T01:19:27.61413347Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Elementor",
+      "EmbedPress",
+      "Hello Elementor",
+      "Jetpack",
+      "LiteSpeed",
+      "NFOrce Internet",
+      "PHP",
+      "PandaDoc",
+      "Theme In WP",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "WordPress Stats",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "digitalpipelineinc.com",
     "title": "Digital Pipeline | Payday Loan Software",
     "business_name": "",
@@ -2354,32 +2417,6 @@
     ]
   },
   {
-    "domain": "doyouevenlaw.com",
-    "title": "AI Agents for Law Firms That Actually Work | LFA",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 11848,
-    "crawled_at": "2026-04-23T01:17:20.013423063Z",
-    "technologies": [
-      "Airtable",
-      "Asana",
-      "Calendly",
-      "ClickUp",
-      "Content Delivery Network",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Workspace",
-      "Microsoft 365",
-      "Netlify",
-      "PandaDoc",
-      "UTF-8",
-      "Vine Embed",
-      "monday.com"
-    ]
-  },
-  {
     "domain": "salesguild.co",
     "title": "SalesGuild: Revenue Engineering for B2B Organizations",
     "business_name": "",
@@ -2638,33 +2675,6 @@
       "YouTube",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "mgproposaluploadscc.com",
-    "title": "MG Proposal Uploads",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 55,
-    "tech_spend": 728,
-    "crawled_at": "2026-04-11T14:53:19.982299634Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Elementor",
-      "EmbedPress",
-      "Hello Elementor",
-      "Jetpack",
-      "LiteSpeed",
-      "NFOrce Internet",
-      "PHP",
-      "PandaDoc",
-      "QUIC",
-      "Theme In WP",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Stats",
-      "jQuery"
     ]
   }
 ]
