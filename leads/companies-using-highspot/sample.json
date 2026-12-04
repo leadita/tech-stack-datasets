@@ -1,5 +1,31 @@
 [
   {
+    "domain": "chadmavery.net",
+    "title": "Chad Avery | Business Solutions Consultant | Packaging & Automation – Ferguson Industrial",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 58640,
+    "crawled_at": "2026-12-04T19:44:04.365629225Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "DAV",
+      "Fastly",
+      "Fireblade",
+      "GZIP Module",
+      "Google",
+      "Google Cloud DNS",
+      "Google Cloud Storage",
+      "Google Font API",
+      "Google My Business",
+      "Highspot",
+      "Microsoft 365",
+      "OpenResty",
+      "QUIC",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "ritualcapital.com",
     "title": "Ritual Capital",
     "business_name": "",
@@ -1652,35 +1678,6 @@
       "Wix Media",
       "eLand",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "chadmavery.net",
-    "title": "Chad Avery | Business Solutions Consultant | Packaging & Automation – Ferguson Industrial",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 88640,
-    "crawled_at": "2026-04-11T22:23:20.000966056Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "DAV",
-      "Fastly",
-      "Fireblade",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Font API",
-      "Google My Business",
-      "Highspot",
-      "Microsoft 365",
-      "OpenResty",
-      "Q4Web",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vector Internet Services"
     ]
   }
 ]
