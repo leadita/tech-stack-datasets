@@ -1,5 +1,143 @@
 [
   {
+    "domain": "chansystems.com",
+    "title": "Home | Chan Systems",
+    "business_name": "",
+    "country": "IDN",
+    "seo_score": 60,
+    "tech_spend": 156,
+    "crawled_at": "2026-12-04T21:16:46.6266906Z",
+    "technologies": [
+      "Apache",
+      "Apache Tomcat JK",
+      "Drupal",
+      "IcoMoon",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "segoia.net",
+    "title": "Asociația Segoia",
+    "business_name": "",
+    "country": "",
+    "seo_score": 45,
+    "tech_spend": "",
+    "crawled_at": "2026-12-04T17:04:20.943394548Z",
+    "technologies": [
+      "Apache",
+      "Apache Tomcat JK",
+      "Apple Auto Link Maker",
+      "GZIP Module",
+      "Google My Business",
+      "Google Play",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "myriamcuadros.com",
+    "title": "Myriam Cuadros : Royal LePage Nanaimo Realty : Home",
+    "business_name": "",
+    "country": "SYC",
+    "seo_score": 75,
+    "tech_spend": 41636,
+    "crawled_at": "2026-12-04T17:04:20.882115758Z",
+    "technologies": [
+      "Apache",
+      "Apache Tomcat JK",
+      "Financial Services Guide",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Related Website Sites",
+      "Instagram Follow Button",
+      "Line2",
+      "Microdata for Google Shopping",
+      "Pexels",
+      "QUIC",
+      "RealPage",
+      "UTF-8",
+      "University or College",
+      "Unsplash",
+      "YouTube",
+      "myRealPage"
+    ]
+  },
+  {
+    "domain": "integrity-vision.com",
+    "title": "Integrity Vision: Advanced Solutions for Your Safer Business",
+    "business_name": "Integrity Vision",
+    "country": "UKR",
+    "seo_score": 87,
+    "tech_spend": 39567,
+    "crawled_at": "2026-12-04T14:56:23.321321519Z",
+    "technologies": [
+      "501c3 Status Nonprofit",
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apache",
+      "Apache Tomcat JK",
+      "Autoptimize",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Turnstile",
+      "EmbedPress",
+      "Fireblade",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Java EE",
+      "Microdata for Google Shopping",
+      "Oracle Cloud",
+      "Pico CSS",
+      "Polylang",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "UTF-8",
+      "Woo Themes",
+      "WooCommerce Checkout",
+      "WordPress",
+      "WordPress Multisite",
+      "YouTube",
+      "jQuery",
+      "mod_pagespeed",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "seadrive.hr",
+    "title": "Welcome to Sea Drive | Sea Drive",
+    "business_name": "",
+    "country": "HRV",
+    "seo_score": 60,
+    "tech_spend": 519,
+    "crawled_at": "2026-12-04T08:27:25.199722839Z",
+    "technologies": [
+      "Amazon",
+      "Amazon S3 CDN",
+      "Apache",
+      "Apache Tomcat JK",
+      "AutoComplete",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "GZIP Module",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Storyblocks",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "sailing360.com",
     "title": "Yacht Charter Croatia | Sailing School & Academy – Sailing360 - Sailing 360",
     "business_name": "",
@@ -6355,25 +6493,6 @@
     ]
   },
   {
-    "domain": "segoia.ro",
-    "title": "Asociația Segoia",
-    "business_name": "",
-    "country": "",
-    "seo_score": 35,
-    "tech_spend": "",
-    "crawled_at": "2026-09-08T01:22:40.319121662Z",
-    "technologies": [
-      "Apache",
-      "Apache Tomcat JK",
-      "Apple Auto Link Maker",
-      "GZIP Module",
-      "Google My Business",
-      "Google Play",
-      "UTF-8",
-      "jQuery"
-    ]
-  },
-  {
     "domain": "pmiovoc.org",
     "title": "Home | PMI Ottawa Valley Outaouais Chapter",
     "business_name": "",
@@ -10852,23 +10971,6 @@
     ]
   },
   {
-    "domain": "chan-systems.com",
-    "title": "Home | Chan Systems",
-    "business_name": "",
-    "country": "IDN",
-    "seo_score": 45,
-    "tech_spend": 156,
-    "crawled_at": "2026-05-08T14:56:19.987256749Z",
-    "technologies": [
-      "Apache",
-      "Apache Tomcat JK",
-      "Drupal",
-      "IcoMoon",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
     "domain": "java360.nl",
     "title": "JAVA360 | Creating high quality Enterprise software solutions",
     "business_name": "",
@@ -14552,79 +14654,6 @@
       "Tailwind CSS",
       "Twitter Ads",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "parmarmicro.in",
-    "title": "PARMAR MICRO CARE FOUNDATION",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 65,
-    "tech_spend": 508,
-    "crawled_at": "2026-04-12T15:38:20.024478002Z",
-    "technologies": [
-      "Apache",
-      "Apache Tomcat JK",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "optomus.com",
-    "title": "Web Design & Development Taranaki: Optomus",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 57,
-    "tech_spend": 500,
-    "crawled_at": "2026-04-12T12:02:19.983986396Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Apache Tapestry",
-      "Apache Tomcat JK",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "UTF-8",
-      "Yellow Pages Canada"
-    ]
-  },
-  {
-    "domain": "adamkierat.pl",
-    "title": "Adam Kierat — Infrastructure Tech Lead | Azure & Kubernetes",
-    "business_name": "",
-    "country": "POL",
-    "seo_score": 82,
-    "tech_spend": 30252,
-    "crawled_at": "2026-04-12T05:50:19.9805498Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Apache",
-      "Apache Tomcat JK",
-      "Astro",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Fireblade",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "PagerDuty",
-      "Python",
-      "UTF-8",
-      "University or College"
     ]
   }
 ]
