@@ -1,5 +1,40 @@
 [
   {
+    "domain": "2080nonprofits.org",
+    "title": "Home | 20/80 Nonprofits",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 28086,
+    "crawled_at": "2026-12-04T10:49:24.078855639Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "Cloudflare",
+      "Content Delivery Network",
+      "DAV",
+      "DC74",
+      "Express",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "PWA",
+      "QUIC",
+      "SMC",
+      "Seflow Italy",
+      "Sentry",
+      "SiteW",
+      "UTF-8",
+      "Unbounce",
+      "Vector Internet Services",
+      "Wix",
+      "Wix Media",
+      "mlcom"
+    ]
+  },
+  {
     "domain": "toonimoteam.com",
     "title": "Digital Adoption Platform for AI Transformation | Toonimo",
     "business_name": "Toonimo",
@@ -3402,39 +3437,6 @@
       "jQuery",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "2080nonprofits.org",
-    "title": "Home | 20/80 Nonprofits",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 27286,
-    "crawled_at": "2026-04-11T19:08:19.996558197Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "DAV",
-      "Express",
-      "Fastly",
-      "Fastly CDN",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PWA",
-      "QUIC",
-      "SMC",
-      "Sentry",
-      "SiteW",
-      "UTF-8",
-      "Unbounce",
-      "Vector Internet Services",
-      "Wix",
-      "Wix Media",
-      "mlcom"
     ]
   }
 ]
