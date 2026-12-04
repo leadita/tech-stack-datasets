@@ -1,5 +1,57 @@
 [
   {
+    "domain": "lumenmuseum.it",
+    "title": "Lumen",
+    "business_name": "",
+    "country": "ITA",
+    "seo_score": 67,
+    "tech_spend": 1380,
+    "crawled_at": "2026-12-04T10:24:53.159717261Z",
+    "technologies": [
+      "Azion",
+      "DAV",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "LinkedIn Pixel",
+      "Nginx",
+      "Nuxt.js",
+      "Perl",
+      "Prismic",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Ubuntu"
+    ]
+  },
+  {
+    "domain": "coolplus.ai",
+    "title": "CoolPlus | Trustworthy Resources for Australian Teachers",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 72,
+    "tech_spend": 41920,
+    "crawled_at": "2026-12-04T06:56:07.038573206Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Content Delivery Network",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "KVH",
+      "NFOrce Internet",
+      "Next.js",
+      "Pleroma",
+      "Prismic",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vector Internet Services",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "mirabilys.com",
     "title": "Mirabilys - We Operate, Not Just Advise",
     "business_name": "Mirabilys",
@@ -13948,44 +14000,6 @@
       "Tailwind CSS",
       "UTF-8",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "geoform.uk",
-    "title": "Groundworks Contractors in South West England | Geoform",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": "",
-    "crawled_at": "2026-05-11T17:53:19.994890072Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Next.js",
-      "Pleroma",
-      "Prismic",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "rvssportsacademy.com",
-    "title": "Home | RVS Sports Academy",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 57,
-    "tech_spend": "",
-    "crawled_at": "2026-05-11T17:38:09.094725329Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Next.js",
-      "Pleroma",
-      "Prismic",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel"
     ]
   }
 ]
