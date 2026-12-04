@@ -5577,42 +5577,5 @@
       "YouTube",
       "intakeQ"
     ]
-  },
-  {
-    "domain": "connecticutmedicalbilling.com",
-    "title": "Expert Medical Billing Company - Connecticut Medical Billing",
-    "business_name": "Connecticut Medical Billing",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 4794,
-    "crawled_at": "2026-04-11T14:38:19.978387887Z",
-    "technologies": [
-      "Alternate Protocol",
-      "AutoComplete",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Elementor",
-      "EmbedPress",
-      "Font Awesome",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PHP",
-      "Pico CSS",
-      "QUIC",
-      "Royal Elementor Addons",
-      "Theme In WP",
-      "TherapyNotes",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery",
-      "reCAPTCHA"
-    ]
   }
 ]
