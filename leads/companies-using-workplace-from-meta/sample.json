@@ -1,5 +1,40 @@
 [
   {
+    "domain": "desknote.com",
+    "title": "DeskNote - Write and Send Handwritten Digital Notecards",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 16698,
+    "crawled_at": "2026-12-04T01:05:04.135372226Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon S3 CDN",
+      "Animate It",
+      "App Store",
+      "CloudFront",
+      "Cloudflare",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Jetboost",
+      "Prospective",
+      "QUIC",
+      "Storyblocks",
+      "Twitter Ads",
+      "UTF-8",
+      "WF Cookie Consent",
+      "Workplace from Meta"
+    ]
+  },
+  {
     "domain": "friendlyworkplace.com",
     "title": "Friendly Workplace | Employer Recognition Program",
     "business_name": "",
@@ -8234,41 +8269,6 @@
       "WordPress Multisite",
       "Workplace from Meta",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "desknote.com",
-    "title": "DeskNote - Write and Send Handwritten Digital Notecards",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 16698,
-    "crawled_at": "2026-04-11T14:50:19.988344249Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon S3 CDN",
-      "Animate It",
-      "App Store",
-      "CloudFront",
-      "Cloudflare",
-      "Content Delivery Network",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Jetboost",
-      "Prospective",
-      "QUIC",
-      "Storyblocks",
-      "Twitter Ads",
-      "UTF-8",
-      "WF Cookie Consent",
-      "Workplace from Meta"
     ]
   }
 ]
