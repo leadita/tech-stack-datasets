@@ -1,5 +1,39 @@
 [
   {
+    "domain": "amherstcollision.ca",
+    "title": "Taylor Ford Amherst | Ford Dealership in Amherst",
+    "business_name": "Taylor Ford Amherst",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 75517,
+    "crawled_at": "2026-12-03T23:04:56.981256944Z",
+    "technologies": [
+      "Alternate Protocol",
+      "DealerInspire",
+      "DealerSites",
+      "Express",
+      "Fastly",
+      "Financial Services Guide",
+      "Font Awesome",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "ISO/IEC 8859",
+      "IcoMoon",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "No-Q",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8",
+      "iAPPS"
+    ]
+  },
+  {
     "domain": "peterboroughvw.ca",
     "title": "Peterborough Volkswagen | Volkswagen Dealership in Peterborough",
     "business_name": "Peterborough Volkswagen",
@@ -6390,37 +6424,6 @@
       "Thank You",
       "Twitter Ads",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "taylorfordamherst.ca",
-    "title": "Taylor Ford Amherst | Ford Dealership in Amherst",
-    "business_name": "",
-    "country": "",
-    "seo_score": 82,
-    "tech_spend": 73687,
-    "crawled_at": "2026-05-20T10:10:01.245843825Z",
-    "technologies": [
-      "Alternate Protocol",
-      "DealerInspire",
-      "DealerSites",
-      "Express",
-      "Fastly",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "ISO/IEC 8859",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8",
-      "iAPPS"
     ]
   },
   {
