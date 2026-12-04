@@ -1,12 +1,32 @@
 [
   {
-    "domain": "nemelyn.com",
+    "domain": "inbacklink.com",
+    "title": "Inbacklink - In Backlink - @inbacklink",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 11136,
+    "crawled_at": "2026-12-04T01:54:07.003606391Z",
+    "technologies": [
+      "Commission Junction",
+      "Dynadot",
+      "ETranslate",
+      "Express",
+      "Fireblade",
+      "GTranslate",
+      "Google My Business",
+      "Negate",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "websiteaddress.org",
     "title": "Digital Real Estate Specialist",
     "business_name": "",
     "country": "",
     "seo_score": 62,
     "tech_spend": 780,
-    "crawled_at": "2026-12-03T02:50:55.241752431Z",
+    "crawled_at": "2026-12-04T00:54:32.183654614Z",
     "technologies": [
       "Amazon CloudFront",
       "ArvanCloud",
@@ -18,6 +38,31 @@
       "Microdata for Google Shopping",
       "OpenResty",
       "QUIC",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "matttarr.com",
+    "title": "Matt Tarr — Technology, Strategy, Vision",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 780,
+    "crawled_at": "2026-12-03T16:57:44.824879893Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Twitter Ads",
       "UTF-8",
       "jsDelivr"
     ]
@@ -566,26 +611,6 @@
       "RawGit",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "dgtlad.com",
-    "title": "Inbacklink - In Backlink - @inbacklink",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": 11136,
-    "crawled_at": "2026-11-09T21:30:25.266735302Z",
-    "technologies": [
-      "Commission Junction",
-      "Dynadot",
-      "ETranslate",
-      "Express",
-      "Fireblade",
-      "GTranslate",
-      "Google My Business",
-      "Negate",
-      "UTF-8"
     ]
   },
   {
@@ -4370,43 +4395,6 @@
       "GZIP Module",
       "Google Analytics",
       "Google Tag Manager",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "mr-darcy.com",
-    "title": "WALKING WITH",
-    "business_name": "",
-    "country": "AUS",
-    "seo_score": 50,
-    "tech_spend": 135,
-    "crawled_at": "2026-04-11T11:53:19.9979056Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "CloudFront",
-      "Dynadot",
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "matttarr.com",
-    "title": "Matt Tarr — Technology, Strategy, Vision",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 135,
-    "crawled_at": "2026-04-11T11:38:19.97812427Z",
-    "technologies": [
-      "Dynadot",
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Twitter Ads",
       "UTF-8"
     ]
   }
