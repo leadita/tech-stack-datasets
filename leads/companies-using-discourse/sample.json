@@ -1,5 +1,33 @@
 [
   {
+    "domain": "fatimashrinejaffna.com",
+    "title": "Shrine of Our Lady of Fatima – Pandatharippu ,Sri Lanka",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 99,
+    "crawled_at": "2026-12-03T19:52:19.7563156Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Bunny Fonts",
+      "Contact Form Plugin",
+      "Discourse",
+      "Elementor",
+      "EmbedPress",
+      "Font Awesome",
+      "PHP",
+      "QUIC",
+      "Theme In WP",
+      "UTF-8",
+      "Woo Themes",
+      "WordPress",
+      "WordPress Multisite",
+      "YouTube",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "swamidham.org",
     "title": "Home | Swamidham",
     "business_name": "",
@@ -302,35 +330,6 @@
       "Perl",
       "WhatsApp Sharing",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "fatimashrinejaffna.com",
-    "title": "Shrine of Our Lady of Fatima – Pandatharippu ,Sri Lanka",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 599,
-    "crawled_at": "2026-04-11T12:47:19.983183818Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Bunny Fonts",
-      "Contact Form Plugin",
-      "Discourse",
-      "Elementor",
-      "EmbedPress",
-      "Font Awesome",
-      "NFOrce Internet",
-      "PHP",
-      "QUIC",
-      "Theme In WP",
-      "UTF-8",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]

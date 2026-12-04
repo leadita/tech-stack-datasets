@@ -1,5 +1,33 @@
 [
   {
+    "domain": "yurbi.how",
+    "title": "Home - Yurbi",
+    "business_name": "",
+    "country": "",
+    "seo_score": 37,
+    "tech_spend": 7983,
+    "crawled_at": "2026-12-04T03:00:12.197813505Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "BetterMode",
+      "Cloudflare",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "ElementUI",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Headless UI",
+      "Imgix",
+      "PWA",
+      "QUIC",
+      "Tailwind CSS",
+      "Tribe.so",
+      "Vector Internet Services",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "yoto.space",
     "title": "Yoto Space: The Yoto Community",
     "business_name": "",
@@ -1518,33 +1546,6 @@
       "Tribe.so",
       "Vector Internet Services",
       "YouTube",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "yurbi.how",
-    "title": "Home - Yurbi",
-    "business_name": "",
-    "country": "",
-    "seo_score": 37,
-    "tech_spend": 7983,
-    "crawled_at": "2026-04-11T15:32:20.017040331Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "BetterMode",
-      "Cloudflare",
-      "Cloudflare Web Analytics",
-      "ElementUI",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Headless UI",
-      "Imgix",
-      "PWA",
-      "QUIC",
-      "Tailwind CSS",
-      "Tribe.so",
-      "Vector Internet Services",
       "shadcn ui"
     ]
   }
