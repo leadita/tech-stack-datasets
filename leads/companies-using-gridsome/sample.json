@@ -1,5 +1,34 @@
 [
   {
+    "domain": "eazybite.pl",
+    "title": "Eazy Bite",
+    "business_name": "",
+    "country": "POL",
+    "seo_score": 70,
+    "tech_spend": 98519,
+    "crawled_at": "2026-12-04T10:13:57.355681231Z",
+    "technologies": [
+      "DAV",
+      "Financial Services Guide",
+      "Formspree",
+      "GZIP Module",
+      "Gridsome",
+      "Instagram Follow Button",
+      "K2F",
+      "KVH",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "Nationwide Mortgage Licensing System and Registry",
+      "No-Q",
+      "Perl",
+      "SMC",
+      "Subversion",
+      "Tailwind CSS",
+      "Visual Studio",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "builtwithcode.com",
     "title": "- Built With Code",
     "business_name": "",
@@ -11954,36 +11983,6 @@
       "Twitter Ads",
       "UTF-8",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "revlerrv.com",
-    "title": "Home - Revler",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 100098,
-    "crawled_at": "2026-04-16T05:20:17.970247882Z",
-    "technologies": [
-      "CCSI",
-      "Content Delivery Network",
-      "DAV",
-      "Financial Services Guide",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Idaq",
-      "Instagram Follow Button",
-      "K2F",
-      "Netlify",
-      "No-Q",
-      "PWA",
-      "QUIC",
-      "SMC",
-      "Silicon Valley Web Hosting",
-      "Tailwind CSS",
-      "UTF-8",
-      "WhatsApp Sharing"
     ]
   }
 ]

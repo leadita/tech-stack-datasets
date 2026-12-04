@@ -1,5 +1,27 @@
 [
   {
+    "domain": "odran-husson.fr",
+    "title": "AI Engineer & Delivery Lead | Odran HUSSON",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 5240,
+    "crawled_at": "2026-12-04T19:20:13.953504147Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "GitHub Hosting",
+      "Instagram Follow Button",
+      "Perl",
+      "Python",
+      "UTF-8",
+      "Unix",
+      "Vector Internet Services",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "damia.ai",
     "title": "AuxoAI - Build Your Next AI Solutions | AuxoAI",
     "business_name": "AuxoAI",
@@ -5421,26 +5443,6 @@
       "Perl",
       "Tailwind CSS",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "webforger.fr",
-    "title": "Odran HUSSON | Odran HUSSON",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 324,
-    "crawled_at": "2026-08-03T22:25:26.579015816Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "GitHub Hosting",
-      "Instagram Follow Button",
-      "Perl",
-      "UTF-8",
-      "Unsplash",
-      "Vercel"
     ]
   },
   {
