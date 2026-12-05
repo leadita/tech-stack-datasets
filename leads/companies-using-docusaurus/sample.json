@@ -1,5 +1,48 @@
 [
   {
+    "domain": "eliotcowley.dev",
+    "title": "Eliot Cowley",
+    "business_name": "",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 756,
+    "crawled_at": "2026-12-05T10:08:01.059310316Z",
+    "technologies": [
+      "Bulma",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Icons8",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube",
+      "itch.io",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "inventorofmachines.com",
+    "title": "IoT Product and App Development Course | IOT product development",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": "",
+    "crawled_at": "2026-12-05T01:45:28.817447898Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "KaTeX",
+      "Netlify",
+      "Perl",
+      "To Top",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "odran-husson.fr",
     "title": "AI Engineer & Delivery Lead | Odran HUSSON",
     "business_name": "",
@@ -12853,57 +12896,6 @@
       "QUIC",
       "Tailwind CSS",
       "Twitter Ads"
-    ]
-  },
-  {
-    "domain": "wallquant.com",
-    "title": "WallQuant",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 50,
-    "tech_spend": 2157,
-    "crawled_at": "2026-04-23T07:41:19.985250785Z",
-    "technologies": [
-      "ArvanCloud",
-      "Discord",
-      "Docusaurus",
-      "Fastly CDN",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud CDN",
-      "Line2",
-      "Medium",
-      "Nginx",
-      "Tailwind CSS",
-      "University or College",
-      "Vector Internet Services",
-      "WordPress",
-      "jsDelivr",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "truthmarket.com",
-    "title": "Digital Information Research Lab",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 17400,
-    "crawled_at": "2026-04-23T07:35:19.990213306Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Perl",
-      "Twitter Ads",
-      "UTF-8",
-      "University or College"
     ]
   }
 ]

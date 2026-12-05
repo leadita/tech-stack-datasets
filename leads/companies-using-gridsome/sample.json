@@ -1,5 +1,25 @@
 [
   {
+    "domain": "enrollut.com",
+    "title": "EnrollUT | Find the Best Health Insurance in Utah - EnrollUT",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 15798,
+    "crawled_at": "2026-12-05T21:50:40.18096498Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Fastly",
+      "Financial Services Guide",
+      "Gridsome",
+      "No-Q",
+      "SMC",
+      "Sherpa",
+      "Subversion",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "eazybite.pl",
     "title": "Eazy Bite",
     "business_name": "",
@@ -1666,26 +1686,6 @@
       "Netlify",
       "Tailwind CSS",
       "Twitter Ads",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "enrollut.org",
-    "title": "EnrollUT | Find the Best Health Insurance in Utah - EnrollUT",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 15798,
-    "crawled_at": "2026-10-26T03:33:12.857829795Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Fastly",
-      "Financial Services Guide",
-      "Gridsome",
-      "No-Q",
-      "SMC",
-      "Sherpa",
-      "Subversion",
       "UTF-8"
     ]
   },
