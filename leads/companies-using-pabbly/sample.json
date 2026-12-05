@@ -1,5 +1,47 @@
 [
   {
+    "domain": "sukamapps.com",
+    "title": "Sukam Apps | CRM, WhatsApp API & Cloud IVR Software in India",
+    "business_name": "Sukam Apps",
+    "country": "IND",
+    "seo_score": 82,
+    "tech_spend": 65094,
+    "crawled_at": "2026-12-05T12:17:04.57253265Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Content Delivery Network",
+      "Elementor",
+      "EmbedPress",
+      "Gallabox",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Customer Reviews",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Hello Elementor",
+      "Instagram Follow Button",
+      "Jetpack",
+      "KVH",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "OpenAI",
+      "PHP",
+      "Pabbly",
+      "QUIC",
+      "QUIC.cloud",
+      "SendGrid Widget",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "WordPress Stats",
+      "YouTube",
+      "iAPPS",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "scaleacres.in",
     "title": "Scaleacer",
     "business_name": "",
@@ -5666,26 +5708,6 @@
       "Pabbly",
       "QUIC",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "sunnyside-dental.com",
-    "title": "Emergency Dentist in NW Calgary | SunnySide Dental",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 62,
-    "tech_spend": 1848,
-    "crawled_at": "2026-04-12T03:53:19.987977712Z",
-    "technologies": [
-      "Bunny Fonts",
-      "Content Delivery Network",
-      "GZIP Module",
-      "Instagram Follow Button",
-      "Nginx",
-      "Pabbly",
-      "UTF-8",
-      "Vimeo",
-      "reCAPTCHA"
     ]
   }
 ]
