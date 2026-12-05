@@ -1,5 +1,34 @@
 [
   {
+    "domain": "youconnex.com",
+    "title": "YouConnex",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 7499,
+    "crawled_at": "2026-12-04T23:34:40.548461146Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "Cloudflare",
+      "Content Delivery Network",
+      "Cornerstone",
+      "DAV",
+      "Edmunds",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "PHP",
+      "QUIC",
+      "The Deck",
+      "UTF-8",
+      "University or College",
+      "Vector Internet Services"
+    ]
+  },
+  {
     "domain": "aztekamotor.com",
     "title": "Used Car Dealership in Tulsa, OK | Azteka Motor",
     "business_name": "",
