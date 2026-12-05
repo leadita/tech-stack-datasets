@@ -1,5 +1,57 @@
 [
   {
+    "domain": "brettbeyer.com",
+    "title": "Bridgit Beyer: Architectural and Interior Photographer",
+    "business_name": "Brett Beyer Photography",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 81432,
+    "crawled_at": "2026-12-05T09:31:22.856564362Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "DAV",
+      "Express",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "Newsletter for Wordpress",
+      "Publii",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "University or College",
+      "Vector Internet Services",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
+    "domain": "holdrightgames.com",
+    "title": "Hold Right Games",
+    "business_name": "Hold Right Games",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2549,
+    "crawled_at": "2026-12-04T22:10:26.004942981Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Content Delivery Network",
+      "Fastly",
+      "GitHub Hosting",
+      "Microdata for Google Shopping",
+      "Publii",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "kollakorner.com",
     "title": "IT Guy & Other Stuff - Kolla Korner",
     "business_name": "",
@@ -1804,38 +1856,6 @@
       "Trustpilot Reviews for WordPress",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "beyer.photo",
-    "title": "Bridgit Beyer: Architectural and Interior Photographer",
-    "business_name": "Brett Beyer Photography",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 81432,
-    "crawled_at": "2026-10-11T08:23:57.511195223Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "DAV",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "Newsletter for Wordpress",
-      "Publii",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   },
   {
@@ -7814,26 +7834,6 @@
       "WordPress SEO Structured Data Schema Plugin",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "holdrightgames.com",
-    "title": "Hold Right Games",
-    "business_name": "Hold Right Games",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 2549,
-    "crawled_at": "2026-04-11T23:20:05.971006579Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Content Delivery Network",
-      "Fastly",
-      "GitHub Hosting",
-      "Microdata for Google Shopping",
-      "Publii",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin"
     ]
   }
 ]
