@@ -10545,34 +10545,5 @@
       "eLand",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "studiocarrello.com.au",
-    "title": "Studio Carrello - Commercial Photography Experts",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 33864,
-    "crawled_at": "2026-04-12T01:53:19.990098942Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Animate It",
-      "Better Lead Generation Services",
-      "CloudFront",
-      "Cloudflare",
-      "Content Delivery Network",
-      "Flow",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "LogRocket",
-      "QUIC",
-      "Twitter Ads",
-      "UTF-8",
-      "WF Cookie Consent",
-      "Webflow"
-    ]
   }
 ]
