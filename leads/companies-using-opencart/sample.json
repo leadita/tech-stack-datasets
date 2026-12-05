@@ -1,5 +1,104 @@
 [
   {
+    "domain": "sexybreak.com",
+    "title": "Sexy Break - жіночий одяг: пуховики з хутром, джинси, корсети",
+    "business_name": "",
+    "country": "UKR",
+    "seo_score": 82,
+    "tech_spend": 77908,
+    "crawled_at": "2026-12-05T14:10:09.359990986Z",
+    "technologies": [
+      "Cart.com",
+      "Facebook Conversion Tracking",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Nginx",
+      "OpenCart",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "polarisjew.com",
+    "title": "Polaris Jewellery",
+    "business_name": "",
+    "country": "CHN",
+    "seo_score": 67,
+    "tech_spend": 75040,
+    "crawled_at": "2026-12-05T07:59:27.752590657Z",
+    "technologies": [
+      "AutoComplete",
+      "Cart.com",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "OpenCart",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "ductile.co.in",
+    "title": "Ductile Online Shopping",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 72,
+    "tech_spend": 75040,
+    "crawled_at": "2026-12-05T04:46:21.430371742Z",
+    "technologies": [
+      "Cart.com",
+      "DAV",
+      "Google Cloud DNS",
+      "Google Font API",
+      "LiteSpeed",
+      "OpenCart",
+      "PHP",
+      "QUIC",
+      "Tailwind CSS",
+      "Tawk",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "diygadget.com",
+    "title": "DIYGADGET",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 75079,
+    "crawled_at": "2026-12-05T03:19:23.193596693Z",
+    "technologies": [
+      "Apache",
+      "Cart.com",
+      "Debian",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "QUIC",
+      "Slider Revolution",
+      "Subversion",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "bikinicrush.com",
     "title": "Best Lingeries at best price.",
     "business_name": "",
@@ -12266,95 +12365,6 @@
       "Tailwind CSS",
       "UTF-8",
       "eLand"
-    ]
-  },
-  {
-    "domain": "tandianshuo.com",
-    "title": "WOMEN'S HEELS,WOMEN'S FLATS,BOOTS,SANDALS",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 75240,
-    "crawled_at": "2026-09-07T00:24:22.703011959Z",
-    "technologies": [
-      "3 Products",
-      "Cart.com",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "maonye88.com",
-    "title": "Fur Coat,New Colorful Season,Off The Shoulders,Trench Coat",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 30159,
-    "crawled_at": "2026-09-07T00:05:52.941373881Z",
-    "technologies": [
-      "Cart.com",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "IcoMoon",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "jiajiashangmao.com",
-    "title": "Women's Sandals Women's Oxfords Women's Heels Women's Flats",
-    "business_name": "",
-    "country": "CHN",
-    "seo_score": 72,
-    "tech_spend": 75708,
-    "crawled_at": "2026-09-06T23:47:05.815583968Z",
-    "technologies": [
-      "Aruba",
-      "Cart.com",
-      "DAV",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "IcoMoon",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "eLand"
-    ]
-  },
-  {
-    "domain": "onerent.lv",
-    "title": "ONERENT: Mērinstrumentu un celtniecības instrumentu nomu",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 75508,
-    "crawled_at": "2026-09-06T20:14:48.103535655Z",
-    "technologies": [
-      "Cart.com",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8"
     ]
   }
 ]
