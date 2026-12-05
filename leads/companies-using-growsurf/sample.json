@@ -1084,30 +1084,5 @@
       "UTF-8",
       "jQuery"
     ]
-  },
-  {
-    "domain": "stylesync.tech",
-    "title": "Revolutionizing social commerce with AI-Driven Personalization | StyleSync",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 8800,
-    "crawled_at": "2026-04-11T22:44:20.027478939Z",
-    "technologies": [
-      "AI Log",
-      "Alternate Protocol",
-      "Amazon Widgets",
-      "Content Delivery Network",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "GrowSurf",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "No-Q",
-      "OpenResty",
-      "Pexels",
-      "Zyro"
-    ]
   }
 ]
