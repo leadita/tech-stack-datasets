@@ -1,5 +1,24 @@
 [
   {
+    "domain": "marketingwalacj.com",
+    "title": "Sigma Display - Digital Signage Solutions",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 67,
+    "tech_spend": 40,
+    "crawled_at": "2026-12-04T12:17:31.064090177Z",
+    "technologies": [
+      "Apache",
+      "Apture Linking Platform",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Commission Junction",
+      "Google Cloud DNS",
+      "Google Font API"
+    ]
+  },
+  {
     "domain": "gateoperatorsdirectusa.com",
     "title": "Looking for Remote Gate Openers? | Gate Operators Direct LLC",
     "business_name": "",
@@ -11720,52 +11739,6 @@
       "YouTube",
       "hCaptcha",
       "jsDelivr",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "alloyapparel.com",
-    "title": "Tall Clothing for Tall Women & Girls – Alloy Apparel",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 218844,
-    "crawled_at": "2026-04-11T22:23:19.991066697Z",
-    "technologies": [
-      "Adult Content",
-      "Apture Linking Platform",
-      "Attentive",
-      "Cart.com",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Commission Junction",
-      "Dynamic Yield",
-      "ETranslate",
-      "ElementUI",
-      "Financial Services Guide",
-      "Fireblade",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Maps",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Klaviyo",
-      "Line2",
-      "Microdata for Google Shopping",
-      "PepperJam Network",
-      "QUIC",
-      "Riskified",
-      "Shopify",
-      "Shopify Collabs",
-      "Shopify Payments",
-      "SiteW",
-      "Swell Rewards",
-      "Tailwind CSS",
-      "UTF-8",
-      "Yotpo",
-      "hCaptcha",
       "reCAPTCHA"
     ]
   }
