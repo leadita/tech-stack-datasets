@@ -18838,40 +18838,5 @@
       "YouTube",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "pavement-official.com",
-    "title": "Pavement Shoes | The Official Online Store",
-    "business_name": "pavement-official.com",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 29047,
-    "crawled_at": "2026-04-11T23:30:26.372987644Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cookie Information",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "KVH",
-      "Klaviyo",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Shopify",
-      "Shopify Collabs",
-      "Sleeknote",
-      "Thank You",
-      "UTF-8",
-      "eLand",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
   }
 ]
