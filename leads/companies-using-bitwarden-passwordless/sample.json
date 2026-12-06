@@ -1,5 +1,80 @@
 [
   {
+    "domain": "simoney.de",
+    "title": "MrSimon.dev",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": "",
+    "crawled_at": "2026-12-06T09:51:17.106454001Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Bitwarden Passwordless",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Next.js",
+      "Pleroma",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "numerussystem.com",
+    "title": "Numerus System | Websites & Website Fixes",
+    "business_name": "",
+    "country": "ARM",
+    "seo_score": 87,
+    "tech_spend": 195296,
+    "crawled_at": "2026-12-05T17:07:01.239027984Z",
+    "technologies": [
+      "1Password",
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "App Store",
+      "Better Lead Generation Services",
+      "Bitwarden Passwordless",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Coming Soon Page",
+      "DC74",
+      "DoubleClick Bid Manager",
+      "Express",
+      "Figma",
+      "Fireblade",
+      "Google",
+      "Google Adsense",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Matched Content",
+      "Google My Business",
+      "Google Play",
+      "Google Reseller",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Microsoft Clarity",
+      "NFOrce Internet",
+      "Next.js",
+      "Perl",
+      "Pleroma",
+      "QUIC",
+      "Salesforce Hosted",
+      "Share Link",
+      "Tailwind CSS",
+      "Telegram",
+      "Thank You",
+      "Twitter Ads",
+      "UTF-8",
+      "Vector Internet Services",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "secithub.com",
     "title": "SECITHUB | Cybersecurity News, Guides & Vendor Insights",
     "business_name": "SECITHUB",
@@ -1748,28 +1823,6 @@
       "Google Font API",
       "Tailwind CSS",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "mrsimon.dev",
-    "title": "MrSimon.dev",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 245,
-    "crawled_at": "2026-11-11T00:21:22.683851846Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Bitwarden Passwordless",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Next.js",
-      "Pleroma",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   },
   {
@@ -18971,28 +19024,6 @@
       "Subversion",
       "UTF-8",
       "UptimeRobot"
-    ]
-  },
-  {
-    "domain": "versioncat.com",
-    "title": "VersionCat Finds Latest Software Versions",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 233,
-    "crawled_at": "2026-04-15T10:32:19.984844667Z",
-    "technologies": [
-      "Apache",
-      "Bitwarden Passwordless",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "GZIP Module",
-      "PHP",
-      "Plausible Analytics",
-      "UTF-8",
-      "jQuery",
-      "jsDelivr"
     ]
   }
 ]
