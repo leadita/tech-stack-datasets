@@ -11698,48 +11698,5 @@
       "reCAPTCHA",
       "route"
     ]
-  },
-  {
-    "domain": "icosiest.com",
-    "title": "Outdoor Furniture and Home Decor Expert | Outdoor Sectional – COSIEST",
-    "business_name": "COSIEST",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 23241,
-    "crawled_at": "2026-04-12T05:17:20.00569918Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "AddThis for Wordpress",
-      "Affirm",
-      "Apture Linking Platform",
-      "ArvanCloud",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Commission Junction",
-      "CrazyEgg",
-      "ElementUI",
-      "Express",
-      "Fastly",
-      "GoAffPro",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "RM Education",
-      "ShareASale",
-      "Shopify",
-      "Shopify Collabs",
-      "Smile IO",
-      "Tidio",
-      "UTF-8",
-      "YouTube",
-      "hCaptcha",
-      "jsDelivr",
-      "reCAPTCHA"
-    ]
   }
 ]
