@@ -9395,34 +9395,5 @@
       "shadcn ui",
       "symfony PHP Framework"
     ]
-  },
-  {
-    "domain": "wwprosolutions.com",
-    "title": "World Wide Professional Solutions",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 114413,
-    "crawled_at": "2026-04-12T14:47:20.023816615Z",
-    "technologies": [
-      "Aruba",
-      "Contento",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Lever",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "Vector Internet Services",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
-    ]
   }
 ]
