@@ -1,5 +1,26 @@
 [
   {
+    "domain": "birminghamonrails.com",
+    "title": "Birmingham On Rails 2020 | Birmingham, AL | January 31, 2020",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 83200,
+    "crawled_at": "2026-12-06T15:31:31.257813611Z",
+    "technologies": [
+      "Airship CRM",
+      "Cloudflare",
+      "Content Delivery Network",
+      "Corporate Governance and Regulatory Compliance",
+      "DAV",
+      "RM Education",
+      "Tailwind CSS",
+      "Typeform",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "footlocker.pt",
     "title": "Shoes & Clothing for Men, Women, and Kids | Foot Locker Portugal",
     "business_name": "",
@@ -4243,27 +4264,6 @@
       "jQuery",
       "reCAPTCHA",
       "route"
-    ]
-  },
-  {
-    "domain": "birminghamonrails.com",
-    "title": "Birmingham On Rails 2020 | Birmingham, AL | January 31, 2020",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 83200,
-    "crawled_at": "2026-04-12T15:56:19.997332537Z",
-    "technologies": [
-      "Airship CRM",
-      "Cloudflare",
-      "Content Delivery Network",
-      "Corporate Governance and Regulatory Compliance",
-      "DAV",
-      "RM Education",
-      "Tailwind CSS",
-      "Typeform",
-      "UTF-8",
-      "shadcn ui"
     ]
   }
 ]
