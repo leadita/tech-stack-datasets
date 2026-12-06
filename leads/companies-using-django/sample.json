@@ -1,5 +1,36 @@
 [
   {
+    "domain": "hwebtechnologies.com",
+    "title": "Hwebtech (Hweb) | H-Web Technologies Limited — Software, Web & Mobile App Development in Nigeria",
+    "business_name": "H-Web Technologies Limited",
+    "country": "NGA",
+    "seo_score": 77,
+    "tech_spend": 18007,
+    "crawled_at": "2026-12-06T10:28:16.187253504Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Better Lead Generation Services",
+      "Bulma",
+      "Django",
+      "ElementUI",
+      "Font Awesome",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Python",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "in4-d.com",
     "title": "In4-d - Virtual Reality Photography",
     "business_name": "",
