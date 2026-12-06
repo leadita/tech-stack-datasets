@@ -1,5 +1,30 @@
 [
   {
+    "domain": "factorydeportivo.com.ar",
+    "title": "Factory Deportivo - Calzado, Indumentaria y Accesorios para Deportistas",
+    "business_name": "",
+    "country": "ARG",
+    "seo_score": 87,
+    "tech_spend": 56269,
+    "crawled_at": "2026-12-06T06:21:39.202142776Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "CloudFront",
+      "Content Delivery Network",
+      "Font Awesome",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "UTF-8",
+      "VTEX Personalization",
+      "monday.com"
+    ]
+  },
+  {
     "domain": "beoplay.ch",
     "title": "Bang & Olufsen - High-end Headphones, Speakers, and Televisions",
     "business_name": "Bang & Olufsen",
@@ -482,33 +507,6 @@
       "VTEX Personalization",
       "Vector Internet Services",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "megasports.com.ar",
-    "title": "Mega Sports - Calzado, Indumentaria y Accesorios para Deportistas",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 72,
-    "tech_spend": 56269,
-    "crawled_at": "2026-06-02T15:11:18.336081324Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "CloudFront",
-      "Content Delivery Network",
-      "Envoy",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "UTF-8",
-      "VTEX Personalization",
-      "jsDelivr",
-      "monday.com"
     ]
   },
   {
@@ -1518,32 +1516,6 @@
       "YouTube",
       "deco.cx",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "factorydeportivo.com.ar",
-    "title": "Factory Deportivo - Calzado, Indumentaria y Accesorios para Deportistas",
-    "business_name": "",
-    "country": "ARG",
-    "seo_score": 72,
-    "tech_spend": 71269,
-    "crawled_at": "2026-04-12T12:17:20.007660962Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "CloudFront",
-      "Content Delivery Network",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "UTF-8",
-      "VTEX Personalization",
-      "monday.com"
     ]
   }
 ]

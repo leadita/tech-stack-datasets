@@ -1,5 +1,26 @@
 [
   {
+    "domain": "kioskdesign.ca",
+    "title": "Kiosk — Contemporary Furniture & Architectural Interiors",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 92,
+    "tech_spend": 515672,
+    "crawled_at": "2026-12-06T01:54:03.551888373Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Cloudflare",
+      "Content Delivery Network",
+      "Digital Ocean Spaces",
+      "Express",
+      "GZIP Module",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Salesforce Commerce Cloud",
+      "Squarespace"
+    ]
+  },
+  {
     "domain": "thomassabo.co.hu",
     "title": "Official THOMAS SABO Shop – Jewellery & watches",
     "business_name": "",
