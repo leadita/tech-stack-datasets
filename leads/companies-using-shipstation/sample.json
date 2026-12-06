@@ -3696,42 +3696,5 @@
       "hCaptcha",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "u-solo.ca",
-    "title": "Street Style Clothing | Exclusive Fashion | Usolo Outfitters",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 28454,
-    "crawled_at": "2026-04-12T14:41:19.985304517Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Express",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Gorgias",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Klaviyo",
-      "Microdata for Google Shopping",
-      "Microsoft Clarity",
-      "NFOrce Internet",
-      "OLO",
-      "QUIC",
-      "ShipStation",
-      "Shopify",
-      "Shopify Collabs",
-      "SiteW",
-      "TinyIMG",
-      "UTF-8",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
   }
 ]
