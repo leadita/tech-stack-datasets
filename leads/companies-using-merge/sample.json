@@ -1,5 +1,38 @@
 [
   {
+    "domain": "devan.codes",
+    "title": "42!",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 26833,
+    "crawled_at": "2026-12-06T10:15:39.333835247Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Merge",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Ntent",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "Tailwind CSS",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "amadae.co",
     "title": "Business Banking, Accounting, and Taxes | Amadae",
     "business_name": "Amadae",
@@ -1339,64 +1372,6 @@
       "eLand",
       "ezCater",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "devan.codes",
-    "title": "42!",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 26833,
-    "crawled_at": "2026-04-12T13:53:19.979330574Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Line2",
-      "Merge",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Ntent",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Tailwind CSS",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube",
-      "eLand"
-    ]
-  },
-  {
-    "domain": "complianceoslab.app",
-    "title": "Compliance OS — Automated Security & Compliance Ledger",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 28180,
-    "crawled_at": "2026-04-12T11:47:20.001284841Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Financial Services Guide",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Merge",
-      "NFOrce Internet",
-      "Next.js",
-      "Stripe",
-      "UTF-8",
-      "Vercel"
     ]
   }
 ]

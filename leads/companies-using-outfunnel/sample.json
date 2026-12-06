@@ -7043,28 +7043,5 @@
       "jsDelivr",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "acoursecorrection.com",
-    "title": "Home - A Course Correction",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 23788,
-    "crawled_at": "2026-04-12T11:56:19.99650376Z",
-    "technologies": [
-      "Cloudflare",
-      "Content Delivery Network",
-      "Fastly",
-      "GitHub Hosting",
-      "GroupMe",
-      "Hubspot Knowledge Base",
-      "Instagram Follow Button",
-      "Onyx Internet",
-      "Outfunnel",
-      "Perl",
-      "UTF-8",
-      "YouTube"
-    ]
   }
 ]
