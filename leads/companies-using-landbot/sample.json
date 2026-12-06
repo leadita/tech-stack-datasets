@@ -1,5 +1,61 @@
 [
   {
+    "domain": "improvee.io",
+    "title": "Become the designer of your life | improvee.io",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 1500,
+    "crawled_at": "2026-12-06T10:47:20.043681628Z",
+    "technologies": [
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Express",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Conversion Tracking",
+      "Google Font API",
+      "Google Tag Manager",
+      "Heroku",
+      "Instagram Follow Button",
+      "LandBot",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "atenascasa.es",
+    "title": "Atenas Home Textile - Manufacturas Redondo Broto S.L. - Atenas Home Textile",
+    "business_name": "",
+    "country": "ESP",
+    "seo_score": 72,
+    "tech_spend": 2620,
+    "crawled_at": "2026-12-05T19:20:02.562319786Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Content ad",
+      "EasyMe",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Cloud Storage",
+      "Google Font API",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "LandBot",
+      "PHP",
+      "Perl",
+      "PrestaShop",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "totalptwellness.com",
     "title": "Total Physical Therapy & Wellness - Mountain Home AR",
     "business_name": "TOTAL Physical Therapy + Wellness",
@@ -14338,33 +14394,6 @@
       "Instagram Follow Button",
       "LandBot",
       "Tailwind CSS",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "improvee.io",
-    "title": "Become the designer of your life | improvee.io",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 1500,
-    "crawled_at": "2026-04-12T14:02:20.006474866Z",
-    "technologies": [
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Express",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Conversion Tracking",
-      "Google Font API",
-      "Google Tag Manager",
-      "Heroku",
-      "Instagram Follow Button",
-      "LandBot",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
       "YouTube"
     ]
   }

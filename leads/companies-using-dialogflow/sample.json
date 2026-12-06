@@ -1,5 +1,31 @@
 [
   {
+    "domain": "hmd.codes",
+    "title": "Hmd - Software Developer",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 87,
+    "tech_spend": 17920,
+    "crawled_at": "2026-12-05T22:07:53.857843755Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Astro",
+      "CodeIgniter",
+      "Content Delivery Network",
+      "Dialogflow",
+      "Express",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "dashlaundromat.com",
     "title": "Laundry Pickup & Delivery | Dartmouth & New Bedford, MA",
     "business_name": "Dash Laundromat",
@@ -8241,61 +8267,6 @@
       "Thank You",
       "UTF-8",
       "UserWay"
-    ]
-  },
-  {
-    "domain": "hmd.codes",
-    "title": "Hmd - Software Developer",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 72,
-    "tech_spend": 17920,
-    "crawled_at": "2026-04-12T08:44:20.047866765Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Astro",
-      "CodeIgniter",
-      "Content Delivery Network",
-      "Dialogflow",
-      "Express",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "posturely.uk",
-    "title": "Posturely",
-    "business_name": "Posturely",
-    "country": "",
-    "seo_score": 55,
-    "tech_spend": 8011,
-    "crawled_at": "2026-04-12T06:08:19.982959143Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Dialogflow",
-      "Express",
-      "Fireblade",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Shopify",
-      "Shopify Collabs",
-      "UTF-8",
-      "eLand",
-      "hCaptcha",
-      "reCAPTCHA"
     ]
   }
 ]
