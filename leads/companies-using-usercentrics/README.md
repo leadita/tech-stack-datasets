@@ -1,6 +1,6 @@
 # Companies Using Usercentrics (Live Dataset 2026)
 
-This folder contains an active list of 4,408 companies using **Usercentrics**. 
+This folder contains an active list of 4,405 companies using **Usercentrics**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 4,408
+- **Total Leads:** 4,405
 - **Verified:** Yes
-- **Last Updated:** 2026-12-05 14:00 UTC
+- **Last Updated:** 2026-12-06 14:00 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **4,408+** companies using Usercentrics.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **4,405+** companies using Usercentrics.
 
 [**⚡ Unlock the Full Usercentrics List with Contact Details**](https://leadita.com/leads/companies-using-usercentrics)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-12-05 14:00 UTC*
+*Last updated: 2026-12-06 14:00 UTC*
 *Data source: Leadita Technographic Intelligence*
