@@ -1,5 +1,40 @@
 [
   {
+    "domain": "theretreatatfaulknerpoint.com",
+    "title": "Home | The Retreat at Faulkner Point",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 60292,
+    "crawled_at": "2026-12-06T02:18:24.41576341Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "DAV",
+      "Express",
+      "Fireblade",
+      "Follow Up Boss",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "KVH",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Negate",
+      "ResMan",
+      "Silicon Valley Web Hosting",
+      "Thank You",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "leadengage.com",
     "title": "Leadengage: Automated Messaging and AI Marketing for Real Estate",
     "business_name": "Leadengage",
@@ -628,40 +663,6 @@
       "UTF-8",
       "University or College",
       "Yelp Badge"
-    ]
-  },
-  {
-    "domain": "theflatsatroseland.com",
-    "title": "Home | The Flats at 3981 Roseland",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 60292,
-    "crawled_at": "2026-11-27T08:41:45.32082121Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "DAV",
-      "Fireblade",
-      "Follow Up Boss",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "KVH",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Negate",
-      "ResMan",
-      "Silicon Valley Web Hosting",
-      "Thank You",
-      "Twitter Ads",
-      "UTF-8",
-      "eLand"
     ]
   },
   {
@@ -14136,37 +14137,6 @@
       "Subversion",
       "Twitter Ads",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "adlerandmarley.com",
-    "title": "Home | The Adler and The Marley",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 76362,
-    "crawled_at": "2026-04-12T17:11:12.011568025Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Cloudflare",
-      "DAV",
-      "Follow Up Boss",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Heroku",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Negate",
-      "No-Q",
-      "ResMan",
-      "SMC",
-      "Silicon Valley Web Hosting",
-      "UTF-8",
-      "Vimeo"
     ]
   }
 ]
