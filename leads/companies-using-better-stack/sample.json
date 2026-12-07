@@ -1,5 +1,28 @@
 [
   {
+    "domain": "status.bry.nz",
+    "title": "Brisney+ status",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-07T19:45:55.676932895Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Better Stack",
+      "Cloudflare",
+      "Content Delivery Network",
+      "DoubleClick Bid Manager",
+      "Fastly",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Pagekit",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "paweljw.al",
     "title": "Hi! | Paweł J. Wal",
     "business_name": "",
@@ -4715,40 +4738,6 @@
       "UTF-8",
       "Vercel",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "status.bry.nz",
-    "title": "Brisney+ status",
-    "business_name": "",
-    "country": "",
-    "seo_score": 55,
-    "tech_spend": 9450,
-    "crawled_at": "2026-04-13T03:41:19.993604964Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Barchart",
-      "Better Stack",
-      "Bing Cashback",
-      "Bing Conversion Tracking",
-      "Cloudflare",
-      "Content Delivery Network",
-      "DoubleClick Bid Manager",
-      "Facebook Reseller",
-      "Fastly",
-      "Fireblade",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Heroku",
-      "Nginx",
-      "Pagekit",
-      "Plausible Analytics",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "Twitter Analytics",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
