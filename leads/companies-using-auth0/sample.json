@@ -1,5 +1,39 @@
 [
   {
+    "domain": "openraisesummit.com",
+    "title": "RAISE Summit 2027 | Where visionaries and AI converge",
+    "business_name": "RAISE Summit",
+    "country": "FRA",
+    "seo_score": 77,
+    "tech_spend": 18039,
+    "crawled_at": "2026-12-07T09:32:09.699188627Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Asana",
+      "Auth0",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Clockwork",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Google Calendar",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "OpenAI",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vector Internet Services",
+      "Vercel",
+      "Vultr",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "aviatorwx.com",
     "title": "AviatorWX - Real-Time Aviation Weather Data for Pilots",
     "business_name": "",
@@ -22221,33 +22255,6 @@
       "Vercel",
       "WordPress",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "kobraapi.com",
-    "title": "API Testing & Automation",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 17128,
-    "crawled_at": "2026-04-22T14:50:20.008835192Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Apture Linking Platform",
-      "Auth0",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Netlify",
-      "Perl",
-      "QUIC",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
