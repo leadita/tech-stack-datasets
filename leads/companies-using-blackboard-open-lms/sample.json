@@ -1,5 +1,31 @@
 [
   {
+    "domain": "arkansasbaptist.edu",
+    "title": "Arkansas Baptist College | Faith. Growth. Service.",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 30067,
+    "crawled_at": "2026-12-07T13:22:10.350558198Z",
+    "technologies": [
+      "Blackboard Open LMS",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Express",
+      "Instagram Follow Button",
+      "Microsoft 365",
+      "Next.js",
+      "Sanity",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8",
+      "University or College",
+      "Vercel",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "cyberfittingroom.com",
     "title": "Finance & Accounting Services for Growing Organizations",
     "business_name": "",
@@ -3132,34 +3158,6 @@
       "YouTube",
       "eLand",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "arkansasbaptist.edu",
-    "title": "Arkansas Baptist College | Faith. Growth. Service.",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 45067,
-    "crawled_at": "2026-04-13T01:14:19.993806935Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Blackboard Open LMS",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Express",
-      "Instagram Follow Button",
-      "Microsoft 365",
-      "Next.js",
-      "Sanity",
-      "Spiceworks",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8",
-      "University or College",
-      "Vercel",
-      "YouTube",
-      "shadcn ui"
     ]
   }
 ]
