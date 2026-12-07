@@ -5050,59 +5050,5 @@
       "hCaptcha",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "driprack.com",
-    "title": "DripRack - Where every drop matters...",
-    "business_name": "DripRack",
-    "country": "USA",
-    "seo_score": 87,
-    "tech_spend": 9056,
-    "crawled_at": "2026-04-13T04:18:25.561755189Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "Bing Cashback",
-      "Bing Conversion Tracking",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Deliverr",
-      "Express",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Microdata for Google Shopping",
-      "PHP",
-      "QUIC",
-      "Shopify",
-      "Shopify Collabs",
-      "UTF-8",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "damascusdepot.net",
-    "title": "Best Damascus Knives (USA) - Damascus Depot",
-    "business_name": "Damascus Depot",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 9524,
-    "crawled_at": "2026-04-13T01:17:19.978864493Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Deliverr",
-      "Express",
-      "Google Related Website Sites",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Shopify",
-      "Shopify Collabs",
-      "UTF-8",
-      "eLand",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
   }
 ]
