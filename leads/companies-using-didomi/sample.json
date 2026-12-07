@@ -1,5 +1,45 @@
 [
   {
+    "domain": "parkavenuesportsmotorises.com",
+    "title": "Léo Harley-Davidson® | Harley-Davidson® motorcycles specialist in Brossard",
+    "business_name": "Léo Harley-Davidson",
+    "country": "CAN",
+    "seo_score": 82,
+    "tech_spend": 96748,
+    "crawled_at": "2026-12-06T16:14:29.57937016Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "Amazon WAF Blocked",
+      "CloudFront",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "DAV",
+      "Didomi",
+      "Fireblade",
+      "Font Awesome",
+      "Gambling Content",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "KVH",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "SMC",
+      "Tailwind CSS",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "mtlpasseport.com",
     "title": "Passeport MTL | Tourisme Montréal",
     "business_name": "Tourisme Montréal",
@@ -19723,30 +19763,6 @@
       "Tailwind CSS",
       "Vercel",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "philippelevesque.com",
-    "title": "Philippe Lévesque | Residential and Commercial Real Estate Broker at RE/MAX Fortin, Delage",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 26000,
-    "crawled_at": "2026-04-23T19:33:20.404379916Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Didomi",
-      "Fireblade",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Nginx",
-      "Nuxt.js",
-      "QUIC",
-      "UTF-8",
-      "Vector Internet Services"
     ]
   }
 ]
