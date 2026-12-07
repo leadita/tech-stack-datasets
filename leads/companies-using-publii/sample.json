@@ -1,5 +1,23 @@
 [
   {
+    "domain": "oksanaandreeva.com",
+    "title": "Андреева Оксана Сергеевна - Оksana Andreeva",
+    "business_name": "",
+    "country": "RUS",
+    "seo_score": 67,
+    "tech_spend": 149,
+    "crawled_at": "2026-12-07T12:18:22.429049248Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Drupal",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "vanblerk.co.za",
     "title": "Van Blerk Genealogy — From Blerick to the Cape",
     "business_name": "",
@@ -7930,29 +7948,6 @@
       "Pinterest Conversion Tracking",
       "Publii",
       "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "oksanaandreeva.com",
-    "title": "oksanaandreeva.com",
-    "business_name": "oksanaandreeva.com",
-    "country": "",
-    "seo_score": 55,
-    "tech_spend": 109,
-    "crawled_at": "2026-04-13T00:49:23.408193632Z",
-    "technologies": [
-      "ADFOX",
-      "Alternate Protocol",
-      "Apache",
-      "Drupal",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin",
-      "Yandex Hosting",
-      "Yandex Metrika"
     ]
   }
 ]
