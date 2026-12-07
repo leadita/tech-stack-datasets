@@ -1,5 +1,30 @@
 [
   {
+    "domain": "apnsource.com",
+    "title": "APN Source, LLC",
+    "business_name": "APN Source, LLC",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 7333,
+    "crawled_at": "2026-12-07T09:00:04.834632764Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "Kareo",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "wellonline.com",
     "title": "Well | Innovative Behavioral Telehealth Care in California",
     "business_name": "Well Psychology, Inc.",
@@ -17947,40 +17972,6 @@
       "UTF-8",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "saimentalhealth.org",
-    "title": "Mental Health Treatment in Reno | Sai Mental Health",
-    "business_name": "Sai Mental Health",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 23368,
-    "crawled_at": "2026-04-29T11:26:19.99871056Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adult Content",
-      "Alternate Protocol",
-      "Cloudflare",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Google Analytics",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Kareo",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "PHP",
-      "QUIC",
-      "Theme In WP",
-      "UTF-8",
-      "University or College",
-      "WP Engine",
-      "WPForms",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]
