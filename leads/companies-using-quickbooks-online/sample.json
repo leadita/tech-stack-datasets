@@ -1,5 +1,33 @@
 [
   {
+    "domain": "bingcpa.com",
+    "title": "Home | Bing & Associates, P.A.",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 13340,
+    "crawled_at": "2026-12-07T07:13:32.777931428Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Amazon WAF Blocked",
+      "Cloudinary",
+      "Fastly CDN",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "QUIC",
+      "QuickBooks Online",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Zoom Video Conferencing",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "quickbooks.rw",
     "title": "Raka Business Consult - QuickBooks Reseller in Uganda, Rwanda, Burundi, South Africa, Congo",
     "business_name": "QuickBooks Reseller in Uganda, Rwanda, Burundi, South Africa, Congo",
@@ -10147,34 +10175,6 @@
       "UTF-8",
       "Vector Internet Services",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "bingcpa.com",
-    "title": "Home | Bing & Associates, P.A.",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 18340,
-    "crawled_at": "2026-04-12T22:41:19.995830019Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Cloudinary",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "QUIC",
-      "QuickBooks Online",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vector Internet Services",
-      "Zoom Video Conferencing",
-      "reCAPTCHA"
     ]
   }
 ]
