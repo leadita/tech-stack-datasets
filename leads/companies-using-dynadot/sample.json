@@ -1,12 +1,12 @@
 [
   {
-    "domain": "nftend.com",
-    "title": "An EMDN - NFT end, Digital Certification Authenticity Token Blockchain Verification Creative Ownership Trusted Endorsement Collectible Asset",
+    "domain": "primeextra.com",
+    "title": "An EMDN - Prime Extra, Premium Services Enhanced Value Added Benefits Exclusive Features Superior Quality Extra Advantages VIP Experience",
     "business_name": "",
     "country": "",
-    "seo_score": 57,
-    "tech_spend": 168,
-    "crawled_at": "2026-12-05T16:20:36.063038129Z",
+    "seo_score": 62,
+    "tech_spend": 780,
+    "crawled_at": "2026-12-07T13:46:02.196008624Z",
     "technologies": [
       "Amazon CloudFront",
       "Apture Linking Platform",
@@ -21,6 +21,29 @@
       "Microdata for Google Shopping",
       "Microsoft Clarity",
       "OpenResty",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "websitenames.net",
+    "title": "Digital Real Estate Specialist",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 780,
+    "crawled_at": "2026-12-06T23:39:18.003865398Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "QUIC",
       "UTF-8",
       "jsDelivr"
     ]
@@ -43,29 +66,6 @@
       "Google My Business",
       "Negate",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "websiteaddress.org",
-    "title": "Digital Real Estate Specialist",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 780,
-    "crawled_at": "2026-12-04T00:54:32.183654614Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "ArvanCloud",
-      "CloudFront",
-      "Content Delivery Network",
-      "Dynadot",
-      "ElementUI",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "QUIC",
-      "UTF-8",
-      "jsDelivr"
     ]
   },
   {
