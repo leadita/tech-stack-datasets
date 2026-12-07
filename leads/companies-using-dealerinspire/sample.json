@@ -9843,26 +9843,5 @@
       "UTF-8",
       "YouTube"
     ]
-  },
-  {
-    "domain": "bluevuetrucking.com",
-    "title": "BlueVue Trucking",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 12562,
-    "crawled_at": "2026-04-12T19:02:19.984302644Z",
-    "technologies": [
-      "Call to Visit",
-      "DealerInspire",
-      "Express",
-      "Font Awesome",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "LiteSpeed",
-      "QUIC",
-      "UTF-8"
-    ]
   }
 ]
