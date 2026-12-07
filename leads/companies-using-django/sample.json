@@ -1,5 +1,31 @@
 [
   {
+    "domain": "lcartergroup.com",
+    "title": "L Carter Group | Home",
+    "business_name": "",
+    "country": "BEL",
+    "seo_score": 72,
+    "tech_spend": 6208,
+    "crawled_at": "2026-12-06T15:00:07.446436665Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "ElementUI",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "NFOrce Internet",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "hwebtechnologies.com",
     "title": "Hwebtech (Hweb) | H-Web Technologies Limited — Software, Web & Mobile App Development in Nigeria",
     "business_name": "H-Web Technologies Limited",
@@ -8275,32 +8301,6 @@
       "Perl",
       "QUIC",
       "University or College",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "lcartergroup.com",
-    "title": "L Carter Group | Home",
-    "business_name": "",
-    "country": "BEL",
-    "seo_score": 72,
-    "tech_spend": 6208,
-    "crawled_at": "2026-04-12T15:47:19.978874744Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "ElementUI",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "NFOrce Internet",
-      "Perl",
-      "QUIC",
       "reCAPTCHA"
     ]
   }
