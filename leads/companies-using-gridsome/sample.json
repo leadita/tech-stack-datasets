@@ -1,5 +1,21 @@
 [
   {
+    "domain": "sghopkins.com",
+    "title": "Stuart Hopkins - Gridsome",
+    "business_name": "",
+    "country": "",
+    "seo_score": 40,
+    "tech_spend": "",
+    "crawled_at": "2026-12-06T23:39:17.957518992Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Gridsome",
+      "Netlify",
+      "PHP",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "enrollut.com",
     "title": "EnrollUT | Find the Best Health Insurance in Utah - EnrollUT",
     "business_name": "",
@@ -11952,36 +11968,6 @@
       "University or College",
       "Unix",
       "YouTube",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "devulsoft.com",
-    "title": "undefined",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 7189,
-    "crawled_at": "2026-04-16T05:47:00.940521755Z",
-    "technologies": [
-      "Amazon Link Enchancer",
-      "Amazon Widgets",
-      "Apache",
-      "CM Commerce",
-      "Cloudinary",
-      "Content Delivery Network",
-      "Fastly",
-      "Formspree",
-      "GitHub Hosting",
-      "Google My Business",
-      "Gridsome",
-      "Line2",
-      "Nuxt.js",
-      "Python",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
       "shadcn ui"
     ]
   }
