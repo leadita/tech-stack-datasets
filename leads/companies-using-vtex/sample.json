@@ -1485,37 +1485,5 @@
       "VTEX Personalization",
       "Zendesk Embeddables"
     ]
-  },
-  {
-    "domain": "mundodoenxoval.net.br",
-    "title": "Mundo do Enxoval | Cama, Mesa, Banho, Pijamas e Muito Mais.",
-    "business_name": "",
-    "country": "BRA",
-    "seo_score": 72,
-    "tech_spend": 86588,
-    "crawled_at": "2026-04-12T22:49:49.704569088Z",
-    "technologies": [
-      "Amazon",
-      "Amazon S3 CDN",
-      "Azion",
-      "Envoy",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Istio",
-      "PWA",
-      "Parcel",
-      "Plausible Analytics",
-      "Storyblocks",
-      "Tailwind CSS",
-      "UTF-8",
-      "VTEX Personalization",
-      "WhatsApp Sharing",
-      "YouTube",
-      "deco.cx",
-      "shadcn ui"
-    ]
   }
 ]

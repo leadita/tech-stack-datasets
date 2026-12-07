@@ -1,5 +1,75 @@
 [
   {
+    "domain": "greenerrefurbs.com",
+    "title": "Greener Refurbs",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 35003,
+    "crawled_at": "2026-12-07T05:58:44.221763624Z",
+    "technologies": [
+      "Apache",
+      "Apture Linking Platform",
+      "Arastta",
+      "CDN JS",
+      "Cart.com",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Endis",
+      "Express",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "PHP",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "cosadolce.com",
+    "title": "CosaDolce",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 30003,
+    "crawled_at": "2026-12-07T05:27:09.191558419Z",
+    "technologies": [
+      "Cart.com",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "LiteSpeed",
+      "OpenCart",
+      "Python"
+    ]
+  },
+  {
+    "domain": "topcore.com.au",
+    "title": "Topcore Melbourne | Cabinet Fittings accessories and hardware",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 77499,
+    "crawled_at": "2026-12-06T17:43:28.430028557Z",
+    "technologies": [
+      "Cart.com",
+      "ElementUI",
+      "Fastly",
+      "Font Awesome",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "OpenCart",
+      "PHP",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "lifecareegypt.com",
     "title": "تسوق - متجر لايف كير الإلكتروني للمنتجات الصحية والرياضية",
     "business_name": "",
@@ -12285,73 +12355,6 @@
       "Tailwind CSS",
       "UTF-8",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "ericjoy.com.hk",
-    "title": "ERIC&JOY.COM.HK",
-    "business_name": "",
-    "country": "",
-    "seo_score": 32,
-    "tech_spend": 30003,
-    "crawled_at": "2026-09-07T14:59:50.162871891Z",
-    "technologies": [
-      "Cart.com",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "airconparts.sg",
-    "title": "Aircon Parts Singapore",
-    "business_name": "",
-    "country": "SGP",
-    "seo_score": 77,
-    "tech_spend": 75040,
-    "crawled_at": "2026-09-07T11:48:49.656492458Z",
-    "technologies": [
-      "Apache",
-      "Bulma",
-      "Cart.com",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "OpenCart",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "weariing.com",
-    "title": "Welcome to the clothing website",
-    "business_name": "",
-    "country": "CHN",
-    "seo_score": 72,
-    "tech_spend": 75040,
-    "crawled_at": "2026-09-07T10:31:58.971784373Z",
-    "technologies": [
-      "Cart.com",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
