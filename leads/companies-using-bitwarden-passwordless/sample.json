@@ -1,5 +1,38 @@
 [
   {
+    "domain": "tobyluxembourg.com",
+    "title": "The Toby Luxembourg Blog",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 72,
+    "tech_spend": 31929,
+    "crawled_at": "2026-12-08T10:24:18.364422099Z",
+    "technologies": [
+      "1Password",
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Bitwarden Passwordless",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "Express",
+      "Fireblade",
+      "GitHub Hosting",
+      "Medium",
+      "NFOrce Internet",
+      "Netlify",
+      "Perl",
+      "QUIC",
+      "Subversion",
+      "Svelte",
+      "University or College",
+      "Unsplash",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "syndonus.net",
     "title": "Syndonus | Networking, Security and Managed IT in PA, NJ, NY",
     "business_name": "Syndonus",
@@ -18999,42 +19032,6 @@
       "UTF-8",
       "hCaptcha",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "banksflix.com",
-    "title": "Banksflix.com",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 29261,
-    "crawled_at": "2026-04-15T10:47:19.993631693Z",
-    "technologies": [
-      "Apache",
-      "Apture Linking Platform",
-      "Bitwarden Passwordless",
-      "ClickOn",
-      "Express",
-      "Fireblade",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Recommendations AI",
-      "Google Related Website Sites",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "No-Q",
-      "Ntent",
-      "SMC",
-      "Sapper",
-      "Schema Plugin",
-      "Subversion",
-      "UTF-8",
-      "UptimeRobot"
     ]
   }
 ]
