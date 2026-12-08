@@ -1,12 +1,12 @@
 [
   {
-    "domain": "safeandtogetherinstitute.com",
+    "domain": "safetogetherinstitute.com",
     "title": "Safe & Together Institute | Strengthen Your Practice & Improve Family Outcomes",
     "business_name": "Safe & Together Institute",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 138243,
-    "crawled_at": "2026-12-07T13:10:50.878727964Z",
+    "country": "AUS",
+    "seo_score": 77,
+    "tech_spend": 138463,
+    "crawled_at": "2026-12-08T14:52:00.458175042Z",
     "technologies": [
       "Aruba",
       "Contento",
@@ -38,7 +38,53 @@
       "Vector Internet Services",
       "WordPress SEO Structured Data Schema Plugin",
       "YouTube",
+      "Zoom Video Conferencing",
       "eLand"
+    ]
+  },
+  {
+    "domain": "beachcitiesaccounting.com",
+    "title": "Beach Cities Accounting - Accounting for Lawyers & Law Firms",
+    "business_name": "Beach Cities Accounting",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 63156,
+    "crawled_at": "2026-12-08T09:43:09.793404506Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Anti-spam for WordPress",
+      "Apache",
+      "Apture Linking Platform",
+      "Beaver Builder Lite",
+      "CleanTalk Spam Protect",
+      "Contento",
+      "EmbedPress",
+      "Fireblade",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Gravity",
+      "Gusto",
+      "Microdata for Google Shopping",
+      "PHP",
+      "QUIC",
+      "QuickBooks Online",
+      "Schema Plugin",
+      "Sitelinks Search Box",
+      "Theme In WP",
+      "UTF-8",
+      "WP Rocket",
+      "WordPress",
+      "WordPress Multisite",
+      "Yandex Hosting",
+      "jQuery"
     ]
   },
   {
@@ -18498,25 +18544,6 @@
       "YouTube",
       "eLand",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "jeffjeanbaptiste.com",
-    "title": "Jeff Jean-Baptiste",
-    "business_name": "",
-    "country": "",
-    "seo_score": 37,
-    "tech_spend": 213,
-    "crawled_at": "2026-04-14T19:17:19.997820364Z",
-    "technologies": [
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Gusto",
-      "Pico CSS",
-      "UTF-8",
-      "Vercel",
-      "Webflow",
-      "YouTube"
     ]
   }
 ]
