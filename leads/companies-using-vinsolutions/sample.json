@@ -1,5 +1,37 @@
 [
   {
+    "domain": "avinsolutions.com",
+    "title": "Avin Solutions | Website Design Serivces",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 8441,
+    "crawled_at": "2026-12-08T06:52:37.137624786Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apache",
+      "DAV",
+      "Divi",
+      "Elegant Themes",
+      "EmbedPress",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "PHP",
+      "QUIC",
+      "Theme In WP",
+      "UTF-8",
+      "VinSolutions",
+      "Woo Themes",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "dietbyclarakaraki.com",
     "title": "Diet by Clara Karaki | Personal Training & Nutrition Coaching",
     "business_name": "",
@@ -4010,38 +4042,6 @@
       "Wix",
       "Wix Media",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "avinsolutions.com",
-    "title": "Avin Solutions | Website Design Serivces",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 8441,
-    "crawled_at": "2026-04-13T08:12:15.407680998Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Apache",
-      "DAV",
-      "Divi",
-      "Elegant Themes",
-      "EmbedPress",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "PHP",
-      "QUIC",
-      "Theme In WP",
-      "UTF-8",
-      "VinSolutions",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]

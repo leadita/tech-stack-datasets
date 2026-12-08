@@ -2232,32 +2232,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "autoloaner.ca",
-    "title": "AutoLoaner - Bad & No Credit Auto Financing in Vancouver, Surrey & Lower Mainland, BC",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 3400,
-    "crawled_at": "2026-04-13T04:11:19.976529269Z",
-    "technologies": [
-      "Angular",
-      "AutoTrader CA",
-      "Content Delivery Network",
-      "Google",
-      "Google Cloud DNS",
-      "Google Customer Reviews",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Headless UI",
-      "Next.js",
-      "Pleroma",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "WordPress"
-    ]
   }
 ]
