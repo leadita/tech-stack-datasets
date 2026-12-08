@@ -1,6 +1,6 @@
 # Companies Using AWeber (Live Dataset 2026)
 
-This folder contains an active list of 1,250 companies using **AWeber**. 
+This folder contains an active list of 1,245 companies using **AWeber**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 1,250
+- **Total Leads:** 1,245
 - **Verified:** Yes
-- **Last Updated:** 2026-12-07 17:15 UTC
+- **Last Updated:** 2026-12-08 17:16 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **1,250+** companies using AWeber.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **1,245+** companies using AWeber.
 
 [**⚡ Unlock the Full AWeber List with Contact Details**](https://leadita.com/leads/companies-using-aweber)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-12-07 17:15 UTC*
+*Last updated: 2026-12-08 17:16 UTC*
 *Data source: Leadita Technographic Intelligence*
