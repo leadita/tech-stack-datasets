@@ -1,5 +1,35 @@
 [
   {
+    "domain": "cbwupdx.com",
+    "title": "COMIC BOOK WORKERS UNITED",
+    "business_name": "Comics Book Workers Union",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 33741,
+    "crawled_at": "2026-12-07T16:09:00.46124675Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Commission Junction",
+      "Express",
+      "Fireblade",
+      "GZIP Module",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Newsletter for Wordpress",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "Twitter Ads",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "marketingwalacj.com",
     "title": "Sigma Display - Digital Signage Solutions",
     "business_name": "",
@@ -360,37 +390,6 @@
       "Wangsu",
       "Website Tonight",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "comicbookworkersunited.co",
-    "title": "COMIC BOOK WORKERS UNITED",
-    "business_name": "Comics Book Workers Union",
-    "country": "",
-    "seo_score": 70,
-    "tech_spend": 110332,
-    "crawled_at": "2026-11-28T01:02:59.89016428Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adobe Creative Cloud WebFonts",
-      "Amazon",
-      "Aruba",
-      "Commission Junction",
-      "Express",
-      "Fireblade",
-      "GZIP Module",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Newsletter for Wordpress",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   },
   {
