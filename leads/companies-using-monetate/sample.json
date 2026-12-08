@@ -1,5 +1,33 @@
 [
   {
+    "domain": "seatownvet.com",
+    "title": "Veterinarian in Seattle, WA | Seatown Veterinary Care – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 65380,
+    "crawled_at": "2026-12-07T21:52:38.961056422Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Express",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "Monetate",
+      "QUIC",
+      "Tailwind CSS",
+      "Visual Studio",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "designschoolgraduates.com",
     "title": "Thursday Boot Company | Handcrafted with Integrity",
     "business_name": "Thursday Boot Company",
