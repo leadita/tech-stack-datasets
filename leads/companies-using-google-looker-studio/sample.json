@@ -1,5 +1,27 @@
 [
   {
+    "domain": "spenasaca.sch.id",
+    "title": "Home",
+    "business_name": "",
+    "country": "IDN",
+    "seo_score": 67,
+    "tech_spend": 4068,
+    "crawled_at": "2026-12-07T13:33:02.558030702Z",
+    "technologies": [
+      "Google Looker Studio",
+      "Google My Business",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "Microsoft 365",
+      "PHP",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "crownoffice.gov.uk",
     "title": "Crown Office and Procurator Fiscal Service",
     "business_name": "",
@@ -6383,29 +6405,6 @@
       "UTF-8",
       "WordPress",
       "WordPress Multisite"
-    ]
-  },
-  {
-    "domain": "spenasaca.sch.id",
-    "title": "Home",
-    "business_name": "",
-    "country": "IDN",
-    "seo_score": 67,
-    "tech_spend": 4068,
-    "crawled_at": "2026-04-13T01:20:19.99642963Z",
-    "technologies": [
-      "Google Looker Studio",
-      "Google My Business",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "LiteSpeed",
-      "Microsoft 365",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]
