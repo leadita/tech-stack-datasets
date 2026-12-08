@@ -4355,27 +4355,5 @@
       "GZIP Module",
       "UTF-8"
     ]
-  },
-  {
-    "domain": "leclerc.uk",
-    "title": "Charles Leclerc Fan Site",
-    "business_name": "",
-    "country": "PHL",
-    "seo_score": 72,
-    "tech_spend": 10219,
-    "crawled_at": "2026-04-13T05:50:19.987097739Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "Apture Linking Platform",
-      "BLR",
-      "CloudFront",
-      "Dynadot",
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
-      "Tumblr",
-      "Twitter Ads",
-      "UTF-8"
-    ]
   }
 ]
