@@ -1,5 +1,41 @@
 [
   {
+    "domain": "portalpass.in",
+    "title": "PortalPass — India Career Portal Directory",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 67113,
+    "crawled_at": "2026-12-08T21:41:08.412442666Z",
+    "technologies": [
+      "Blue Dart",
+      "Capgemini Invoice Portal",
+      "Cart.com",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Content Delivery Network",
+      "DHL Parcel",
+      "Delhivery",
+      "Express",
+      "FedEx",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Netlify",
+      "Oracle Cloud",
+      "Peek",
+      "Practo",
+      "Salesforce",
+      "Salesforce Experience Cloud",
+      "Salesforce Hosted",
+      "Shadowfax",
+      "Shiprocket",
+      "Tailwind CSS",
+      "UTF-8",
+      "Walmart",
+      "Xpressbees"
+    ]
+  },
+  {
     "domain": "worthinc.net",
     "title": "HOME | Worth Construction",
     "business_name": "",
@@ -19520,33 +19556,6 @@
       "Yelp Badge",
       "YouTube",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "v3xyservices.com",
-    "title": "Astro Bryy Shop",
-    "business_name": "",
-    "country": "",
-    "seo_score": 55,
-    "tech_spend": "",
-    "crawled_at": "2026-05-03T13:17:19.989448669Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Discord",
-      "FedEx",
-      "QUIC",
-      "Tailwind CSS",
-      "Thank You",
-      "UPS",
-      "USPS",
-      "UTF-8",
-      "jsDelivr",
-      "shadcn ui"
     ]
   }
 ]

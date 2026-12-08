@@ -5010,45 +5010,5 @@
       "hCaptcha",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "soundhealinglab.com",
-    "title": "Sound Healing LAB: Professional Tools for Sound Therapy",
-    "business_name": "",
-    "country": "VAT",
-    "seo_score": 82,
-    "tech_spend": 18624,
-    "crawled_at": "2026-04-13T12:59:19.993661101Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "Aruba",
-      "Bing Cashback",
-      "Bing Conversion Tracking",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Deliverr",
-      "Express",
-      "Facebook Reseller",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Help Scout",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Klaviyo",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "ReturnGO",
-      "Shopify",
-      "Shopify Collabs",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube",
-      "eLand",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
   }
 ]
