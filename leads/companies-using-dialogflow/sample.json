@@ -8241,32 +8241,5 @@
       "WordPress Related Posts",
       "jQuery"
     ]
-  },
-  {
-    "domain": "rxgoldbeach.com",
-    "title": "Gold Beach Pharmacy",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 6194,
-    "crawled_at": "2026-04-13T05:53:20.005713566Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Dialogflow",
-      "Duda",
-      "ETranslate",
-      "FormSubmit",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8",
-      "UserWay"
-    ]
   }
 ]
