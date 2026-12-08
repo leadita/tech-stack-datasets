@@ -1,5 +1,33 @@
 [
   {
+    "domain": "cowfordpsychiatry.com",
+    "title": "Cowford Psychiatry & Wellness",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 27989,
+    "crawled_at": "2026-12-07T20:44:26.276694638Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "FormSubmit",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "Kareo",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "University or College",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "apnsource.com",
     "title": "APN Source, LLC",
     "business_name": "APN Source, LLC",
@@ -17944,34 +17972,6 @@
       "Wix",
       "Wix Media",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "eostelehealth.com",
-    "title": "Eos Telehealth",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 27929,
-    "crawled_at": "2026-04-29T14:02:20.029655314Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "ElementUI",
-      "Express",
-      "GZIP Module",
-      "Instagram Follow Button",
-      "Kareo",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]

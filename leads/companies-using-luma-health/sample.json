@@ -1,5 +1,29 @@
 [
   {
+    "domain": "ucohealth.net",
+    "title": "Public Health - Umatilla County Public Health",
+    "business_name": "",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 3600,
+    "crawled_at": "2026-12-08T01:50:38.609464795Z",
+    "technologies": [
+      "501c3 Status Nonprofit",
+      "Apache",
+      "GZIP Module",
+      "Google Forms",
+      "Google My Business",
+      "InitiativeS",
+      "Instagram Follow Button",
+      "Luma Health",
+      "Tailwind CSS",
+      "TeamUp",
+      "UTF-8",
+      "Ubuntu",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "nflpediatrics.com",
     "title": "Welcome To NFP - North Florida Pediatrics",
     "business_name": "",
