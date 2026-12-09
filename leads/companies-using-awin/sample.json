@@ -1,5 +1,37 @@
 [
   {
+    "domain": "landee.cn",
+    "title": "Industrial Piping Valve Flange Steel Pipe Fitting China | Landee",
+    "business_name": "Landee Industries",
+    "country": "CHN",
+    "seo_score": 87,
+    "tech_spend": 2868,
+    "crawled_at": "2026-12-08T22:07:12.802885119Z",
+    "technologies": [
+      "AWIN",
+      "Adult Content",
+      "Alternate Protocol",
+      "Baidu Ads",
+      "Baidu Cloud",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "DAV",
+      "Google Analytics",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Microdata for Google Shopping",
+      "Microsoft Authentication Library for JavaScript",
+      "PHP",
+      "PWA",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "electricalmaintenancedevon.uk",
     "title": "Electrician | Devon - BNC Electrical Contractors Ltd",
     "business_name": "BNC Electrical Contractors Ltd",
@@ -34856,41 +34888,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "tg-goldstein.de",
-    "title": "TG Goldstein",
-    "business_name": "",
-    "country": "",
-    "seo_score": 40,
-    "tech_spend": 26563,
-    "crawled_at": "2026-04-21T18:53:20.017753905Z",
-    "technologies": [
-      "AWIN",
-      "Apache",
-      "Apture Linking Platform",
-      "ClickOn",
-      "Express",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Recommendations AI",
-      "Google Related Website Sites",
-      "K2F",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Ntent",
-      "SMC",
-      "Sapper",
-      "Schema Plugin",
-      "Subversion",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
