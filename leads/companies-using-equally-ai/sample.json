@@ -1,5 +1,37 @@
 [
   {
+    "domain": "ada-checklist.com",
+    "title": "Expert WCAG accessibility solutions for digital presence",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 20661,
+    "crawled_at": "2026-12-09T08:00:10.986251606Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Contact Form Plugin",
+      "EmbedPress",
+      "Equally AI",
+      "Fastly",
+      "Fireblade",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Customer Reviews",
+      "Google Font API",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "Oxygen",
+      "Oxygen Builder",
+      "QUIC",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "lavishlifestyleut.com",
     "title": "Top-Rated Window Cleaning Services in Ogden UT | Lavish Lifestyle",
     "business_name": "",
@@ -14746,38 +14778,6 @@
       "WordPress",
       "WordPress Multisite",
       "jsDelivr",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "ada-checklist.com",
-    "title": "Expert WCAG accessibility solutions for digital presence",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 20661,
-    "crawled_at": "2026-04-13T18:26:20.022522369Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Contact Form Plugin",
-      "EmbedPress",
-      "Equally AI",
-      "Fastly",
-      "Fireblade",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Customer Reviews",
-      "Google Font API",
-      "Google My Business",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Oxygen",
-      "Oxygen Builder",
-      "QUIC",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery",
       "reCAPTCHA"
     ]
   }
