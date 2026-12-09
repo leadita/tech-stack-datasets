@@ -1,5 +1,39 @@
 [
   {
+    "domain": "glazierdrive.com",
+    "title": "Glazier Drive",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 33552,
+    "crawled_at": "2026-12-09T09:05:30.699226901Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Algolia",
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "CDN JS",
+      "CloudFront",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "HubSpot Conversations",
+      "Hubspot",
+      "OnlineWebFonts",
+      "Pico CSS",
+      "Tailwind CSS",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "marham.pk",
     "title": "Marham: Find A Doctor | Book Appointment or Consult Online",
     "business_name": "Marham",
@@ -21709,36 +21743,6 @@
       "Zendesk Embeddables",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "eeasymart.com",
-    "title": "E Easy Mart - Home",
-    "business_name": "",
-    "country": "BGD",
-    "seo_score": 60,
-    "tech_spend": 1263,
-    "crawled_at": "2026-09-09T10:58:19.84353343Z",
-    "technologies": [
-      "Algolia",
-      "Alpine.js",
-      "ElementUI",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "LiteSpeed",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vector Internet Services",
-      "jQuery"
     ]
   }
 ]
