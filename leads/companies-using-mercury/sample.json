@@ -8784,43 +8784,5 @@
       "WordPress",
       "WordPress Multisite"
     ]
-  },
-  {
-    "domain": "slimeparty.co.za",
-    "title": "Slime Party Demo 🎉 Play Online Slot from Habanero for Free",
-    "business_name": "",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 17844,
-    "crawled_at": "2026-04-13T20:41:19.985406335Z",
-    "technologies": [
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Be Gamble Aware",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Easy Accordio",
-      "Easy Table of Contents",
-      "EmbedPress",
-      "Fireblade",
-      "Gambling Content",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Lazy Load for WordPress",
-      "Mercury",
-      "Microdata for Google Shopping",
-      "PHP",
-      "QUIC",
-      "UTF-8",
-      "WP Rocket",
-      "WordPress",
-      "WordPress Multisite",
-      "shadcn ui"
-    ]
   }
 ]
