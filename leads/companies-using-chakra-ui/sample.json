@@ -1,5 +1,84 @@
 [
   {
+    "domain": "dfwhomevaluetool.com",
+    "title": "Homebot – Helping Homeowners Maximize their Wealth",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 65,
+    "tech_spend": 18028,
+    "crawled_at": "2026-12-09T08:00:11.008238695Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Chakra UI",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Filestack",
+      "Fireblade",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Homebot",
+      "Nationwide Mortgage Licensing System and Registry",
+      "Next.js",
+      "Ntent",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "brf-dansa.se",
+    "title": "Brf Dansa",
+    "business_name": "",
+    "country": "",
+    "seo_score": 42,
+    "tech_spend": "",
+    "crawled_at": "2026-12-09T04:32:47.610794146Z",
+    "technologies": [
+      "Chakra UI",
+      "Content Delivery Network",
+      "Google My Business",
+      "Netlify",
+      "Next.js",
+      "Pleroma",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "jonahpflaster.me",
+    "title": "Jonah Pflaster - Homepage",
+    "business_name": "",
+    "country": "",
+    "seo_score": 45,
+    "tech_spend": "",
+    "crawled_at": "2026-12-09T01:08:32.070032154Z",
+    "technologies": [
+      "Chakra UI",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Next.js",
+      "Pleroma",
+      "UTF-8",
+      "University or College",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "stevenwebster.co",
+    "title": "Steven Webster: Full-Stack Developer | TypeScript | React | Next.js",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": "",
+    "crawled_at": "2026-12-08T20:14:36.894101156Z",
+    "technologies": [
+      "Chakra UI",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Next.js",
+      "Pleroma",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "climatepolicyhub.com",
     "title": "Climate Policy Hub",
     "business_name": "",
@@ -13197,98 +13276,6 @@
       "UTF-8",
       "YouTube",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "lucullan.ca",
-    "title": "Lucullan Properties Ltd",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 23840,
-    "crawled_at": "2026-08-24T17:39:06.632997461Z",
-    "technologies": [
-      "ASP.NET Core",
-      "Alternate Protocol",
-      "Chakra UI",
-      "Content Delivery Network",
-      "Express",
-      "Homes.com CMS",
-      "Instagram Follow Button",
-      "Investor Relations",
-      "M247",
-      "Neighborhoods",
-      "Next.js",
-      "Perl",
-      "Pleroma",
-      "UTF-8",
-      "Vercel"
-    ]
-  },
-  {
-    "domain": "calculadoralegal.app",
-    "title": "Calculadora Legal | Realiza el cálculo de tus plazos, días inhábiles y demás",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 3720,
-    "crawled_at": "2026-08-24T17:23:39.425216513Z",
-    "technologies": [
-      "Chakra UI",
-      "Content Delivery Network",
-      "Gatsby JS",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Hotjar",
-      "UTF-8",
-      "Vercel",
-      "WhatsApp Sharing"
-    ]
-  },
-  {
-    "domain": "jitendragurung.com.np",
-    "title": "Jiten Gurung | Portfolio Website",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 3439,
-    "crawled_at": "2026-08-24T16:26:39.119148588Z",
-    "technologies": [
-      "Chakra UI",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Express",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Instagram Follow Button",
-      "Next.js",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vercel"
-    ]
-  },
-  {
-    "domain": "woodartcarpentry.com",
-    "title": "WoodArt Finish Carpentry",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": "",
-    "crawled_at": "2026-08-23T15:52:38.709946671Z",
-    "technologies": [
-      "Chakra UI",
-      "Content Delivery Network",
-      "Instagram Follow Button",
-      "Next.js",
-      "Pleroma",
-      "UTF-8",
-      "Vercel"
     ]
   }
 ]
