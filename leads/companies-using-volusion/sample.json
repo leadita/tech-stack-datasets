@@ -1,5 +1,21 @@
 [
   {
+    "domain": "ifn-gamma.com",
+    "title": "Home",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 50,
+    "tech_spend": 384,
+    "crawled_at": "2026-12-09T00:44:26.176253505Z",
+    "technologies": [
+      "Google My Business",
+      "Microsoft Frontpage",
+      "Nginx",
+      "Volusion Live Chat",
+      "eLand"
+    ]
+  },
+  {
     "domain": "curatedmarketing.co",
     "title": "Home | Curated Marketing",
     "business_name": "",
@@ -488,23 +504,6 @@
       "UTF-8",
       "Volusion Live Chat",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "il-8.com",
-    "title": "Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 384,
-    "crawled_at": "2026-10-18T08:50:32.401209911Z",
-    "technologies": [
-      "Google My Business",
-      "Microsoft Frontpage",
-      "Nginx",
-      "UTF-8",
-      "Volusion Live Chat",
-      "eLand"
     ]
   },
   {
