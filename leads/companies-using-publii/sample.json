@@ -1,5 +1,26 @@
 [
   {
+    "domain": "liberty.su",
+    "title": "Liberty.SU Network",
+    "business_name": "Liberty.SU Network",
+    "country": "RUS",
+    "seo_score": 80,
+    "tech_spend": 149,
+    "crawled_at": "2026-12-08T15:48:11.155455321Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Debian",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Pinterest Conversion Tracking",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "oksanaandreeva.com",
     "title": "Андреева Оксана Сергеевна - Оksana Andreeva",
     "business_name": "",
@@ -7911,42 +7932,6 @@
       "Neon One",
       "Publii",
       "RM Education",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "michielebberink.nl",
-    "title": "Michiel Ebberink",
-    "business_name": "Michiel Ebberink",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": 148,
-    "crawled_at": "2026-04-13T18:56:19.996280519Z",
-    "technologies": [
-      "Alternate Protocol",
-      "CoreUI",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "liberty.su",
-    "title": "Liberty.SU Network",
-    "business_name": "Liberty.SU Network",
-    "country": "RUS",
-    "seo_score": 60,
-    "tech_spend": 49,
-    "crawled_at": "2026-04-13T11:59:20.009213078Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Debian",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Pinterest Conversion Tracking",
-      "Publii",
       "WordPress SEO Structured Data Schema Plugin"
     ]
   }
