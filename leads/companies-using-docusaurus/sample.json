@@ -1,5 +1,24 @@
 [
   {
+    "domain": "applesaucelabs.com",
+    "title": "Welcome to Applesauce Labs | Applesauce Labs",
+    "business_name": "",
+    "country": "",
+    "seo_score": 37,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-09T04:32:47.601424152Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Perl",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "adnanrahic.com",
     "title": "Welcome! | Hi! I'm Adnan Rahić",
     "business_name": "",
@@ -12852,28 +12871,6 @@
       "Perl",
       "QUIC",
       "Tailwind CSS"
-    ]
-  },
-  {
-    "domain": "smartvanbox.org",
-    "title": "Smart Van Project",
-    "business_name": "",
-    "country": "ITA",
-    "seo_score": 82,
-    "tech_spend": 2400,
-    "crawled_at": "2026-04-24T00:45:20.913673168Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Perl",
-      "QUIC",
-      "UTF-8"
     ]
   }
 ]
