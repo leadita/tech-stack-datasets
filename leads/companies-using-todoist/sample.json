@@ -1,5 +1,29 @@
 [
   {
+    "domain": "jonm.cc",
+    "title": "Jon McCullough",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 63,
+    "crawled_at": "2026-12-09T16:09:24.550983999Z",
+    "technologies": [
+      "Cloudflare",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "PWA",
+      "Todoist",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "learningforyouth.com",
     "title": "Learning For Youth - Your KA2 Partner: SEO - Visual Design - LMS",
     "business_name": "",
@@ -226,26 +250,6 @@
       "eLand",
       "itch.io",
       "monday.com",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "jonmccullough.com",
-    "title": "Jon McCullough",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": "",
-    "crawled_at": "2026-09-08T23:50:31.739438068Z",
-    "technologies": [
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "PWA",
-      "Todoist",
-      "UTF-8",
-      "Vercel",
       "shadcn ui"
     ]
   },
