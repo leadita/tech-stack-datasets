@@ -1,5 +1,28 @@
 [
   {
+    "domain": "ciscosanchez.com",
+    "title": "Cisco Sanchez | Enterprise Product & Engineering Leader for AI, SaaS & Digital Transformation",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 20300,
+    "crawled_at": "2026-12-09T11:36:23.239966319Z",
+    "technologies": [
+      "3 Products",
+      "AWS WAF Challenge",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Content Delivery Network",
+      "FedEx",
+      "GZIP Module",
+      "Next.js",
+      "Nginx",
+      "Pico CSS",
+      "Pleroma",
+      "UTF-8",
+      "Ubuntu"
+    ]
+  },
+  {
     "domain": "portalpass.in",
     "title": "PortalPass — India Career Portal Directory",
     "business_name": "",
@@ -19510,52 +19533,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "augerpros.com",
-    "title": "Plumbing and Drain Company in Allen Texas | Augerpros Plumbing and Drain",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 37175,
-    "crawled_at": "2026-05-03T15:53:19.992014632Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Bulma",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Elementor",
-      "EmbedPress",
-      "FedEx",
-      "Fireblade",
-      "Google",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Lazy Load for WordPress",
-      "Matomo",
-      "Matomo Tag Manager",
-      "Microdata for Google Shopping",
-      "Microsoft Clarity",
-      "Nginx",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "UPS",
-      "UTF-8",
-      "WP Rocket",
-      "WordPress",
-      "WordPress Multisite",
-      "Yelp Badge",
-      "YouTube",
-      "reCAPTCHA"
     ]
   }
 ]

@@ -1,5 +1,49 @@
 [
   {
+    "domain": "comevents.ma",
+    "title": "Agence événementiel a Casablanca Maroc - +212 661 33 41 66",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 78274,
+    "crawled_at": "2026-12-09T15:03:31.871081266Z",
+    "technologies": [
+      "Alternate Protocol",
+      "BIP",
+      "Bulma",
+      "Contact Form Plugin",
+      "Content Delivery Network",
+      "DHL Parcel",
+      "DuracellTomi Google Tag Manager for WordPress",
+      "Elementor",
+      "EmbedPress",
+      "Envoy",
+      "Font Awesome",
+      "FreeCSSTemplates",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Help.com",
+      "IcoMoon",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Newsletter for Wordpress",
+      "PHP",
+      "PrestaShop",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Theme In WP",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "portalpass.in",
     "title": "PortalPass — India Career Portal Directory",
     "business_name": "",
@@ -19202,31 +19246,6 @@
       "UPS",
       "Unsplash",
       "Zyro"
-    ]
-  },
-  {
-    "domain": "finenze.nl",
-    "title": "Finenze - financial consultancy",
-    "business_name": "",
-    "country": "NLD",
-    "seo_score": 77,
-    "tech_spend": 3547,
-    "crawled_at": "2026-04-25T07:14:20.011769826Z",
-    "technologies": [
-      "Bulma",
-      "Coming Soon Page",
-      "DHL Parcel",
-      "Facebook Login",
-      "Facebook Reseller",
-      "Fontello",
-      "GZIP Module",
-      "IcoMoon",
-      "Microsoft Azure",
-      "Microsoft IIS",
-      "Tailwind CSS",
-      "Visual Studio",
-      "WordPress Related Posts",
-      "jQuery"
     ]
   }
 ]
