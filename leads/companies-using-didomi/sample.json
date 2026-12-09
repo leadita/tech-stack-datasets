@@ -1,5 +1,39 @@
 [
   {
+    "domain": "gsmstudios.world",
+    "title": "GSM Studios is a global creative group specializing in experience design and production for museums and cultural attractions.",
+    "business_name": "",
+    "country": "FRA",
+    "seo_score": 72,
+    "tech_spend": 77360,
+    "crawled_at": "2026-12-08T15:18:16.145236249Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "DAV",
+      "Didomi",
+      "Envoy",
+      "Express",
+      "Financial Services Guide",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Next.js",
+      "Ntent",
+      "Pleroma",
+      "QUIC",
+      "SMC",
+      "SiteW",
+      "Subversion",
+      "Teamtailor",
+      "UTF-8",
+      "Underscores",
+      "Vercel",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "fehmarnbusiness.com",
     "title": "EN FehmarnBusiness in English | Front page",
     "business_name": "",
@@ -19732,36 +19766,6 @@
       "Nuxt.js",
       "UTF-8",
       "Vector Internet Services"
-    ]
-  },
-  {
-    "domain": "ibao.org",
-    "title": "IBAO",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 4648,
-    "crawled_at": "2026-04-24T06:29:19.988313617Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "DatoCMS",
-      "Didomi",
-      "Gambling Content",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Idaq",
-      "InitiativeS",
-      "Instagram Follow Button",
-      "NFOrce Internet",
-      "No-Q",
-      "QUIC",
-      "Subversion",
-      "Svelte",
-      "Tailwind CSS",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
