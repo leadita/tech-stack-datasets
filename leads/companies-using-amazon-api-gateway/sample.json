@@ -1,5 +1,37 @@
 [
   {
+    "domain": "marysvillegrace.org",
+    "title": "Homepage | Marysville Grace",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 5672,
+    "crawled_at": "2026-12-09T04:23:30.926751071Z",
+    "technologies": [
+      "Amazon",
+      "Amazon API Gateway",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "CloudFront",
+      "Content Delivery Network",
+      "Create React App",
+      "Financial Services Guide",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "KVH",
+      "Line2",
+      "No-Q",
+      "Pleroma",
+      "Storyblocks",
+      "Styled Components",
+      "Subversion",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "ueni.us",
     "title": "UENI | Done-For-You Websites Built in 7 Days",
     "business_name": "UENI",
@@ -18228,42 +18260,6 @@
       "University or College",
       "Vector Internet Services",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "wickedeastcharters.com",
-    "title": "North Carolina Fishing Charters: Reel in Adventure sAll Over the State!",
-    "business_name": "Wicked East Charters",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 50042,
-    "crawled_at": "2026-05-14T19:56:25.04466016Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Amazon",
-      "Amazon API Gateway",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Apture Linking Platform",
-      "CloudFront",
-      "Content Delivery Network",
-      "DoubleClick Bid Manager",
-      "Fastly",
-      "Fireblade",
-      "GZIP Module",
-      "Harbor",
-      "Heap",
-      "Hubspot",
-      "Instagram Follow Button",
-      "Line2",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pleroma",
-      "QUIC",
-      "Stripe",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
