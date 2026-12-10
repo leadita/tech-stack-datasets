@@ -1,5 +1,23 @@
 [
   {
+    "domain": "corrquestanalytics.com",
+    "title": "Grafana",
+    "business_name": "",
+    "country": "",
+    "seo_score": 30,
+    "tech_spend": "",
+    "crawled_at": "2026-12-10T07:42:28.943277044Z",
+    "technologies": [
+      "Apache",
+      "GitHub Hosting",
+      "Google My Business",
+      "Grafana",
+      "OpenSSL",
+      "PHP",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "showroom01.nmx.cl",
     "title": "Grafana",
     "business_name": "",

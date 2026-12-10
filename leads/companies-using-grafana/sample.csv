@@ -1,4 +1,5 @@
 domain,title,business_name,country,seo_score,tech_spend,crawled_at,technologies
+corrquestanalytics.com,Grafana,,,30,,2026-12-10T07:42:28.943277044Z,"['Apache', 'GitHub Hosting', 'Google My Business', 'Grafana', 'OpenSSL', 'PHP', 'UTF-8']"
 showroom01.nmx.cl,Grafana,,,40,11200,2026-11-27T19:03:34.438315179Z,"['Apache', 'Barchart', 'Contento', 'Express', 'GZIP Module', 'GitHub Hosting', 'Google My Business', 'Grafana', 'OpenResty', 'UTF-8']"
 vortlager-damm.de,Grafana,,,30,1200,2026-11-24T05:13:26.575080919Z,"['Barchart', 'Express', 'GZIP Module', 'Grafana', 'Nginx', 'UTF-8', 'Ubuntu']"
 vh-statistik.de,Grafana,,,55,11200,2026-11-21T06:53:54.005765528Z,"['Apache', 'Barchart', 'Contento', 'Express', 'GZIP Module', 'GitHub Hosting', 'Grafana', 'Nginx', 'UTF-8', 'Ubuntu']"
