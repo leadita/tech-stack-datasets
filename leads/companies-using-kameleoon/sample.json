@@ -1,12 +1,12 @@
 [
   {
-    "domain": "electricalmaintenancedevon.uk",
+    "domain": "electrician-devon.uk",
     "title": "Electrician | Devon - BNC Electrical Contractors Ltd",
     "business_name": "BNC Electrical Contractors Ltd",
     "country": "",
-    "seo_score": 57,
-    "tech_spend": 296048,
-    "crawled_at": "2026-12-07T22:06:42.088504707Z",
+    "seo_score": 67,
+    "tech_spend": 829757,
+    "crawled_at": "2026-12-10T03:44:53.97648054Z",
     "technologies": [
       "152 Media Reseller",
       "33 Across Direct",
@@ -25075,35 +25075,6 @@
       "pixfuture Reseller",
       "vi",
       "vidoomy Direct"
-    ]
-  },
-  {
-    "domain": "conrad.com",
-    "title": "Conrad Electronic » All parts of success",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 90000,
-    "crawled_at": "2026-04-13T22:11:19.979100434Z",
-    "technologies": [
-      "Alibaba Cloud CDN",
-      "Alternate Protocol",
-      "Bug Bounty",
-      "Cloudflare",
-      "Content Delivery Network",
-      "DAV",
-      "Ektron",
-      "ElementUI",
-      "Fireblade",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Kameleoon",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "To Top",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
