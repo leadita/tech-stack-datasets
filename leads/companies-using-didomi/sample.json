@@ -1,5 +1,52 @@
 [
   {
+    "domain": "legacyhoian.com",
+    "title": "Homepage | Legacy Hoi An Resort",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 28007,
+    "crawled_at": "2026-12-10T10:03:55.619002165Z",
+    "technologies": [
+      "Alternate Protocol",
+      "AutoComplete",
+      "Booking Affiliate",
+      "Cloudflare",
+      "Content Delivery Network",
+      "Didomi",
+      "EmbedPress",
+      "Fancybox for WordPress",
+      "Fastly",
+      "Financial Services Guide",
+      "Fireblade",
+      "Font Awesome",
+      "GDPR Consent Management Platform",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Maps",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Parcel",
+      "QUIC",
+      "Subversion",
+      "Theme In WP",
+      "UTF-8",
+      "WP Engine",
+      "WPML Multilingual",
+      "WordPress",
+      "WordPress Multisite",
+      "YouTube",
+      "jQuery",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "gsmstudios.world",
     "title": "GSM Studios is a global creative group specializing in experience design and production for museums and cultural attractions.",
     "business_name": "",
@@ -19742,30 +19789,6 @@
       "Thank You",
       "Twitter Ads",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "myriamleclerccourtier.com",
-    "title": "Myriam Leclerc | Residential and Commercial Real Estate Broker at RE/MAX du Cartier Bonjour",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 26000,
-    "crawled_at": "2026-04-24T15:03:40.89711274Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon CloudFront",
-      "CloudFront",
-      "DAV",
-      "Didomi",
-      "Fireblade",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Nginx",
-      "Nuxt.js",
-      "UTF-8",
-      "Vector Internet Services"
     ]
   }
 ]
