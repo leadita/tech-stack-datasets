@@ -1,5 +1,28 @@
 [
   {
+    "domain": "taiwanmachinery.net",
+    "title": "Digital Real Estate Specialist",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 780,
+    "crawled_at": "2026-12-10T03:33:54.977156524Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "QUIC",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "30secondad.com",
     "title": "An EMDN - 30 Second Ad, Numbers Digits ADs Marketing Campaign Brand Awareness Product Promotion Audience Engagement Creative Storytelling Visual Impact Emotional Appeal Call to Action Media Spot",
     "business_name": "",
@@ -21,29 +44,6 @@
       "Microdata for Google Shopping",
       "Microsoft Clarity",
       "OpenResty",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "websitenames.net",
-    "title": "Digital Real Estate Specialist",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 780,
-    "crawled_at": "2026-12-06T23:39:18.003865398Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "ArvanCloud",
-      "CloudFront",
-      "Content Delivery Network",
-      "Dynadot",
-      "ElementUI",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "QUIC",
       "UTF-8",
       "jsDelivr"
     ]
