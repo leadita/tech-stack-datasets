@@ -1,5 +1,32 @@
 [
   {
+    "domain": "lister.ai",
+    "title": "Lister: The definitive top 10 of everything.",
+    "business_name": "Lister",
+    "country": "",
+    "seo_score": 87,
+    "tech_spend": 9600,
+    "crawled_at": "2026-12-10T14:12:19.593014569Z",
+    "technologies": [
+      "Asana",
+      "ClickUp",
+      "Content Delivery Network",
+      "Firefly",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "OpenAI",
+      "Pleroma",
+      "Sitelinks Search Box",
+      "UTF-8",
+      "Vercel",
+      "monday.com"
+    ]
+  },
+  {
     "domain": "finseo.ai",
     "title": "Finseo - AI Visibility Tool for ChatGPT, Claude & Perplexity",
     "business_name": "Finseo",
@@ -18760,45 +18787,6 @@
       "Stripe",
       "UTF-8",
       "eLand"
-    ]
-  },
-  {
-    "domain": "patriciaperussetrealtor.com",
-    "title": "Real Estate Service",
-    "business_name": "Patricia Perusset",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 18857,
-    "crawled_at": "2026-05-06T00:06:45.805630627Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "AutoComplete",
-      "Bulma",
-      "ClickUp",
-      "CloudFront",
-      "DAV",
-      "ElementUI",
-      "Fireblade",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Maps",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Ntent",
-      "QUIC",
-      "Twitter Ads",
-      "UTF-8",
-      "UserWay",
-      "WhatsApp Sharing",
-      "YouTube",
-      "reCAPTCHA"
     ]
   }
 ]
