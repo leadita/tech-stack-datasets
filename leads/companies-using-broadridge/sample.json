@@ -1,5 +1,36 @@
 [
   {
+    "domain": "cdmgf.ca",
+    "title": "Cité Montcalm Gestion Financière | Services financiers",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 82,
+    "tech_spend": 522633,
+    "crawled_at": "2026-12-10T00:18:00.600467838Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Broadridge",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "CookieYes",
+      "Fastly",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "PHP",
+      "UTF-8",
+      "Vector Internet Services",
+      "WordPress",
+      "WordPress Multisite",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "kovacksecurities.com",
     "title": "Kovack Securities, Inc. / Kovack Financial Network",
     "business_name": "",
@@ -1946,35 +1977,6 @@
       "UTF-8",
       "Visual Studio",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "cdmgestionfinanciere.com",
-    "title": "Cité Montcalm Gestion Financière | Services financiers",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 82,
-    "tech_spend": 522400,
-    "crawled_at": "2026-05-09T22:05:26.56614177Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Broadridge",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "Fastly",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "LiteSpeed",
-      "Microdata for Google Shopping",
-      "PHP",
-      "UTF-8",
-      "Vector Internet Services",
-      "shadcn ui"
     ]
   },
   {
