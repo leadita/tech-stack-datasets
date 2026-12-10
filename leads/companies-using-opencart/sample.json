@@ -1,5 +1,123 @@
 [
   {
+    "domain": "aerecordshk.com",
+    "title": "A&E Records-Audiophile Music Store",
+    "business_name": "",
+    "country": "CHN",
+    "seo_score": 67,
+    "tech_spend": 75040,
+    "crawled_at": "2026-12-10T15:52:02.551688439Z",
+    "technologies": [
+      "Cart.com",
+      "Google Cloud DNS",
+      "Google Font API",
+      "LiteSpeed",
+      "OpenCart",
+      "PHP",
+      "PayPal Adaptive Payments",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "trochufleisch.ch",
+    "title": "Trochufleisch",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 30102,
+    "crawled_at": "2026-12-10T12:09:49.430395084Z",
+    "technologies": [
+      "Cart.com",
+      "Font Awesome",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Nginx",
+      "OpenCart",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "custommedicaldentaldesign.com",
+    "title": "Custom Medical Dental Design",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 40,
+    "crawled_at": "2026-12-09T23:42:36.593301522Z",
+    "technologies": [
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "LiteSpeed",
+      "OpenCart",
+      "Subversion",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "offshoreenergyequip.com",
+    "title": "Offshore Energy Equip",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 77779,
+    "crawled_at": "2026-12-09T22:42:18.924430899Z",
+    "technologies": [
+      "Cart.com",
+      "ETranslate",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Reseller",
+      "GTranslate",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "LiteSpeed",
+      "OpenCart",
+      "PHP",
+      "QUIC",
+      "Slider Revolution",
+      "Subversion",
+      "Tailwind CSS",
+      "UTF-8",
+      "eLand"
+    ]
+  },
+  {
+    "domain": "snabhim16.ru",
+    "title": "Промышленная химия оптом в Казани | ООО ЗЕТ ГРУПП",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 84107,
+    "crawled_at": "2026-12-09T17:14:45.087378679Z",
+    "technologies": [
+      "3 Products",
+      "ADFOX",
+      "Cart.com",
+      "GZIP Module",
+      "Google My Business",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Nginx",
+      "OpenCart",
+      "PrestaShop",
+      "QUIC",
+      "Slider Revolution",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "WhatsApp Sharing",
+      "Yandex Hosting",
+      "Yandex Metrika",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "leatherforeverwears.com",
     "title": "Leather Forever Wears",
     "business_name": "",
@@ -3592,29 +3710,6 @@
       "Startrack",
       "Thank You",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "camionetka.com",
-    "title": "Camionetka",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 75468,
-    "crawled_at": "2026-11-12T05:41:38.555238845Z",
-    "technologies": [
-      "Apache",
-      "Cart.com",
-      "Daily Deals",
-      "GZIP Module",
-      "IcoMoon",
-      "OpenCart",
-      "PrestaShop",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube"
     ]
   },
   {
@@ -12260,103 +12355,6 @@
       "QUIC",
       "Subversion",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "vishnupurampublications.in",
-    "title": "Vishnupuram Publications",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 62,
-    "tech_spend": 75040,
-    "crawled_at": "2026-09-11T11:15:02.240898439Z",
-    "technologies": [
-      "Cart.com",
-      "Google Cloud DNS",
-      "Google Font API",
-      "LiteSpeed",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "naskafetish.com",
-    "title": "Naska Fetish Industries",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 78828,
-    "crawled_at": "2026-09-11T00:02:01.981979961Z",
-    "technologies": [
-      "ArvanCloud",
-      "Cart.com",
-      "ETranslate",
-      "GTranslate",
-      "Google My Business",
-      "IcoMoon",
-      "LiteSpeed",
-      "OpenCart",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube",
-      "jQuery",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "sneakerpoint.ru",
-    "title": "Купить оригинальные кроссовки Nike и Adidas",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 138908,
-    "crawled_at": "2026-09-10T16:20:06.632426583Z",
-    "technologies": [
-      "ADFOX",
-      "Apache",
-      "Cart.com",
-      "Google Cloud DNS",
-      "Google Font API",
-      "IcoMoon",
-      "OpenCart",
-      "OpenSSL",
-      "PHP",
-      "QUIC",
-      "SMC",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vector Internet Services",
-      "Yandex Hosting",
-      "Yandex Metrika"
-    ]
-  },
-  {
-    "domain": "jenkinsdetailing.com",
-    "title": "Bespoke Auto Detailing Services | Jenkins Detailing",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 77440,
-    "crawled_at": "2026-09-10T04:01:26.276067977Z",
-    "technologies": [
-      "CDN JS",
-      "Cart.com",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Fastly",
-      "Google Cloud DNS",
-      "Google Font API",
-      "LiteSpeed",
-      "OpenCart",
-      "QUIC",
-      "UTF-8",
-      "jQuery"
     ]
   }
 ]
