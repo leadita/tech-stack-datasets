@@ -1,5 +1,32 @@
 [
   {
+    "domain": "modext.com",
+    "title": "Home Page",
+    "business_name": "Modext, LLC",
+    "country": "",
+    "seo_score": 70,
+    "tech_spend": 34032,
+    "crawled_at": "2026-12-10T08:08:06.002703598Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Apache",
+      "Dext",
+      "Express",
+      "GitHub Hosting",
+      "GoDaddy",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Line2",
+      "Microdata for Google Shopping",
+      "PWA",
+      "UTF-8",
+      "Wangsu",
+      "Website Tonight"
+    ]
+  },
+  {
     "domain": "puddleaccountancy.co.uk",
     "title": "Puddle Accountancy | Fixed-Fee Accountants for Small Businesses",
     "business_name": "",
@@ -5640,33 +5667,6 @@
       "myThings",
       "phpMyVisites",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "modext.com",
-    "title": "Home Page",
-    "business_name": "Modext, LLC",
-    "country": "",
-    "seo_score": 70,
-    "tech_spend": 34032,
-    "crawled_at": "2026-04-14T03:32:19.977961581Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Apache",
-      "Dext",
-      "Express",
-      "GitHub Hosting",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Line2",
-      "Microdata for Google Shopping",
-      "PWA",
-      "UTF-8",
-      "Wangsu",
-      "Website Tonight"
     ]
   }
 ]

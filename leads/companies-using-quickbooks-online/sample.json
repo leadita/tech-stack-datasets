@@ -1,5 +1,57 @@
 [
   {
+    "domain": "acpainc.com",
+    "title": "A CPA Inc | A CPA Inc.",
+    "business_name": "",
+    "country": "IRL",
+    "seo_score": 77,
+    "tech_spend": 16720,
+    "crawled_at": "2026-12-10T05:12:49.558984336Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Amazon WAF Blocked",
+      "Cloudinary",
+      "Fastly CDN",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Microsoft Teams",
+      "Nginx",
+      "QUIC",
+      "QuickBooks Online",
+      "Tailwind CSS",
+      "UTF-8",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "lutzbookkeepingsolutions.com",
+    "title": "Lutz Bookkeeping Solutions LLC",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 721,
+    "crawled_at": "2026-12-09T11:45:37.281912085Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "QuickBooks Online",
+      "SiteW",
+      "Squarespace",
+      "Tailwind CSS",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "beachcitiesaccounting.com",
     "title": "Beach Cities Accounting - Accounting for Lawyers & Law Firms",
     "business_name": "Beach Cities Accounting",
@@ -10053,59 +10105,6 @@
       "UTF-8",
       "Zoom Video Conferencing",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "acpainc.com",
-    "title": "A CPA Inc | A CPA Inc.",
-    "business_name": "",
-    "country": "IRL",
-    "seo_score": 77,
-    "tech_spend": 21720,
-    "crawled_at": "2026-04-14T02:20:20.017839355Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Cloudinary",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Microsoft Teams",
-      "Nginx",
-      "QUIC",
-      "QuickBooks Online",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vector Internet Services",
-      "YouTube",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "lutzbookkeepingsolutions.com",
-    "title": "Lutz Bookkeeping Solutions LLC",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 721,
-    "crawled_at": "2026-04-13T19:53:19.981325557Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "QuickBooks Online",
-      "SiteW",
-      "Squarespace",
-      "Tailwind CSS",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
