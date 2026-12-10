@@ -1,12 +1,12 @@
 [
   {
-    "domain": "electricalmaintenancedevon.uk",
+    "domain": "electrician-devon.uk",
     "title": "Electrician | Devon - BNC Electrical Contractors Ltd",
     "business_name": "BNC Electrical Contractors Ltd",
     "country": "",
-    "seo_score": 57,
-    "tech_spend": 296048,
-    "crawled_at": "2026-12-07T22:06:42.088504707Z",
+    "seo_score": 67,
+    "tech_spend": 829757,
+    "crawled_at": "2026-12-10T03:44:53.97648054Z",
     "technologies": [
       "152 Media Reseller",
       "33 Across Direct",
@@ -29736,48 +29736,6 @@
       "WordPress Multisite",
       "WordPress Stats",
       "Zemanta"
-    ]
-  },
-  {
-    "domain": "kathiephillips.com",
-    "title": "Kathie Phillips -",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 70,
-    "tech_spend": 21234,
-    "crawled_at": "2026-04-14T00:53:20.004302362Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Amazon Widgets",
-      "Apture Linking Platform",
-      "Automattic",
-      "Bulma",
-      "EmbedPress",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Jetpack",
-      "Jetpack Site Accelerator",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "PHP",
-      "QUIC",
-      "Sparkling",
-      "Theme In WP",
-      "Twitter Ads",
-      "UTF-8",
-      "Way",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Related Posts",
-      "WordPress Stats",
-      "Zemanta",
-      "jQuery"
     ]
   }
 ]
