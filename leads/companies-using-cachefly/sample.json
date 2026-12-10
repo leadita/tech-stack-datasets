@@ -1,5 +1,40 @@
 [
   {
+    "domain": "cdntoolkit.com",
+    "title": "CDNToolKit | Tools to Find the Best CDN for Your Needs: Performance and Uptime",
+    "business_name": "",
+    "country": "SGP",
+    "seo_score": 82,
+    "tech_spend": 63868,
+    "crawled_at": "2026-12-10T05:24:27.700057353Z",
+    "technologies": [
+      "5centsCDN",
+      "Amazon CloudFront",
+      "Amazon Link Enchancer",
+      "Apache",
+      "Azion",
+      "Bulma",
+      "CDN JS",
+      "CDNetworks DNS",
+      "CacheFly CDN",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Fastly CDN",
+      "Fireblade",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Retail Product Discovery",
+      "MediaNova",
+      "OVH CDN",
+      "Subversion",
+      "Tailwind CSS",
+      "UTF-8",
+      "Userback",
+      "eLand"
+    ]
+  },
+  {
     "domain": "sunoutdoorsjacksonvillenorth.com",
     "title": "Manufactured Home Communities - Sun Communities",
     "business_name": "",
@@ -2071,41 +2106,6 @@
       "Yelp Badge",
       "accessiBe",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "cdntoolkit.com",
-    "title": "CDNToolKit | Tools to Find the Best CDN for Your Needs: Performance and Uptime",
-    "business_name": "",
-    "country": "SGP",
-    "seo_score": 77,
-    "tech_spend": 63868,
-    "crawled_at": "2026-04-14T02:29:20.003251351Z",
-    "technologies": [
-      "5centsCDN",
-      "Amazon CloudFront",
-      "Amazon Link Enchancer",
-      "Apache",
-      "Azion",
-      "Bulma",
-      "CDN JS",
-      "CDNetworks DNS",
-      "CacheFly CDN",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Fastly CDN",
-      "Fireblade",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Retail Product Discovery",
-      "MediaNova",
-      "OVH CDN",
-      "Subversion",
-      "Tailwind CSS",
-      "UTF-8",
-      "Userback",
-      "eLand"
     ]
   }
 ]
