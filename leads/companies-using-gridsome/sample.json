@@ -1,5 +1,25 @@
 [
   {
+    "domain": "topoflineinc.com",
+    "title": "Topofline, Inc. - Gridsome Portfolio Starter",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 3,
+    "crawled_at": "2026-12-10T14:51:00.013970875Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Express",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Netlify",
+      "PHP",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "pow.lat",
     "title": "POW. Soluciones digitales a medida.",
     "business_name": "POW",
@@ -11941,31 +11961,6 @@
       "Google Tag Manager",
       "Gridsome",
       "Netlify",
-      "UTF-8",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "coventrypca.church",
-    "title": "Presbyterian Church of Coventry",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 1251,
-    "crawled_at": "2026-04-16T09:50:19.99444472Z",
-    "technologies": [
-      "Bulma",
-      "Content Delivery Network",
-      "Google Calendar",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Gridsome",
-      "Idaq",
-      "Netlify",
-      "No-Q",
-      "Tailwind CSS",
-      "Twitter Ads",
       "UTF-8",
       "YouTube"
     ]
