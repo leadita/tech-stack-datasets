@@ -1,5 +1,56 @@
 [
   {
+    "domain": "cavershamholistics.co.uk",
+    "title": "WELCOME - Welcome Page",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 65,
+    "tech_spend": 17900,
+    "crawled_at": "2026-12-10T05:39:09.848094434Z",
+    "technologies": [
+      "Cloudflare",
+      "Content Delivery Network",
+      "Fireblade",
+      "FormSubmit",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Cloud Storage",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Setmore",
+      "Tagembed",
+      "UTF-8",
+      "Weebly",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "peoriagoldteethandmore.com",
+    "title": "Custom Grillz & Gold Teeth in Peoria | Peoria Gold Teeth",
+    "business_name": "Peoria Gold Teeth and More",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 45424,
+    "crawled_at": "2026-12-09T12:47:13.795429971Z",
+    "technologies": [
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Fireblade",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "Setmore",
+      "Share Link",
+      "Tagembed",
+      "Telegram",
+      "The Fresh",
+      "Twitter Ads",
+      "WhatsApp Sharing",
+      "WordPress",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "aberdeenphoto.com",
     "title": "Wedding, Portrait, Commercial & Event Photography in Aberdeen",
     "business_name": "aberdeenphoto.com",
@@ -16066,32 +16117,6 @@
       "Vimeo CDN",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "cavershamholistics.co.uk",
-    "title": "WELCOME - Welcome Page",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 65,
-    "tech_spend": 17900,
-    "crawled_at": "2026-04-14T02:35:19.998233345Z",
-    "technologies": [
-      "Cloudflare",
-      "Content Delivery Network",
-      "Fireblade",
-      "FormSubmit",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Setmore",
-      "Tagembed",
-      "UTF-8",
-      "Weebly",
-      "reCAPTCHA"
     ]
   }
 ]
