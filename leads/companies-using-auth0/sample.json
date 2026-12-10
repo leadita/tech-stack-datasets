@@ -1,16 +1,15 @@
 [
   {
-    "domain": "highballboston.com",
-    "title": "ARIESTOGEL - SITUS BANDAR TOGEL HK RESMI TERPERCAYA | BRAND, STORE | ARIESTOGEL",
+    "domain": "chicagosweatlodge.com",
+    "title": "KOITOTO - SITUS TOTO TOGEL ONLINE 4D TERBAIK DI TAHUN GOOGLE GAJELAS | BRAND | KOITOTO, KOI TOTO, KOITOTO LOGIN, KOITOTO SLOT, KOITOTO TOGEL",
     "business_name": "",
     "country": "",
-    "seo_score": 42,
+    "seo_score": 47,
     "tech_spend": 1476,
-    "crawled_at": "2026-12-09T07:50:45.285195317Z",
+    "crawled_at": "2026-12-10T12:52:58.217911955Z",
     "technologies": [
       "Amazon",
       "Amazon CloudFront",
-      "Amazon WAF Blocked",
       "Auth0",
       "CloudFront",
       "Cloudinary",
@@ -28,11 +27,14 @@
       "Google Cloud DNS",
       "Google Font API",
       "Google Tag Manager",
+      "Instagram Follow Button",
       "Line2",
       "Meteor",
+      "Ntent",
       "Squid",
       "Stripe",
       "Styled Components",
+      "Telegram",
       "UTF-8",
       "jsDelivr"
     ]
