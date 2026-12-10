@@ -1,5 +1,29 @@
 [
   {
+    "domain": "gcalw.com",
+    "title": "GrandCare",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 75,
+    "tech_spend": 23708,
+    "crawled_at": "2026-12-10T10:03:55.640699271Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cisco/Arrowpoint Content Service Switch",
+      "GitHub Hosting",
+      "GoDaddy",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "PWA",
+      "PandaDoc",
+      "UTF-8",
+      "Wangsu",
+      "Website Tonight"
+    ]
+  },
+  {
     "domain": "taxcheck.pro",
     "title": "Tax Check Pro - Personal Tax Support",
     "business_name": "",
@@ -2670,29 +2694,6 @@
       "YouTube",
       "YouTube Advanced by Embed Plus",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "gcalw.com",
-    "title": "GrandCare",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 65,
-    "tech_spend": 23708,
-    "crawled_at": "2026-04-14T04:20:19.993999816Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cisco/Arrowpoint Content Service Switch",
-      "GitHub Hosting",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "PWA",
-      "PandaDoc",
-      "UTF-8",
-      "Wangsu",
-      "Website Tonight"
     ]
   }
 ]
