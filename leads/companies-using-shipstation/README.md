@@ -1,6 +1,6 @@
 # Companies Using ShipStation (Live Dataset 2026)
 
-This folder contains an active list of 97 companies using **ShipStation**. 
+This folder contains an active list of 96 companies using **ShipStation**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 97
+- **Total Leads:** 96
 - **Verified:** Yes
-- **Last Updated:** 2026-12-09 22:15 UTC
+- **Last Updated:** 2026-12-10 22:15 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **97+** companies using ShipStation.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **96+** companies using ShipStation.
 
 [**⚡ Unlock the Full ShipStation List with Contact Details**](https://leadita.com/leads/companies-using-shipstation)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-12-09 22:15 UTC*
+*Last updated: 2026-12-10 22:15 UTC*
 *Data source: Leadita Technographic Intelligence*

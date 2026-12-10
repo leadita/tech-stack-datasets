@@ -4924,31 +4924,5 @@
       "hCaptcha",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "brite-labs.com",
-    "title": "Brite Labs",
-    "business_name": "",
-    "country": "",
-    "seo_score": 30,
-    "tech_spend": 4224,
-    "crawled_at": "2026-04-14T03:17:19.97700353Z",
-    "technologies": [
-      "Amped",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Deliverr",
-      "Klaviyo",
-      "Microdata for Google Shopping",
-      "Schema Plugin",
-      "Shopify",
-      "Shopify Collabs",
-      "Stamped",
-      "Tailwind CSS",
-      "UTF-8",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
   }
 ]
