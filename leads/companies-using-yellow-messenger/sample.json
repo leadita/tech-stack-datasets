@@ -4508,31 +4508,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "manishbotta.me",
-    "title": "Manish Botta — Backend Engineer",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 20536,
-    "crawled_at": "2026-04-14T01:08:19.978261328Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Express",
-      "Fastly",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "IcoMoon",
-      "Netlify",
-      "Pico CSS",
-      "Python",
-      "QUIC",
-      "UTF-8",
-      "Yellow Messenger"
-    ]
   }
 ]
