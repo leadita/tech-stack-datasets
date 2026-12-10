@@ -1,5 +1,42 @@
 [
   {
+    "domain": "dotsincloud.blog",
+    "title": "Home | Dots in Cloud",
+    "business_name": "",
+    "country": "",
+    "seo_score": 65,
+    "tech_spend": 101308,
+    "crawled_at": "2026-12-09T15:16:15.488251642Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon API Gateway",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "Cloudflare",
+      "Content Delivery Network",
+      "DC74",
+      "Express",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "PWA",
+      "QUIC",
+      "SMC",
+      "Seflow Italy",
+      "Sentry",
+      "SiteW",
+      "Subversion",
+      "UTF-8",
+      "Unix",
+      "Vector Internet Services",
+      "Wix",
+      "Wix Media",
+      "eLand",
+      "mlcom"
+    ]
+  },
+  {
     "domain": "marysvillegrace.org",
     "title": "Homepage | Marysville Grace",
     "business_name": "",
@@ -18230,36 +18267,6 @@
       "Tailwind CSS",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "reshma.me",
-    "title": "Reshma's Portfolio",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 60,
-    "tech_spend": 1419,
-    "crawled_at": "2026-05-14T21:50:20.018110419Z",
-    "technologies": [
-      "Amazon API Gateway",
-      "BootstrapMade",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Heroku",
-      "IcoMoon",
-      "Netlify",
-      "Ntent",
-      "Python",
-      "RawGit",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "jQuery"
     ]
   }
 ]

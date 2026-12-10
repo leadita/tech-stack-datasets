@@ -8178,27 +8178,5 @@
       "Unsplash",
       "Verified Profile"
     ]
-  },
-  {
-    "domain": "colesnotarease.com",
-    "title": "Coles Notarease | Yuba City Certified Notary",
-    "business_name": "",
-    "country": "CUB",
-    "seo_score": 77,
-    "tech_spend": 2460,
-    "crawled_at": "2026-04-14T03:27:36.989350245Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Line2",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
   }
 ]
