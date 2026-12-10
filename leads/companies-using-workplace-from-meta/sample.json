@@ -1,5 +1,33 @@
 [
   {
+    "domain": "preferredworkplace.com",
+    "title": "Most Preferred Workplace by Team Marksmen",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 72,
+    "tech_spend": 21440,
+    "crawled_at": "2026-12-10T11:58:18.188758246Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "AWS WAF Challenge",
+      "Apache",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "InitiativeS",
+      "Instagram Follow Button",
+      "StackPath",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "Workplace from Meta",
+      "YouTube",
+      "jQuery",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "milesworkplace.com",
     "title": "Resolution Session | Miles Workplace Resolution",
     "business_name": "",
@@ -8231,34 +8259,6 @@
       "Wix Media",
       "Workplace from Meta",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "preferredworkplace.com",
-    "title": "Most Preferred Workplace by Team Marksmen",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 72,
-    "tech_spend": 21440,
-    "crawled_at": "2026-04-14T05:08:19.982685383Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "AWS WAF Challenge",
-      "Apache",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "InitiativeS",
-      "Instagram Follow Button",
-      "StackPath",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "Workplace from Meta",
-      "YouTube",
-      "jQuery",
-      "jsDelivr"
     ]
   }
 ]
