@@ -1,5 +1,43 @@
 [
   {
+    "domain": "cruisersmotorsports.com",
+    "title": "Vehicle Performance Experts - Cruisers Motorsports",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 21050,
+    "crawled_at": "2026-12-11T04:33:18.13063217Z",
+    "technologies": [
+      "Apyl",
+      "Content Delivery Network",
+      "DAV",
+      "Financial Services Guide",
+      "Gridsome",
+      "Idaq",
+      "KVH",
+      "Netlify",
+      "SMC",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "dj-rent.cz",
+    "title": "Pronájem DJ techniky - DJ Rent",
+    "business_name": "",
+    "country": "",
+    "seo_score": 40,
+    "tech_spend": 1278,
+    "crawled_at": "2026-12-10T22:45:27.851540064Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Gridsome",
+      "Idaq",
+      "Netlify",
+      "Netlify Forms",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "topoflineinc.com",
     "title": "Topofline, Inc. - Gridsome Portfolio Starter",
     "business_name": "",
@@ -4418,23 +4456,6 @@
       "Instagram Follow Button",
       "Netlify",
       "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "dj-rental.cz",
-    "title": "Pronájem DJ techniky - DJ Rent",
-    "business_name": "",
-    "country": "",
-    "seo_score": 40,
-    "tech_spend": 1278,
-    "crawled_at": "2026-08-15T05:11:08.549278117Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Gridsome",
-      "Idaq",
-      "Netlify",
-      "Netlify Forms",
       "UTF-8"
     ]
   },
@@ -11941,27 +11962,6 @@
       "Google Tag Manager",
       "Gridsome",
       "Instagram Follow Button",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "tiltfactory.com",
-    "title": "Creative communication agency • Tilt Factory",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 72,
-    "tech_spend": 2628,
-    "crawled_at": "2026-04-16T10:05:20.025269036Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Content Delivery Network",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Gridsome",
-      "Netlify",
-      "UTF-8",
       "YouTube"
     ]
   }

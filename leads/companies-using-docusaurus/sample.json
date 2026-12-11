@@ -1,5 +1,45 @@
 [
   {
+    "domain": "x07lang.org",
+    "title": "x07lang.org | X07",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 2400,
+    "crawled_at": "2026-12-11T16:52:40.614879928Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "PWA",
+      "Perl",
+      "Python",
+      "QUIC",
+      "UTF-8",
+      "WebAssembly"
+    ]
+  },
+  {
+    "domain": "hoefl.at",
+    "title": "Alois Höfl - Die Sonne ins Haus | Alois Höfl",
+    "business_name": "",
+    "country": "",
+    "seo_score": 42,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-11T02:19:09.588668771Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "Perl",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "leklek.net",
     "title": "Lek Nammathao | Lek Nammathao | LekLek",
     "business_name": "",
@@ -12798,71 +12838,6 @@
       "Visual Studio",
       "WebAssembly",
       "symfony PHP Framework"
-    ]
-  },
-  {
-    "domain": "mohamedadil.com",
-    "title": "Mohamed Adil Blog | Mohamed Adil Blog",
-    "business_name": "",
-    "country": "ESP",
-    "seo_score": 77,
-    "tech_spend": 15228,
-    "crawled_at": "2026-04-24T07:26:20.004966132Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Express",
-      "Microdata for Google Shopping",
-      "Netlify",
-      "Perl",
-      "Schema Plugin",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "aiswissgroup.ch",
-    "title": "Premium IT Solutions for Business | AI Swiss Group",
-    "business_name": "",
-    "country": "CHE",
-    "seo_score": 72,
-    "tech_spend": 337420,
-    "crawled_at": "2026-04-24T06:38:19.978398159Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Appium",
-      "Apture Linking Platform",
-      "Better Lead Generation Services",
-      "Bitrix24",
-      "Bug Bounty",
-      "Cloudflare",
-      "Docusaurus",
-      "Express",
-      "Fireblade",
-      "Free Call",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Next.js",
-      "Nginx",
-      "Oracle Cloud",
-      "PHP",
-      "Pleroma",
-      "Python",
-      "QUIC",
-      "Salesforce Hosted",
-      "Tailwind CSS",
-      "Telegram",
-      "Thank You",
-      "UTF-8",
-      "Ubuntu",
-      "Vercel",
-      "commercetools",
-      "shadcn ui"
     ]
   }
 ]
