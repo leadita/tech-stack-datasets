@@ -1,5 +1,32 @@
 [
   {
+    "domain": "dustinstravels.com",
+    "title": "Dustin's Travels",
+    "business_name": " ",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2101,
+    "crawled_at": "2026-12-11T06:44:42.576671184Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Apple Auto Link Maker",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "LeadPages",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Squarespace",
+      "Tailwind CSS",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "elliottneff.com",
     "title": "National Master Elliott Neff",
     "business_name": "",
@@ -2391,67 +2418,6 @@
       "University or College",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "dustinstravels.com",
-    "title": "Dustin's Travels",
-    "business_name": " ",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 1048,
-    "crawled_at": "2026-04-14T12:50:19.982416462Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Apple Auto Link Maker",
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "LeadPages",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Squarespace",
-      "Tailwind CSS",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube",
-      "eLand"
-    ]
-  },
-  {
-    "domain": "dwg.co.nz",
-    "title": "Landscape Architect Christchurch | Outdoor kitchens",
-    "business_name": "Design Works Group",
-    "country": "NZL",
-    "seo_score": 92,
-    "tech_spend": 4178,
-    "crawled_at": "2026-04-14T11:26:32.460101379Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon",
-      "Cloudflare",
-      "Contact Form Plugin",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Google Analytics",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "LeadPages",
-      "Microdata for Google Shopping",
-      "PHP",
-      "ThemeFusion",
-      "Twitter Ads",
-      "UTF-8",
-      "W3 Total Cache",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]
