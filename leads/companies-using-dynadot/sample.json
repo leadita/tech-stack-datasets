@@ -1,12 +1,12 @@
 [
   {
-    "domain": "taiwanmachinery.net",
+    "domain": "retirementprogram.com",
     "title": "Digital Real Estate Specialist",
     "business_name": "",
     "country": "",
     "seo_score": 62,
     "tech_spend": 780,
-    "crawled_at": "2026-12-10T03:33:54.977156524Z",
+    "crawled_at": "2026-12-11T10:10:18.768909361Z",
     "technologies": [
       "Amazon CloudFront",
       "ArvanCloud",
@@ -18,6 +18,31 @@
       "Microdata for Google Shopping",
       "OpenResty",
       "QUIC",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "cheeseheadspizza.com",
+    "title": "This website or DOMAIN NAME may be for sale.",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 77160,
+    "crawled_at": "2026-12-10T20:29:34.800938969Z",
+    "technologies": [
+      "ArvanCloud",
+      "Camp",
+      "Cart.com",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "Fast",
+      "GZIP Module",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "PointDNS",
       "UTF-8",
       "jsDelivr"
     ]
@@ -201,31 +226,6 @@
       "GZIP Module",
       "Microdata for Google Shopping",
       "OpenResty",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "webamerica.com",
-    "title": "This website or DOMAIN NAME may be for sale.",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 77160,
-    "crawled_at": "2026-11-27T09:15:18.031116109Z",
-    "technologies": [
-      "ArvanCloud",
-      "Camp",
-      "Cart.com",
-      "Content Delivery Network",
-      "Dynadot",
-      "ElementUI",
-      "Fast",
-      "GZIP Module",
-      "Google My Business",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "PointDNS",
       "UTF-8",
       "jsDelivr"
     ]
