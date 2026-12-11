@@ -4720,24 +4720,5 @@
       "Vector Internet Services",
       "YouTube"
     ]
-  },
-  {
-    "domain": "purrchat.app",
-    "title": "PurrChat | The PurrNet expert, on demand.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": "",
-    "crawled_at": "2026-04-14T09:26:19.988549294Z",
-    "technologies": [
-      "Better Stack",
-      "Content Delivery Network",
-      "Next.js",
-      "PWA",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
-    ]
   }
 ]
