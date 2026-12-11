@@ -1,5 +1,38 @@
 [
   {
+    "domain": "landmarkfg.com",
+    "title": "Landmark Funding Group",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 75,
+    "tech_spend": 122269,
+    "crawled_at": "2026-12-11T09:02:53.981621387Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Aruba",
+      "Ethy",
+      "Express",
+      "Fireblade",
+      "FormSubmit",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "Nationwide Mortgage Licensing System and Registry",
+      "Optimal Blue",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "Twitter Ads",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "loanswithcraig.com",
     "title": "Craig Kleinhammer | Crestmark Mortgage Company, LTD",
     "business_name": "",
