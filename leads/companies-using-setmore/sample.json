@@ -1,5 +1,37 @@
 [
   {
+    "domain": "bridalgownstudioorlando.com",
+    "title": "Wedding Dress Boutique in Orlando | Bridal Gown Studio",
+    "business_name": "Bridal Gowns Studio",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 1837,
+    "crawled_at": "2026-12-10T14:12:19.565210805Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Adult Content",
+      "Alternate Protocol",
+      "Aruba",
+      "Bing Cashback",
+      "Bing Conversion Tracking",
+      "Express",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Setmore",
+      "Squarespace",
+      "Tagembed",
+      "UTF-8",
+      "Vimeo",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "cavershamholistics.co.uk",
     "title": "WELCOME - Welcome Page",
     "business_name": "",
@@ -16084,39 +16116,6 @@
       "jQuery",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "bridalgownstudioorlando.com",
-    "title": "Wedding Dress Boutique | BRIDAL GOWN STUDIO ORLANDO",
-    "business_name": "Bridal Gowns Studio",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 2137,
-    "crawled_at": "2026-04-14T06:02:19.987701407Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Adult Content",
-      "Alternate Protocol",
-      "Aruba",
-      "Bing Cashback",
-      "Bing Conversion Tracking",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Setmore",
-      "Squarespace",
-      "Tagembed",
-      "UTF-8",
-      "Vimeo",
-      "Vimeo CDN",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
