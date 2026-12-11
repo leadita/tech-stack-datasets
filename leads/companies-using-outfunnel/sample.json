@@ -7008,23 +7008,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "lemonadestand.ee",
-    "title": "Lemonade Stand – Early stage tech startup investments",
-    "business_name": "",
-    "country": "EST",
-    "seo_score": 57,
-    "tech_spend": 828,
-    "crawled_at": "2026-04-14T13:18:52.739543714Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Outfunnel",
-      "Twitter Ads",
-      "UTF-8"
-    ]
   }
 ]
