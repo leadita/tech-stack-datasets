@@ -1,5 +1,36 @@
 [
   {
+    "domain": "coastalgeorgiafoundation.org",
+    "title": "Home | Communities of Coastal Georgia Foundation",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 5420,
+    "crawled_at": "2026-12-10T19:20:54.77634572Z",
+    "technologies": [
+      "501c3 Status Nonprofit",
+      "Apache",
+      "Charity Navigator",
+      "Content Delivery Network",
+      "Drupal",
+      "ElementUI",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "InitiativeS",
+      "Instagram Follow Button",
+      "PHP",
+      "QUIC",
+      "Tableau",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Vector Internet Services",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "dylanpetrusma.com",
     "title": "Dylan Petrusma",
     "business_name": "Dylan Petrusma",
@@ -18050,44 +18081,6 @@
       "University or College",
       "Vector Internet Services",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "titusjscott.com",
-    "title": "Home | Data With Purpose | Titus Scott",
-    "business_name": "Data Analyst Portfolio",
-    "country": "USA",
-    "seo_score": 65,
-    "tech_spend": 88303,
-    "crawled_at": "2026-05-10T11:41:19.995201986Z",
-    "technologies": [
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "DAV",
-      "Express",
-      "Fastly",
-      "Fastly CDN",
-      "GZIP Module",
-      "Gandi",
-      "GitHub Hosting",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "POWr",
-      "PWA",
-      "Perl",
-      "Python",
-      "QUIC",
-      "SMC",
-      "Sentry",
-      "SiteW",
-      "Tableau",
-      "UTF-8",
-      "Vector Internet Services",
-      "WP Booking Calendar",
-      "Wix",
-      "Wix Media",
-      "mlcom"
     ]
   }
 ]
