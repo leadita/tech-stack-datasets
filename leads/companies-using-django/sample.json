@@ -1,5 +1,76 @@
 [
   {
+    "domain": "rapidfg.com",
+    "title": "Rapid Funds | Bad Credit, No Problem! Home Financing Tampa FL",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 32308,
+    "crawled_at": "2026-12-11T11:35:54.363842663Z",
+    "technologies": [
+      "Adult Content",
+      "Apture Linking Platform",
+      "B12",
+      "DAV",
+      "Django",
+      "Drift",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "QUIC",
+      "Twitter Ads",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "charlottechristianfellowship.org",
+    "title": "Charlotte Christian Fellowship",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 1328,
+    "crawled_at": "2026-12-11T05:57:40.965443907Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "QUIC",
+      "YouTube",
+      "Zoom Video Conferencing"
+    ]
+  },
+  {
+    "domain": "homerenovationsballantyne.com",
+    "title": "Home Remodel Company | Home Renovations by Mike & Apryl",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 2268,
+    "crawled_at": "2026-12-11T01:10:07.877221839Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Express",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "nikitaglobalrealty.com",
     "title": "Houston Real Estate Agent | Nikita Global Realty",
     "business_name": "",
@@ -567,31 +638,6 @@
       "QUIC",
       "Snowplow",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "denkcpa.com",
-    "title": "Denk & Associates - A Harrisburg, PA-based CPA firm",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 32460,
-    "crawled_at": "2026-11-17T11:00:55.963461211Z",
-    "technologies": [
-      "Adult Content",
-      "Apture Linking Platform",
-      "B12",
-      "DAV",
-      "Django",
-      "Drift",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Line2",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
     ]
   },
   {
@@ -8081,102 +8127,6 @@
       "Perl",
       "QUIC",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "charlottechristianfellowship.org",
-    "title": "Charlotte Christian Fellowship",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 1328,
-    "crawled_at": "2026-04-14T12:29:20.019535328Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "QUIC",
-      "YouTube",
-      "Zoom Video Conferencing"
-    ]
-  },
-  {
-    "domain": "thinkbridges.com",
-    "title": "Think Bridges - Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 31788,
-    "crawled_at": "2026-04-14T11:49:17.027388237Z",
-    "technologies": [
-      "Adult Content",
-      "Apture Linking Platform",
-      "B12",
-      "DAV",
-      "Django",
-      "Drift",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "InitiativeS",
-      "Perl",
-      "QUIC",
-      "Twitter Ads"
-    ]
-  },
-  {
-    "domain": "homerenovationsballantyne.com",
-    "title": "Home Remodel Company | Home Renovations by Mike & Apryl",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-14T10:43:26.594212885Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Express",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "brahmamrithaayurveda.com",
-    "title": "Welcome to Brahmamritha Ayurveda - Healing, the Honest Way",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 77,
-    "tech_spend": 84,
-    "crawled_at": "2026-04-14T08:32:16.074204558Z",
-    "technologies": [
-      "Angular",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Django",
-      "GZIP Module",
-      "InitiativeS",
-      "Instagram Follow Button",
-      "Nginx",
-      "QUIC",
-      "UTF-8",
-      "Ubuntu",
-      "Unsplash",
-      "Verified Profile"
     ]
   }
 ]
