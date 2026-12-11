@@ -1055,42 +1055,5 @@
       "YouTube",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "alonsolawacademy.online",
-    "title": "Home | A&Academy",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 50,
-    "tech_spend": 23219,
-    "crawled_at": "2026-04-14T10:53:54.84640156Z",
-    "technologies": [
-      "Apache",
-      "App Store",
-      "Apture Linking Platform",
-      "DAV",
-      "Fireblade",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Forms",
-      "Google My Business",
-      "Google Play",
-      "IcoMoon",
-      "Investor Relations",
-      "Moodle",
-      "NFOrce Internet",
-      "PHP",
-      "Perl",
-      "QUIC",
-      "Salesforce Hosted",
-      "Totara",
-      "UTF-8",
-      "Ubuntu",
-      "YouTube",
-      "jsDelivr",
-      "shadcn ui"
-    ]
   }
 ]
