@@ -1,5 +1,29 @@
 [
   {
+    "domain": "mediapathic.net",
+    "title": "Welcome |mediapathic",
+    "business_name": "",
+    "country": "VEN",
+    "seo_score": 72,
+    "tech_spend": 15459,
+    "crawled_at": "2026-12-10T17:52:29.538501472Z",
+    "technologies": [
+      "3 Products",
+      "Apache",
+      "BLR",
+      "Cisco/Arrowpoint Content Service Switch",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Micro.blog",
+      "PHP",
+      "Tumblr",
+      "Twitter Ads",
+      "UTF-8",
+      "WoWonder"
+    ]
+  },
+  {
     "domain": "betturkeycasinos.com",
     "title": "Betturkey Giriş Popüler Online Casino | Kazanmanın Güvenilir Yolu",
     "business_name": "",
@@ -7308,30 +7332,6 @@
       "Micro.blog",
       "Twitter Ads",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "mediapathic.net",
-    "title": "Welcome |mediapathic",
-    "business_name": "",
-    "country": "VEN",
-    "seo_score": 67,
-    "tech_spend": 15459,
-    "crawled_at": "2026-04-14T07:53:19.986662711Z",
-    "technologies": [
-      "3 Products",
-      "Apache",
-      "BLR",
-      "Cisco/Arrowpoint Content Service Switch",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Micro.blog",
-      "PHP",
-      "Tumblr",
-      "Twitter Ads",
-      "UTF-8",
-      "WoWonder"
     ]
   }
 ]

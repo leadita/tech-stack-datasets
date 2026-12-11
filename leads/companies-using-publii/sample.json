@@ -1,5 +1,26 @@
 [
   {
+    "domain": "abqzscca.org",
+    "title": "Albuquerque BMW Z’s",
+    "business_name": "Albuquerque BMW Z’s",
+    "country": "PHL",
+    "seo_score": 72,
+    "tech_spend": 10257,
+    "crawled_at": "2026-12-10T18:22:35.328151576Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Neon One",
+      "Publii",
+      "RM Education",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "liberty.su",
     "title": "Liberty.SU Network",
     "business_name": "Liberty.SU Network",
@@ -7893,45 +7914,6 @@
       "GZIP Module",
       "Microdata for Google Shopping",
       "Publii",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "mderegnieaux.work",
-    "title": "Maxime Deregnieaux",
-    "business_name": "Maxime Deregnieaux",
-    "country": "",
-    "seo_score": 45,
-    "tech_spend": 49,
-    "crawled_at": "2026-04-14T11:08:19.992048156Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Publii",
-      "Ubuntu",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "abqzscca.org",
-    "title": "Albuquerque BMW Z’s",
-    "business_name": "Albuquerque BMW Z’s",
-    "country": "PHL",
-    "seo_score": 72,
-    "tech_spend": 10257,
-    "crawled_at": "2026-04-14T08:05:19.985157189Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Neon One",
-      "Publii",
-      "RM Education",
       "WordPress SEO Structured Data Schema Plugin"
     ]
   }
