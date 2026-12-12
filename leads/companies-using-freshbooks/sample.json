@@ -1,5 +1,27 @@
 [
   {
+    "domain": "skkandco.in",
+    "title": "Sujith Kumar K & Co. | Chartered Accountants",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 87,
+    "tech_spend": 3364,
+    "crawled_at": "2026-12-11T13:18:03.946163229Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Corporate Governance and Regulatory Compliance",
+      "Fastly",
+      "FormSubmit",
+      "FreshBooks",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "UTF-8",
+      "WhatsApp Sharing",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "finseo.ai",
     "title": "Finseo - AI Visibility Tool for ChatGPT, Claude & Perplexity",
     "business_name": "Finseo",
@@ -3248,70 +3270,6 @@
       "UTF-8",
       "Vercel",
       "Xero"
-    ]
-  },
-  {
-    "domain": "digital.marketing",
-    "title": "Digital.Marketing | AI Digital Marketing Agency Built for Scale",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 13044,
-    "crawled_at": "2026-04-14T21:14:20.003115208Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Alternate Protocol",
-      "Amazon",
-      "Amazon CloudFront",
-      "Better Lead Generation Services",
-      "CDN JS",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "ElementUI",
-      "FreshBooks",
-      "GZIP Module",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "HostGator",
-      "IcoMoon",
-      "InitiativeS",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vector Internet Services",
-      "WF Cookie Consent",
-      "Webflow",
-      "jQuery",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "skkandco.in",
-    "title": "Sujith Kumar K & Co. | Chartered Accountants",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 77,
-    "tech_spend": 3364,
-    "crawled_at": "2026-04-14T15:14:20.001537416Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Corporate Governance and Regulatory Compliance",
-      "Fastly",
-      "FormSubmit",
-      "FreshBooks",
-      "Google Cloud DNS",
-      "Google Font API",
-      "IcoMoon",
-      "UTF-8",
-      "WhatsApp Sharing",
-      "jQuery"
     ]
   }
 ]

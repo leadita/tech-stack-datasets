@@ -995,43 +995,5 @@
       "Vercel",
       "shadcn ui"
     ]
-  },
-  {
-    "domain": "better-bookkeeping-solutions.co.uk",
-    "title": "Better Bookkeeping Solutions - Home",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 17396,
-    "crawled_at": "2026-04-14T21:38:20.001499164Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "AWS WAF Challenge",
-      "Apache",
-      "Bulma",
-      "Dext",
-      "Expensify",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "GZIP Module",
-      "GoCardLess",
-      "Google Analytics",
-      "Google Calendar",
-      "Google Cloud DNS",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "Xero",
-      "YouTube",
-      "jQuery"
-    ]
   }
 ]

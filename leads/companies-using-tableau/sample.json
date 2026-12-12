@@ -1,5 +1,38 @@
 [
   {
+    "domain": "janadesigns.com",
+    "title": "Jana K | Web Designer and Data Analyst",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 87,
+    "tech_spend": 55612,
+    "crawled_at": "2026-12-11T15:53:40.456087231Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Bulma",
+      "CDN JS",
+      "Calendly",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Facebook Conversion Tracking",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "QUIC",
+      "Tableau",
+      "University or College",
+      "iAPPS",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "coastalgeorgiafoundation.org",
     "title": "Home | Communities of Coastal Georgia Foundation",
     "business_name": "",
@@ -18056,31 +18089,6 @@
       "WordPress SEO Structured Data Schema Plugin",
       "YouTube",
       "eLand"
-    ]
-  },
-  {
-    "domain": "jasonavalos.com",
-    "title": "Jason Avalos",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 1542,
-    "crawled_at": "2026-05-10T14:29:20.008275491Z",
-    "technologies": [
-      "Cloudflare",
-      "Express",
-      "Font Awesome",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Python",
-      "Tableau",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "jsDelivr"
     ]
   }
 ]
