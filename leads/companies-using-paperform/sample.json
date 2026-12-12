@@ -1,12 +1,12 @@
 [
   {
-    "domain": "stuffmaderight.com",
+    "domain": "goldmedal.international",
     "title": "Home - Gold Medal",
     "business_name": "",
     "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 450,
-    "crawled_at": "2026-12-11T09:40:24.703395936Z",
+    "seo_score": 65,
+    "tech_spend": 16111,
+    "crawled_at": "2026-12-12T13:11:13.023372029Z",
     "technologies": [
       "AWS WAF Challenge",
       "Alternate Protocol",
@@ -32,6 +32,50 @@
       "Vimeo",
       "WordPress",
       "WordPress Multisite",
+      "YouTube",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "trianglencrealestateblog.com",
+    "title": "Triangle Area Real Estate Video Blog",
+    "business_name": "Cynthia Quarantello Realty Group",
+    "country": "USA",
+    "seo_score": 92,
+    "tech_spend": 4647,
+    "crawled_at": "2026-12-11T18:15:49.898995873Z",
+    "technologies": [
+      "AddThis",
+      "AddThis for Wordpress",
+      "Alternate Protocol",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Facebook Conversion Tracking",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "Font Awesome",
+      "GitHub Hosting",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Hello Bar",
+      "Hotjar",
+      "Instagram Follow Button",
+      "Jekyll",
+      "Microdata for Google Shopping",
+      "PWA",
+      "Paperform",
+      "QUIC",
+      "Twitter Ads",
+      "UTF-8",
       "YouTube",
       "jQuery"
     ]
@@ -20235,27 +20279,6 @@
       "Wix Media",
       "YouTube",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "datasurveys.com",
-    "title": "Insurance Investigations and Surveillance Michigan Insurance fraud",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 756,
-    "crawled_at": "2026-05-12T12:44:20.020500481Z",
-    "technologies": [
-      "Adobe Dreamweaver",
-      "Adobe Edge Web Fonts",
-      "Apache",
-      "Debian",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Paperform",
-      "QUIC",
-      "jQuery"
     ]
   }
 ]
