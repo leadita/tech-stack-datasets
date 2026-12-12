@@ -1,5 +1,44 @@
 [
   {
+    "domain": "phixy.eu",
+    "title": "Phixy's site",
+    "business_name": "Phixy's site",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 5149,
+    "crawled_at": "2026-12-12T03:14:47.66457626Z",
+    "technologies": [
+      "Alternate Protocol",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Publii",
+      "Python",
+      "QUIC",
+      "University or College",
+      "Vector Internet Services",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
+    "domain": "knobla.ch",
+    "title": "DER BURGER",
+    "business_name": "DER BURGER",
+    "country": "FRA",
+    "seo_score": 57,
+    "tech_spend": 49,
+    "crawled_at": "2026-12-12T01:52:16.490074242Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "abqzscca.org",
     "title": "Albuquerque BMW Z’s",
     "business_name": "Albuquerque BMW Z’s",
@@ -7876,44 +7915,6 @@
       "Publii",
       "Python",
       "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "phixy.eu",
-    "title": "Phixy's site",
-    "business_name": "Phixy's site",
-    "country": "GBR",
-    "seo_score": 82,
-    "tech_spend": 5149,
-    "crawled_at": "2026-04-14T20:33:55.158684001Z",
-    "technologies": [
-      "GZIP Module",
-      "GitHub Hosting",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Publii",
-      "Python",
-      "QUIC",
-      "University or College",
-      "Vector Internet Services",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "knobla.ch",
-    "title": "DER BURGER",
-    "business_name": "DER BURGER",
-    "country": "FRA",
-    "seo_score": 57,
-    "tech_spend": 49,
-    "crawled_at": "2026-04-14T19:59:19.999568715Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Publii",
       "WordPress SEO Structured Data Schema Plugin"
     ]
   }
