@@ -6969,44 +6969,5 @@
       "YouTube",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "dab.eco",
-    "title": "Leading Web and Mobile App Development agency, Brighton - DabApps",
-    "business_name": "DabApps",
-    "country": "GBR",
-    "seo_score": 77,
-    "tech_spend": 19129,
-    "crawled_at": "2026-04-14T20:35:19.995915032Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adobe Creative Cloud WebFonts",
-      "Alibaba Cloud CDN",
-      "Alternate Protocol",
-      "Cloudflare",
-      "Content Delivery Network",
-      "CookieYes",
-      "Elementor",
-      "EmbedPress",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Hello Elementor",
-      "InitiativeS",
-      "Instagram Follow Button",
-      "LinkedIn Insights",
-      "LinkedIn Pixel",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Outfunnel",
-      "PHP",
-      "Python",
-      "Theme In WP",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery",
-      "reCAPTCHA"
-    ]
   }
 ]
