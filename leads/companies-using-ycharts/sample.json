@@ -1,5 +1,36 @@
 [
   {
+    "domain": "marvin-labs.com",
+    "title": "AI Equity Research Platform for Analysts | Marvin Labs",
+    "business_name": "Marvin Labs",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 19960,
+    "crawled_at": "2026-12-11T22:15:16.089157062Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "Apture Linking Platform",
+      "CloudFront",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Tag Manager",
+      "InitiativeS",
+      "Next.js",
+      "Otter Text",
+      "Python",
+      "QUIC",
+      "RM Education",
+      "Radix UI",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "YCharts",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "amycharts.com",
     "title": "Amy Evans, M.Ed., BCBA | Enhance Learning & Teaching Today",
     "business_name": "",
