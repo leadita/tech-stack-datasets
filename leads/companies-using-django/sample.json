@@ -1,5 +1,54 @@
 [
   {
+    "domain": "dretelny.com",
+    "title": "Daniela Retelny Blum",
+    "business_name": "",
+    "country": "ZAF",
+    "seo_score": 72,
+    "tech_spend": 1108,
+    "crawled_at": "2026-12-12T06:05:37.868856152Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "QUIC",
+      "Twitter Ads",
+      "University or College",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "miffscustomtackle.com",
+    "title": "Custom Bait and Tackle Shop Magna Utah - Miffs Custom Tackle",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 7460,
+    "crawled_at": "2026-12-11T22:29:02.217973165Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "DC74",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Line2",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "rapidfg.com",
     "title": "Rapid Funds | Bad Credit, No Problem! Home Financing Tampa FL",
     "business_name": "",
@@ -2511,31 +2560,6 @@
       "Verified Profile",
       "YouTube",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "danielaretelny.com",
-    "title": "Daniela Retelny Blum",
-    "business_name": "",
-    "country": "ZAF",
-    "seo_score": 72,
-    "tech_spend": 1108,
-    "crawled_at": "2026-09-12T20:51:04.287422743Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "QUIC",
-      "Twitter Ads",
-      "University or College",
-      "YouTube"
     ]
   },
   {
@@ -8103,30 +8127,6 @@
       "UTF-8",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "miffscustomtackle.com",
-    "title": "Custom Bait and Tackle Shop Magna Utah - Miffs Custom Tackle",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 7460,
-    "crawled_at": "2026-04-14T18:43:05.840298663Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "DC74",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Line2",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
     ]
   }
 ]
