@@ -1,5 +1,36 @@
 [
   {
+    "domain": "westudy.ca",
+    "title": "WeStudy Tutoring",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 65,
+    "tech_spend": 30540,
+    "crawled_at": "2026-12-11T21:31:11.088312749Z",
+    "technologies": [
+      "Book Direct",
+      "Cloudflare",
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Grammarly",
+      "Notion",
+      "QUIC",
+      "RM Education",
+      "Snowplow",
+      "Todoist",
+      "UTF-8",
+      "University or College",
+      "Way",
+      "YouTube",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "jonm.cc",
     "title": "Jon McCullough",
     "business_name": "",
@@ -1887,38 +1918,6 @@
       "Tailwind CSS",
       "Todoist",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "westudy.ca",
-    "title": "WeStudy Tutoring",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 65,
-    "tech_spend": 30579,
-    "crawled_at": "2026-04-14T18:20:20.020402352Z",
-    "technologies": [
-      "Book Direct",
-      "Cloudflare",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Grammarly",
-      "Notion",
-      "QUIC",
-      "RM Education",
-      "Snowplow",
-      "Todoist",
-      "UTF-8",
-      "University or College",
-      "Way",
-      "YouTube",
-      "jsDelivr"
     ]
   }
 ]
