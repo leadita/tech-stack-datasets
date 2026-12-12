@@ -1,5 +1,51 @@
 [
   {
+    "domain": "olstech.se",
+    "title": "Olstech - Independent Consultants",
+    "business_name": "",
+    "country": "SWE",
+    "seo_score": 72,
+    "tech_spend": 2980,
+    "crawled_at": "2026-12-12T05:37:32.010850361Z",
+    "technologies": [
+      "ASP.NET Core",
+      "Alternate Protocol",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Create React App",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "Microsoft Azure",
+      "Pleroma",
+      "Semantic UI",
+      "Visual Studio"
+    ]
+  },
+  {
+    "domain": "express-mom.com",
+    "title": "Express Mom",
+    "business_name": "",
+    "country": "NOR",
+    "seo_score": 60,
+    "tech_spend": 3,
+    "crawled_at": "2026-12-11T22:15:16.06357658Z",
+    "technologies": [
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Express",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Nginx",
+      "Semantic UI",
+      "Ubuntu"
+    ]
+  },
+  {
     "domain": "onepixel.studio",
     "title": "OnePixel Studio",
     "business_name": "",
@@ -14887,69 +14933,6 @@
       "UTF-8",
       "WhatsApp Sharing",
       "WordPress"
-    ]
-  },
-  {
-    "domain": "morisaischool.com",
-    "title": "Moris AI School: Buffalo's First AI School | Transform Education",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 2479,
-    "crawled_at": "2026-05-15T01:14:19.990982869Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Apache",
-      "AutoComplete",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Coming Soon Page",
-      "ElementUI",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "QUIC",
-      "Semantic UI",
-      "UTF-8",
-      "Ubuntu",
-      "University or College",
-      "YouTube",
-      "jQuery",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "imgaudit.com",
-    "title": "Contingency-Based Merchant Services Auditing Firm| IMG Audit",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 4772,
-    "crawled_at": "2026-05-15T00:46:03.665101338Z",
-    "technologies": [
-      "Apache",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "DoubleClick Bid Manager",
-      "Express",
-      "GZIP Module",
-      "GetResponse",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Semantic UI",
-      "Twitter Ads",
-      "UTF-8",
-      "jQuery",
-      "reCAPTCHA"
     ]
   }
 ]
