@@ -1,5 +1,35 @@
 [
   {
+    "domain": "dianenamm.com",
+    "title": "Diane Namm -",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 67,
+    "tech_spend": 18420,
+    "crawled_at": "2026-12-12T15:15:03.645272603Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adobe Creative Cloud WebFonts",
+      "Apache",
+      "Apple Auto Link Maker",
+      "Automattic",
+      "DAV",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Related Website Sites",
+      "OpenSSL",
+      "QUIC",
+      "Red Hat Enterprise Linux",
+      "Scully",
+      "UTF-8",
+      "Way",
+      "YouTube",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "northvistacapital.com",
     "title": "North Vista Capital – We See the Big Picture",
     "business_name": "",
@@ -18450,44 +18480,6 @@
       "University or College",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "eco-build.ie",
-    "title": "Construction Services in Ireland | MM Eco Build Construction Ltd",
-    "business_name": "MM Eco Build Construction",
-    "country": "IRL",
-    "seo_score": 77,
-    "tech_spend": 345,
-    "crawled_at": "2026-08-12T15:45:53.485444892Z",
-    "technologies": [
-      "EmbedPress",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "FormSubmit",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "LiteSpeed",
-      "Microdata for Google Shopping",
-      "MonsterInsights",
-      "PHP",
-      "QUIC",
-      "Scully",
-      "Tailwind CSS",
-      "Theme In WP",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube",
-      "eLand",
-      "jQuery"
     ]
   }
 ]
