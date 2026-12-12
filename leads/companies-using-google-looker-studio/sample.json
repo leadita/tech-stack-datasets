@@ -6333,45 +6333,5 @@
       "WordPress",
       "WordPress Multisite"
     ]
-  },
-  {
-    "domain": "alub.org.bw",
-    "title": "Home - ALUB - Association of Life Underwriters",
-    "business_name": "ALUB",
-    "country": "BWA",
-    "seo_score": 82,
-    "tech_spend": 1522,
-    "crawled_at": "2026-04-14T22:50:19.986128963Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Cornerstone",
-      "Elementor",
-      "ElementsKit Elementor",
-      "EmbedPress",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Looker Studio",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Graphina",
-      "Header, Footer and Blocks for Elementor",
-      "Jeg Elementor Kit",
-      "Metform Elemento",
-      "Microdata for Google Shopping",
-      "MonsterInsights",
-      "PHP",
-      "Theme In WP",
-      "Twenty Twenty-One",
-      "UTF-8",
-      "Vue.js",
-      "WP Fastest Cache",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery",
-      "xCharts"
-    ]
   }
 ]
