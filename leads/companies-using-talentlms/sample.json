@@ -1,5 +1,28 @@
 [
   {
+    "domain": "ascendingnow.ca",
+    "title": "Ascending | Build Real Systems for Business Growth",
+    "business_name": "Ascending",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 18939,
+    "crawled_at": "2026-12-12T12:36:22.526031981Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Apture Linking Platform",
+      "Calendly",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "TalentLMS",
+      "UTF-8",
+      "Vercel",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "eazynappyglobal.com",
     "title": "Eazynappy - Happy Hair",
     "business_name": "",
