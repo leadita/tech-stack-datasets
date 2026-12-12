@@ -1,34 +1,12 @@
 [
   {
-    "domain": "zmartzone.eu",
-    "title": "OpenIDC — OpenID Connect | Open Source | Access Management",
-    "business_name": "OpenIDC",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 53760,
-    "crawled_at": "2026-12-11T14:03:51.25955417Z",
-    "technologies": [
-      "Apache",
-      "Apture Linking Platform",
-      "Automattic",
-      "Cisco/Arrowpoint Content Service Switch",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Microdata for Google Shopping",
-      "Oracle Cloud",
-      "Ping Identity",
-      "University or College",
-      "cstate"
-    ]
-  },
-  {
-    "domain": "25000firsttimehomebuyertaxcredit.com",
+    "domain": "25000firsttimehomebuyerdownpaymentgrant.com",
     "title": "Homebuyer.com - Happy Homebuying | Homebuyer.com",
     "business_name": "",
     "country": "USA",
-    "seo_score": 92,
+    "seo_score": 77,
     "tech_spend": 112340,
-    "crawled_at": "2026-12-11T09:28:28.117411106Z",
+    "crawled_at": "2026-12-12T13:36:24.967607173Z",
     "technologies": [
       "Active Campaign",
       "Amazon",
@@ -59,6 +37,28 @@
       "YouTube",
       "jsDelivr",
       "shadcn ui"
+    ]
+  },
+  {
+    "domain": "zmartzone.eu",
+    "title": "OpenIDC — OpenID Connect | Open Source | Access Management",
+    "business_name": "OpenIDC",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 53760,
+    "crawled_at": "2026-12-11T14:03:51.25955417Z",
+    "technologies": [
+      "Apache",
+      "Apture Linking Platform",
+      "Automattic",
+      "Cisco/Arrowpoint Content Service Switch",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Microdata for Google Shopping",
+      "Oracle Cloud",
+      "Ping Identity",
+      "University or College",
+      "cstate"
     ]
   },
   {
