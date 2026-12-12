@@ -1,5 +1,25 @@
 [
   {
+    "domain": "hotdealautogurus.com",
+    "title": "HOTDEAL - AUTO TRADER GURUS",
+    "business_name": "",
+    "country": "PHL",
+    "seo_score": 60,
+    "tech_spend": 3,
+    "crawled_at": "2026-12-12T00:23:42.807849988Z",
+    "technologies": [
+      "AutoTrader CA",
+      "DAV",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "LiteSpeed",
+      "QUIC",
+      "Tawk",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "albiongolfcars.com",
     "title": "HOME | albiongolfcars",
     "business_name": "Albion Golf Cars",
@@ -2167,25 +2187,6 @@
       "eLand",
       "jQuery",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "hotdealautogurus.com",
-    "title": "HOTDEAL-AUTO TRADER GURUS",
-    "business_name": "",
-    "country": "PHL",
-    "seo_score": 60,
-    "tech_spend": "",
-    "crawled_at": "2026-04-14T19:23:20.023376473Z",
-    "technologies": [
-      "Alternate Protocol",
-      "AutoTrader CA",
-      "DAV",
-      "Google My Business",
-      "LiteSpeed",
-      "QUIC",
-      "Tawk",
-      "jsDelivr"
     ]
   }
 ]
