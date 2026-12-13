@@ -29480,44 +29480,5 @@
       "jQuery",
       "jQuery Pin It Button for Images"
     ]
-  },
-  {
-    "domain": "marystouch.org",
-    "title": "Homepage - Mary's Touch Home - Mary's Touch",
-    "business_name": "",
-    "country": "",
-    "seo_score": 65,
-    "tech_spend": 21836,
-    "crawled_at": "2026-04-15T04:14:20.001316604Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Contact Form Plugin",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Fireblade",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Maps",
-      "Google My Business",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "PHP",
-      "QUIC",
-      "Subversion",
-      "Tailwind CSS",
-      "Theme In WP",
-      "Twitter Ads",
-      "UTF-8",
-      "WP Engine",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Related Posts",
-      "Zemanta",
-      "jQuery"
-    ]
   }
 ]
