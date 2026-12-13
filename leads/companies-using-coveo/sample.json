@@ -1,12 +1,12 @@
 [
   {
-    "domain": "blueprism.mx",
+    "domain": "blueprism.nz",
     "title": "Agentic Automation Company | Leaders in Agentic AI, Automation, RPA & BPM | SS&C Blue Prism",
     "business_name": "SS&C Blue Prism",
     "country": "PHL",
     "seo_score": 82,
     "tech_spend": 276231,
-    "crawled_at": "2026-12-12T11:41:15.332965762Z",
+    "crawled_at": "2026-12-13T17:59:25.595917409Z",
     "technologies": [
       "Alternate Protocol",
       "Amazon",
@@ -60,6 +60,41 @@
       "ZoomInfo",
       "eVoice",
       "jsDelivr"
+    ]
+  },
+  {
+    "domain": "nationalsciencebowl.org",
+    "title": "National Science Bowl® (NSB)... | U.S. DOE Office of Science (SC)",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 291748,
+    "crawled_at": "2026-12-12T22:57:40.695381954Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Bug Bounty",
+      "Coveo",
+      "DAV",
+      "Express",
+      "Fireblade",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "IcoMoon",
+      "InitiativeS",
+      "KVH",
+      "Microdata for Google Shopping",
+      "Microsoft Azure",
+      "PWA",
+      "SMC",
+      "SiteW",
+      "Sitecore CMS",
+      "Tailwind CSS",
+      "UTF-8",
+      "Visual Studio"
     ]
   },
   {
@@ -3789,39 +3824,6 @@
       "eLand",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "wemco.org",
-    "title": "WEMCO - Welding Equipment Manufacturers Committee | Advancing Welding Technology",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 212900,
-    "crawled_at": "2026-04-15T04:26:20.015044591Z",
-    "technologies": [
-      "501c3 Status Nonprofit",
-      "AWS WAF Challenge",
-      "Amazon",
-      "Amazon CloudFront",
-      "Azure Edge",
-      "CloudFront",
-      "Coveo",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "InitiativeS",
-      "Instagram Follow Button",
-      "Microsoft Azure Verified CDN",
-      "PHP",
-      "QUIC",
-      "Sitecore CMS",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube",
-      "eLand",
-      "eTapestry"
     ]
   }
 ]
