@@ -1,5 +1,39 @@
 [
   {
+    "domain": "brightonandhovejobs.com",
+    "title": "Home | LoveLocalJobs",
+    "business_name": "lovelocaljobs",
+    "country": "GBR",
+    "seo_score": 62,
+    "tech_spend": 46999,
+    "crawled_at": "2026-12-13T11:36:58.212343351Z",
+    "technologies": [
+      "Amazon WAF Blocked",
+      "Authorize.net",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Didomi",
+      "Financial Services Guide",
+      "Fireblade",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "IcoMoon",
+      "JOBIQO",
+      "Line2",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Parcel",
+      "Perl",
+      "QUIC",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8",
+      "University or College",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "barcelomayatropical.com",
     "title": "Barceló Maya Tropical ✅ Hotel in Riviera Maya| From 197$",
     "business_name": "Barceló Hotel Group",
@@ -19396,38 +19430,6 @@
       "Nuxt.js",
       "UTF-8",
       "Vector Internet Services"
-    ]
-  },
-  {
-    "domain": "lovelocaljobs.com",
-    "title": "Home | LoveLocalJobs",
-    "business_name": "lovelocaljobs",
-    "country": "GBR",
-    "seo_score": 62,
-    "tech_spend": 46999,
-    "crawled_at": "2026-04-26T19:59:19.997461692Z",
-    "technologies": [
-      "Amazon WAF Blocked",
-      "Authorize.net",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Didomi",
-      "Fireblade",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "IcoMoon",
-      "JOBIQO",
-      "Line2",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Perl",
-      "Pleroma",
-      "QUIC",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8",
-      "University or College"
     ]
   },
   {
