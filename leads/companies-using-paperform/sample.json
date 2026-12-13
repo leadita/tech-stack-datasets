@@ -1,5 +1,34 @@
 [
   {
+    "domain": "caboairandwater.com",
+    "title": "CABO AIR AND WATER - ISI AIR & WATER SERVICES",
+    "business_name": "",
+    "country": "MEX",
+    "seo_score": 75,
+    "tech_spend": 618,
+    "crawled_at": "2026-12-13T03:38:59.183750775Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "EmbedPress",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "King Composer",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Paperform",
+      "Slider Revolution",
+      "Tawk",
+      "Theme In WP",
+      "UTF-8",
+      "WP Fastest Cache",
+      "WordPress",
+      "WordPress Multisite",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "goldmedal.international",
     "title": "Home - Gold Medal",
     "business_name": "",
@@ -9346,35 +9375,6 @@
       "jsDelivr",
       "mParticle",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "isiairconditioning.com",
-    "title": "CABO AIR AND WATER - ISI AIR & WATER SERVICES",
-    "business_name": "",
-    "country": "MEX",
-    "seo_score": 70,
-    "tech_spend": 717,
-    "crawled_at": "2026-09-22T09:21:55.126109549Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "EmbedPress",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "King Composer",
-      "Microdata for Google Shopping",
-      "PHP",
-      "Paperform",
-      "Slider Revolution",
-      "Tawk",
-      "UTF-8",
-      "W3 Total Cache",
-      "WP Fastest Cache",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube"
     ]
   },
   {
