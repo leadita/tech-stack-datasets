@@ -1,5 +1,39 @@
 [
   {
+    "domain": "soldiertrucking.com",
+    "title": "Trucking Company | Soldier Trucking | Menomonie, WI",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 2875,
+    "crawled_at": "2026-12-12T20:30:06.35697248Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "EmbedPress",
+      "Fastly",
+      "Flat Icon",
+      "Foundation",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Interchange",
+      "Mercury",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Perl",
+      "QUIC",
+      "SearchWP",
+      "Tailwind CSS",
+      "Theme In WP",
+      "UTF-8",
+      "WPFront Notification Bar",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "savaspin-casino-1.org",
     "title": "Savaspin Casino Online - Bonus Up To €1,500 | Official Site",
     "business_name": "Savaspin Casino",
@@ -8668,40 +8702,6 @@
       "WP Rocket",
       "WordPress",
       "WordPress Multisite"
-    ]
-  },
-  {
-    "domain": "soldiertrucking.com",
-    "title": "Trucking Company | Soldier Trucking | Menomonie, WI",
-    "business_name": "",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 2875,
-    "crawled_at": "2026-04-15T03:32:19.986265281Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Fastly",
-      "Flat Icon",
-      "Foundation",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Interchange",
-      "Mercury",
-      "Microdata for Google Shopping",
-      "PHP",
-      "Perl",
-      "QUIC",
-      "SearchWP",
-      "Tailwind CSS",
-      "Theme In WP",
-      "UTF-8",
-      "WPFront Notification Bar",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]
