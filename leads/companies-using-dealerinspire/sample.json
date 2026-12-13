@@ -9745,46 +9745,5 @@
       "UTF-8",
       "YouTube"
     ]
-  },
-  {
-    "domain": "volvocarsdemo.com",
-    "title": "The Motive Volvo Experience",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 57,
-    "tech_spend": 35407,
-    "crawled_at": "2026-04-15T06:38:19.981997238Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Coming Soon Page",
-      "ConvertFlow",
-      "DAV",
-      "DealerCenter",
-      "DealerInspire",
-      "DriveCentric",
-      "ElementUI",
-      "Express",
-      "GZIP Module",
-      "Google Cloud",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "IcoMoon",
-      "InitiativeS",
-      "Microdata for Google Shopping",
-      "Motive",
-      "Next.js",
-      "No-Q",
-      "QUIC",
-      "SMC",
-      "Share Link",
-      "Sitelinks Search Box",
-      "UTF-8",
-      "accessiBe",
-      "reCAPTCHA"
-    ]
   }
 ]
