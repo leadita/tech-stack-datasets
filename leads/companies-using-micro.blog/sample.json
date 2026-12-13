@@ -1,5 +1,38 @@
 [
   {
+    "domain": "scientificmarketer.com",
+    "title": "The Scientific Marketer",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 65,
+    "tech_spend": 37588,
+    "crawled_at": "2026-12-13T07:02:52.329787936Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adult Content",
+      "Alternate Protocol",
+      "Amazon Widgets",
+      "Apple Auto Link Maker",
+      "Blogger",
+      "DAV",
+      "Express",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Google Recommendations AI",
+      "IcoMoon",
+      "License Buttons",
+      "Micro.blog",
+      "Ntent",
+      "Prospective",
+      "Python",
+      "QUIC",
+      "Skyscanner",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "pigonahill.com",
     "title": "Pig on a Hill Productions",
     "business_name": "",
@@ -7295,40 +7328,6 @@
       "about.me",
       "jQuery",
       "mssg.me"
-    ]
-  },
-  {
-    "domain": "scientificmarketer.com",
-    "title": "The Scientific Marketer",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 65,
-    "tech_spend": 57588,
-    "crawled_at": "2026-04-15T07:50:19.999761177Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adult Content",
-      "Alternate Protocol",
-      "Amazon Widgets",
-      "Apple Auto Link Maker",
-      "Blogger",
-      "DAV",
-      "Express",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Google Recommendations AI",
-      "IcoMoon",
-      "KVH",
-      "License Buttons",
-      "Micro.blog",
-      "Ntent",
-      "Prospective",
-      "Python",
-      "QUIC",
-      "Skyscanner",
-      "Twitter Ads",
-      "UTF-8"
     ]
   }
 ]

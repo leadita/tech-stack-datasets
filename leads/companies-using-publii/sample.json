@@ -1,5 +1,29 @@
 [
   {
+    "domain": "ensody.com",
+    "title": "Kotlin Multiplatform & Android Freelancer Hamburg - Ensody",
+    "business_name": "Ensody",
+    "country": "DEU",
+    "seo_score": 77,
+    "tech_spend": 1431,
+    "crawled_at": "2026-12-13T03:49:28.963743957Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Atlassian Bitbucket",
+      "Content Delivery Network",
+      "Express",
+      "GitHub Hosting",
+      "Jetpack",
+      "Microdata for Google Shopping",
+      "Netlify",
+      "Perl",
+      "Publii",
+      "Python",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "phixy.eu",
     "title": "Phixy's site",
     "business_name": "Phixy's site",
@@ -7892,30 +7916,6 @@
       "Unsplash",
       "Vercel",
       "Visx"
-    ]
-  },
-  {
-    "domain": "ensody.com",
-    "title": "Kotlin Multiplatform & Android Freelancer Hamburg - Ensody",
-    "business_name": "Ensody",
-    "country": "DEU",
-    "seo_score": 77,
-    "tech_spend": 1431,
-    "crawled_at": "2026-04-15T06:32:19.982992318Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Atlassian Bitbucket",
-      "Content Delivery Network",
-      "Express",
-      "GitHub Hosting",
-      "Jetpack",
-      "Microdata for Google Shopping",
-      "Netlify",
-      "Perl",
-      "Publii",
-      "Python",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin"
     ]
   }
 ]
