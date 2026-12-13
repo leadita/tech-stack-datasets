@@ -11327,31 +11327,5 @@
       "jQuery",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "blynk.studio",
-    "title": "Blynk Studio — Competitive Intelligence & Growth Systems for Service Businesses",
-    "business_name": "Blynk Studio",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 15240,
-    "crawled_at": "2026-04-15T00:11:19.987958659Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Commission Junction",
-      "Content Delivery Network",
-      "DoubleClick Bid Manager",
-      "Google Analytics",
-      "Google Customer Reviews",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
-    ]
   }
 ]
