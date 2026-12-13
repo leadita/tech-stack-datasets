@@ -1,5 +1,45 @@
 [
   {
+    "domain": "fairdeveloper.com",
+    "title": "Jonathan Fair | Senior DevOps & Platform Engineer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": "",
+    "crawled_at": "2026-12-13T13:05:39.030817854Z",
+    "technologies": [
+      "Docusaurus",
+      "Envoy",
+      "GZIP Module",
+      "Next.js",
+      "Nginx",
+      "Perl",
+      "Pleroma",
+      "Python",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "standinconsulting.com",
+    "title": "Hello from Stand-In Consulting | Stand-In Consulting",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 57,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-13T08:39:12.827537997Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "Freshworks CRM",
+      "Perl",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "replane.dev",
     "title": "Replane",
     "business_name": "",
@@ -12742,55 +12782,6 @@
       "UTF-8",
       "Vercel",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "gitcrawl.chat",
-    "title": "CrawlChat - Documentation AI Assistant for SaaS Teams",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 82,
-    "tech_spend": 5020,
-    "crawled_at": "2026-04-25T00:20:19.982219732Z",
-    "technologies": [
-      "DAV",
-      "DocsBot AI",
-      "Docusaurus",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microdata for Google Shopping",
-      "Motion AI",
-      "Ntent",
-      "Pico CSS",
-      "QUIC",
-      "RawGit",
-      "Tailwind CSS",
-      "UTF-8",
-      "WordPress"
-    ]
-  },
-  {
-    "domain": "civitasamericana.org",
-    "title": "Civitas Americana",
-    "business_name": "",
-    "country": "BRA",
-    "seo_score": 62,
-    "tech_spend": 4840,
-    "crawled_at": "2026-04-24T22:41:19.985364906Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Perl",
-      "UTF-8"
     ]
   }
 ]
