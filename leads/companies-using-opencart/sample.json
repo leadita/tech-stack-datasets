@@ -1,5 +1,96 @@
 [
   {
+    "domain": "ryank9tc.com",
+    "title": "Ryan K9 Service | Dog Training & Supplies in Bourbonnais, IL",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 30042,
+    "crawled_at": "2026-12-13T10:42:41.992526455Z",
+    "technologies": [
+      "Apache",
+      "Cart.com",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "Slider Revolution",
+      "Subversion",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "globalbasim.com.tr",
+    "title": "Global Basım",
+    "business_name": "",
+    "country": "TUR",
+    "seo_score": 67,
+    "tech_spend": 75040,
+    "crawled_at": "2026-12-13T08:08:40.265863714Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cart.com",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "UTF-8",
+      "WhatsApp Sharing",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "duriansoon.com",
+    "title": "Durian Soon",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 75617,
+    "crawled_at": "2026-12-13T02:40:45.102098182Z",
+    "technologies": [
+      "Cart.com",
+      "Coming Soon Page",
+      "CookieConsent",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "OpenCart",
+      "PHP",
+      "QUIC",
+      "Tailwind CSS",
+      "TemplateMela",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "happymummy.com",
+    "title": "Happy Mummy",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 75040,
+    "crawled_at": "2026-12-12T21:28:03.917207821Z",
+    "technologies": [
+      "Apache",
+      "Cart.com",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "Twitter Ads",
+      "UTF-8",
+      "Ubuntu"
+    ]
+  },
+  {
     "domain": "olgamartinezdesigns.com",
     "title": "Home",
     "business_name": "",
@@ -12252,100 +12343,6 @@
       "Tailwind CSS",
       "UTF-8",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "adylofficefurniture.ae",
-    "title": "Adyl Office Furniture",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 75040,
-    "crawled_at": "2026-09-12T10:50:44.048627426Z",
-    "technologies": [
-      "Apache",
-      "CDN JS",
-      "Cart.com",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "ElementUI",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "OpenCart",
-      "QUIC",
-      "UTF-8",
-      "WhatsApp Sharing"
-    ]
-  },
-  {
-    "domain": "handicra.com",
-    "title": "Welcome to the handmade website",
-    "business_name": "",
-    "country": "CHN",
-    "seo_score": 62,
-    "tech_spend": 75508,
-    "crawled_at": "2026-09-12T00:05:42.701722438Z",
-    "technologies": [
-      "AutoComplete",
-      "Cart.com",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "poypet.com",
-    "title": "PoyPet",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 75410,
-    "crawled_at": "2026-09-11T22:52:05.961578575Z",
-    "technologies": [
-      "Amazon Widgets",
-      "Cart.com",
-      "Content Delivery Network",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "OpenCart",
-      "QUIC",
-      "Sucuri Cloudproxy",
-      "Tailwind CSS",
-      "TemplateMela",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "4ppart.com",
-    "title": "FOUR-P PART CO.,LTD.",
-    "business_name": "",
-    "country": "JPN",
-    "seo_score": 57,
-    "tech_spend": 30003,
-    "crawled_at": "2026-09-11T19:49:28.986536261Z",
-    "technologies": [
-      "Cart.com",
-      "Google Cloud DNS",
-      "Google Font API",
-      "LiteSpeed",
-      "OpenCart",
-      "PHP",
-      "QUIC",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
