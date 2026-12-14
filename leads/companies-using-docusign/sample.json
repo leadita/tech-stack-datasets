@@ -10254,44 +10254,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "washingtonstatecu.com",
-    "title": "The Credit Union for Washington: Join Us Today",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 409436,
-    "crawled_at": "2026-04-15T15:07:28.051497579Z",
-    "technologies": [
-      "Angular",
-      "App Store",
-      "ByteDance",
-      "DocuSign",
-      "Finn AI",
-      "Fireblade",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Play",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "MeridianLink",
-      "Microsoft Ajax Content Delivery Network",
-      "Mouseflow",
-      "Nationwide Mortgage Licensing System and Registry",
-      "Paymentus",
-      "QUIC",
-      "Seflow Italy",
-      "Tailwind CSS",
-      "TikTok Conversion Tracking Pixel",
-      "Twitter Ads",
-      "UTF-8",
-      "University or College",
-      "Workday",
-      "YouTube",
-      "reCAPTCHA"
-    ]
   }
 ]
