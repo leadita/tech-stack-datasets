@@ -1,5 +1,27 @@
 [
   {
+    "domain": "a1sealants.co.uk",
+    "title": "Mastic Sealant Applicator Company In The North West | A1 Sealants",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 72,
+    "tech_spend": 3528,
+    "crawled_at": "2026-12-13T21:37:11.474278322Z",
+    "technologies": [
+      "Auth0",
+      "Bulma",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Moat",
+      "PHP",
+      "UTF-8",
+      "jQuery",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "nwrecursos.com",
     "title": "Nationwide Recursos",
     "business_name": "",
@@ -8401,27 +8423,6 @@
       "UTF-8",
       "Vercel",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "a1sealantsnw.co.uk",
-    "title": "Mastic Sealant Applicator Company In The North West | A1 Sealants",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 77,
-    "tech_spend": 3528,
-    "crawled_at": "2026-09-30T06:37:04.509429974Z",
-    "technologies": [
-      "Auth0",
-      "Bulma",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Moat",
-      "UTF-8",
-      "jQuery",
-      "reCAPTCHA"
     ]
   },
   {
