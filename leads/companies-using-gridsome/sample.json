@@ -1,5 +1,75 @@
 [
   {
+    "domain": "boostgrowthhub.com",
+    "title": "BoostWorkforce",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 60,
+    "tech_spend": 31183,
+    "crawled_at": "2026-12-14T11:24:37.437381639Z",
+    "technologies": [
+      "Apache",
+      "Cloudflare",
+      "Ember.js",
+      "Express",
+      "Fastly CDN",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Gridsome",
+      "Heroku",
+      "Microsoft Clarity",
+      "Netlify",
+      "Oracle Cloud",
+      "PHP",
+      "Python",
+      "QUIC",
+      "Salesforce Experience Cloud",
+      "Svelte",
+      "Tailwind CSS",
+      "UTF-8",
+      "Ubuntu",
+      "Vercel",
+      "Visual Studio",
+      "reCAPTCHA",
+      "symfony PHP Framework"
+    ]
+  },
+  {
+    "domain": "jumbosfx.com",
+    "title": "Decades of experience in creating sets, props and effects for the movie, advertising and TV industries - JumboSFX",
+    "business_name": "",
+    "country": "BGR",
+    "seo_score": 42,
+    "tech_spend": "",
+    "crawled_at": "2026-12-14T06:59:45.75045198Z",
+    "technologies": [
+      "GZIP Module",
+      "Gridsome",
+      "Nginx"
+    ]
+  },
+  {
+    "domain": "footnote.net.au",
+    "title": "Home - Footnote Consultancy, Innovative Solutions",
+    "business_name": "",
+    "country": "",
+    "seo_score": 42,
+    "tech_spend": 603,
+    "crawled_at": "2026-12-14T05:32:40.311003693Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Fastly",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "mccaguelandscape.com",
     "title": "McCague Landscape Construction",
     "business_name": "",
@@ -197,46 +267,6 @@
       "Tailwind CSS",
       "UTF-8",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "boostgrowthspot.com",
-    "title": "BoostWorkforce",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 65,
-    "tech_spend": 159198,
-    "crawled_at": "2026-12-12T07:49:52.052623177Z",
-    "technologies": [
-      "Apache",
-      "Cloudflare",
-      "Ember.js",
-      "Express",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Gridsome",
-      "Heroku",
-      "K2F",
-      "Microsoft Clarity",
-      "Netlify",
-      "Oracle Cloud",
-      "PHP",
-      "Python",
-      "QUIC",
-      "Salesforce Experience Cloud",
-      "Svelte",
-      "Tailwind CSS",
-      "UTF-8",
-      "Ubuntu",
-      "Vercel",
-      "Visual Studio",
-      "reCAPTCHA",
-      "symfony PHP Framework"
     ]
   },
   {
@@ -11930,56 +11960,6 @@
       "Netlify",
       "Tailwind CSS",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "arti-mestieri.com",
-    "title": "Arti e Mestieri",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 63,
-    "crawled_at": "2026-04-17T19:53:20.02456637Z",
-    "technologies": [
-      "Azion",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Gridsome",
-      "Instagram Follow Button",
-      "Netlify",
-      "Tailwind CSS",
-      "UTF-8",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "aldorr.net",
-    "title": "aldorr - Home - aldorr v48",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 6078,
-    "crawled_at": "2026-04-17T12:02:20.014136946Z",
-    "technologies": [
-      "Bulma",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Form.IO",
-      "GitHub Hosting",
-      "Gridsome",
-      "License Buttons",
-      "Material Design Icons",
-      "Ntent",
-      "Plausible Analytics",
-      "Svelte"
     ]
   }
 ]

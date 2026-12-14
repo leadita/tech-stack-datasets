@@ -1,5 +1,24 @@
 [
   {
+    "domain": "bayrak.dev",
+    "title": "Baris Bayrak",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": "",
+    "crawled_at": "2026-12-14T13:55:56.955271682Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Docusaurus",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Nginx",
+      "Perl",
+      "Python",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "fairdeveloper.com",
     "title": "Jonathan Fair | Senior DevOps & Platform Engineer",
     "business_name": "",
@@ -12758,30 +12777,6 @@
       "Perl",
       "Python",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "webreaper.dev",
-    "title": "Web Reaper",
-    "business_name": "",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 648,
-    "crawled_at": "2026-04-25T01:26:39.339662151Z",
-    "technologies": [
-      "Astro",
-      "Content Delivery Network",
-      "Docusaurus",
-      "GitHub Hosting",
-      "Instagram Follow Button",
-      "Mastodon",
-      "Material-UI",
-      "Netlify",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
