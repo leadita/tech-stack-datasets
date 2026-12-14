@@ -1,5 +1,37 @@
 [
   {
+    "domain": "fashion.cloud",
+    "title": "Transform your Wholesale Business with Fashion Cloud",
+    "business_name": "Fashion Cloud",
+    "country": "DEU",
+    "seo_score": 77,
+    "tech_spend": 17635,
+    "crawled_at": "2026-12-13T19:10:20.334338298Z",
+    "technologies": [
+      "Alibaba Cloud CDN",
+      "Alternate Protocol",
+      "Amazon",
+      "Amazon CloudFront",
+      "Apture Linking Platform",
+      "CloudFront",
+      "Cloudflare",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Intercom",
+      "Microdata for Google Shopping",
+      "Recruitee",
+      "Tailwind CSS",
+      "UTF-8",
+      "WF Cookie Consent",
+      "Weglot",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "nificent.be",
     "title": "Craftzing",
     "business_name": "",
@@ -1254,37 +1286,6 @@
       "eLand",
       "itch.io",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "orderwriter.nl",
-    "title": "OrderWriter - Connected Brands",
-    "business_name": "Fashion Cloud",
-    "country": "DEU",
-    "seo_score": 87,
-    "tech_spend": 17635,
-    "crawled_at": "2026-11-18T15:19:48.963068028Z",
-    "technologies": [
-      "Alibaba Cloud CDN",
-      "Alternate Protocol",
-      "Amazon",
-      "Amazon CloudFront",
-      "Apture Linking Platform",
-      "CloudFront",
-      "Cloudflare",
-      "Content Delivery Network",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Intercom",
-      "Microdata for Google Shopping",
-      "Recruitee",
-      "UTF-8",
-      "WF Cookie Consent",
-      "Weglot",
-      "jsDelivr"
     ]
   },
   {
@@ -9389,28 +9390,6 @@
       "Vercel",
       "YouTube",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "cccreate.global",
-    "title": "Empower your Business with Valuable Software",
-    "business_name": "",
-    "country": "AUS",
-    "seo_score": 77,
-    "tech_spend": 33867,
-    "crawled_at": "2026-04-15T19:08:20.004087996Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cloudflare",
-      "Content Delivery Network",
-      "Fastly",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Hubspot Knowledge Base",
-      "Instagram Follow Button",
-      "Recruitee",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]

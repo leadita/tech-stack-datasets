@@ -1,5 +1,31 @@
 [
   {
+    "domain": "cljobmatch.com",
+    "title": "ICARUS — real jobs, checked live",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 321788,
+    "crawled_at": "2026-12-14T17:12:37.289971594Z",
+    "technologies": [
+      "Amazon Link Enchancer",
+      "Amazon Widgets",
+      "Content Delivery Network",
+      "Google My Business",
+      "Google Retail Product Discovery",
+      "Greenhouse",
+      "Lever",
+      "QUIC",
+      "Salesforce",
+      "Salesforce Experience Cloud",
+      "Salesforce Hosted",
+      "Shopify",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "notpot.com",
     "title": "Not Pot - World's Chillest CBD Gummies & CBD Oil",
     "business_name": "",
@@ -9237,34 +9263,6 @@
       "Vector Internet Services",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "cljobmatch.com",
-    "title": "C&L Job Match",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 46648,
-    "crawled_at": "2026-04-15T21:11:19.991567595Z",
-    "technologies": [
-      "Amazon Link Enchancer",
-      "Amazon Widgets",
-      "Content Delivery Network",
-      "Google My Business",
-      "Google Retail Product Discovery",
-      "Greenhouse",
-      "Lever",
-      "Next.js",
-      "Pleroma",
-      "QUIC",
-      "Salesforce",
-      "Salesforce Experience Cloud",
-      "Salesforce Hosted",
-      "Shopify",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
