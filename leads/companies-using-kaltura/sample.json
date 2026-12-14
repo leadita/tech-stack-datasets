@@ -1,5 +1,35 @@
 [
   {
+    "domain": "rcdestadium.com",
+    "title": "Rcde Stadium - RCDE Stadium: Futbol i espectacles. Estadi de primer nivell.",
+    "business_name": "",
+    "country": "ESP",
+    "seo_score": 77,
+    "tech_spend": 30099,
+    "crawled_at": "2026-12-14T11:54:26.005118466Z",
+    "technologies": [
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "ElementUI",
+      "Font Awesome",
+      "Foundation",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Kaltura",
+      "Nginx",
+      "PHP",
+      "Tailwind CSS",
+      "UTF-8",
+      "Ubuntu",
+      "YouTube",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "adamsmithsociety.biz",
     "title": "Adam Smith Society",
     "business_name": "",
@@ -18181,37 +18211,6 @@
       "eLand",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "rcdestadium.com",
-    "title": "Rcde Stadium - RCDE Stadium: Futbol i espectacles. Estadi de primer nivell.",
-    "business_name": "",
-    "country": "ESP",
-    "seo_score": 72,
-    "tech_spend": 30099,
-    "crawled_at": "2026-04-15T18:56:20.970628143Z",
-    "technologies": [
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "ElementUI",
-      "Font Awesome",
-      "Foundation",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Kaltura",
-      "Nginx",
-      "PHP",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Ubuntu",
-      "YouTube",
-      "jsDelivr"
     ]
   }
 ]
