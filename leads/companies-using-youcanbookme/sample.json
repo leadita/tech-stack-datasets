@@ -1,5 +1,63 @@
 [
   {
+    "domain": "summitsalonacademykokomo.com",
+    "title": "Summit Salon Academy Kokomo: Cosmetology, Barbering, Esthetics, Manicurist",
+    "business_name": "Summit Salon Academy Kokomo",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 82369,
+    "crawled_at": "2026-12-14T09:57:03.404316051Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "DAV",
+      "Express",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "Podium",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "University or College",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouCanBookMe",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
+    "domain": "janebolgatz.com",
+    "title": "Jane Bolgatz",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 891,
+    "crawled_at": "2026-12-14T02:52:13.644779974Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Gomag",
+      "Google Related Website Sites",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Squarespace",
+      "UTF-8",
+      "University or College",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouCanBookMe",
+      "eLand"
+    ]
+  },
+  {
     "domain": "fit20kortrijk-kennedy.be",
     "title": "fit20 Kortrijk Kennedypark | Contact",
     "business_name": "",
@@ -1132,39 +1190,6 @@
       "YouCanBookMe",
       "eLand",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "kokomossa.com",
-    "title": "Summit Salon Academy Kokomo: Cosmetology, Barbering, Esthetics, Manicurist",
-    "business_name": "Summit Salon Academy Kokomo",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 82369,
-    "crawled_at": "2026-12-06T18:50:06.091729605Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Adult Content",
-      "Aruba",
-      "DAV",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "Podium",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "University or College",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouCanBookMe",
-      "YouTube",
-      "eLand"
     ]
   },
   {
@@ -18467,35 +18492,6 @@
       "WordPress SEO Structured Data Schema Plugin",
       "YouCanBookMe",
       "eLand"
-    ]
-  },
-  {
-    "domain": "helptxteachers.com",
-    "title": "Texas | TRS and Retirement Education for Texas Public School Teachers — HelpTXTeachers",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 6598,
-    "crawled_at": "2026-06-07T00:11:38.585453738Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Express",
-      "Flat Icon",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "PHP",
-      "SiteW",
-      "SiteWit",
-      "Twenty Over Ten",
-      "UTF-8",
-      "YouCanBookMe",
-      "YouTube",
-      "jQuery",
-      "reCAPTCHA"
     ]
   }
 ]
