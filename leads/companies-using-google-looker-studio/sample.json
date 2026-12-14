@@ -1,5 +1,39 @@
 [
   {
+    "domain": "htpsmart.com",
+    "title": "Managed IT Services UAE | Cloud, Cybersecurity & AI | HTP Smart",
+    "business_name": "HTP Global #governmentTechnologies",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 33768,
+    "crawled_at": "2026-12-13T21:49:59.531295749Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Aruba",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Ektron",
+      "ElementUI",
+      "Fastly",
+      "Font Awesome",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Looker Studio",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "PHP",
+      "Sassy Social Share",
+      "Tailwind CSS",
+      "TradingView",
+      "Twitter Ads",
+      "WordPress",
+      "WordPress Multisite",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "element9.de",
     "title": "element9 – closing the loop",
     "business_name": "",
@@ -6295,40 +6329,6 @@
       "Wix Media",
       "eLand",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "htpsmart.com",
-    "title": "Top System Integrator Company in UAE",
-    "business_name": "HTP Global Technologies",
-    "country": "United Arab Emirates",
-    "seo_score": 70,
-    "tech_spend": 33768,
-    "crawled_at": "2026-04-15T13:38:20.011009165Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Aruba",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Ektron",
-      "ElementUI",
-      "Fastly",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Looker Studio",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "PHP",
-      "Sassy Social Share",
-      "Tailwind CSS",
-      "TradingView",
-      "Twitter Ads",
-      "WordPress",
-      "WordPress Multisite",
-      "shadcn ui"
     ]
   }
 ]
