@@ -1,35 +1,12 @@
 [
   {
-    "domain": "jeremymartinez.net",
-    "title": "Digital Real Estate Specialist",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 780,
-    "crawled_at": "2026-12-13T13:46:05.916447714Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "ArvanCloud",
-      "CloudFront",
-      "Content Delivery Network",
-      "Dynadot",
-      "ElementUI",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "QUIC",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "vip.rest",
+    "domain": "register.bar",
     "title": "Punto 2012 .BAR .REST | .rest and .bar domain names",
     "business_name": "",
     "country": "",
-    "seo_score": 67,
+    "seo_score": 72,
     "tech_spend": 26268,
-    "crawled_at": "2026-12-13T05:11:47.272782069Z",
+    "crawled_at": "2026-12-14T09:19:34.7264961Z",
     "technologies": [
       "Alternate Protocol",
       "Amazon CloudFront",
@@ -45,6 +22,29 @@
       "Tailwind CSS",
       "UTF-8",
       "Website Tonight"
+    ]
+  },
+  {
+    "domain": "manet.net",
+    "title": "Digital Real Estate Specialist",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 780,
+    "crawled_at": "2026-12-14T02:27:32.690488781Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "QUIC",
+      "UTF-8",
+      "jsDelivr"
     ]
   },
   {
