@@ -1346,42 +1346,5 @@
       "Vimeo CDN",
       "eMoney"
     ]
-  },
-  {
-    "domain": "bcapwealth.com",
-    "title": "Benzor Capital Wealth | Your Financial Partner for Life",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 70,
-    "tech_spend": 20938,
-    "crawled_at": "2026-04-15T16:53:20.029008982Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Apache",
-      "Calendly",
-      "Constant Contact",
-      "Constant Contact Wordpress Forms",
-      "Contact Form Plugin",
-      "Divi",
-      "Elegant Themes",
-      "EmbedPress",
-      "Financial Industry Regulatory Authority",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "PHP",
-      "Perl",
-      "Site Kit",
-      "Theme In WP",
-      "UTF-8",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "eLand",
-      "eMoney",
-      "jQuery"
-    ]
   }
 ]
