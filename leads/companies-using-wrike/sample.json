@@ -1,5 +1,31 @@
 [
   {
+    "domain": "thewordmerc.com",
+    "title": "Word Merc Marketing",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 80449,
+    "crawled_at": "2026-12-14T19:08:20.703785658Z",
+    "technologies": [
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Google My Business",
+      "Hootsuite Badge",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "Wrike",
+      "eLand"
+    ]
+  },
+  {
     "domain": "alzpharmafaqs.com",
     "title": "Home | ALZPHARMA FAQs",
     "business_name": "",
@@ -3125,35 +3151,6 @@
       "YouTube",
       "eLand",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "thewordmerc.com",
-    "title": "Word Merc Marketing",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 82889,
-    "crawled_at": "2026-04-15T21:53:19.995336828Z",
-    "technologies": [
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Hootsuite Badge",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "Wrike",
-      "eLand"
     ]
   }
 ]
