@@ -10178,27 +10178,5 @@
       "ethers.js",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "micasal.com",
-    "title": "Micasal Store",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 47,
-    "tech_spend": 7500,
-    "crawled_at": "2026-04-15T19:14:20.01039414Z",
-    "technologies": [
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Express",
-      "Fireblade",
-      "LogRocket",
-      "Next.js",
-      "Pleroma",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
   }
 ]
