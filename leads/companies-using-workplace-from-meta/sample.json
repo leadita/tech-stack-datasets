@@ -1,5 +1,24 @@
 [
   {
+    "domain": "broadoakpartnership.co.uk",
+    "title": "At Broad Oak Partnership we provide our clients with performance improvement solutions that are both innovative and accessible, helping them find new ways of improving their productivity in Logistics, Retail and Customer Services.",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 4040,
+    "crawled_at": "2026-12-13T18:12:53.230226651Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Google Cloud DNS",
+      "LiteSpeed",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Workplace from Meta",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "alignedworkplace.com",
     "title": "ilene marcus",
     "business_name": "ilene marcus",
@@ -8115,72 +8134,6 @@
       "WordPress SEO Structured Data Schema Plugin",
       "Workplace from Meta",
       "eLand"
-    ]
-  },
-  {
-    "domain": "eteducation.com",
-    "title": "ET Education: Education News | Latest Education Sector Information and Updates",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 77,
-    "tech_spend": 148690,
-    "crawled_at": "2026-04-15T17:04:04.061574361Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "DAV",
-      "DoubleClick Bid Manager",
-      "Facebook Reseller",
-      "GDPR Consent Management Platform",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Recommendations AI",
-      "Google Related Website Sites",
-      "Google Reseller",
-      "Google Tag Manager",
-      "InitiativeS",
-      "Instagram Follow Button",
-      "KVH",
-      "Microdata for Google Shopping",
-      "Nationwide Mortgage Licensing System and Registry",
-      "No-Q",
-      "Ntent",
-      "OneTrust Domain Verification",
-      "PHP",
-      "SMC",
-      "Schema Plugin",
-      "Subversion",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "University or College",
-      "Workplace from Meta",
-      "YouTube",
-      "comScore",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "broadoakpartnership.co.uk",
-    "title": "At Broad Oak Partnership we provide our clients with performance improvement solutions that are both innovative and accessible, helping them find new ways of improving their productivity in Logistics, Retail and Customer Services.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 3,
-    "crawled_at": "2026-04-15T12:17:20.010340176Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Google Cloud DNS",
-      "LiteSpeed",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Workplace from Meta",
-      "jQuery"
     ]
   }
 ]
