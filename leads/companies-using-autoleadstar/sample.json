@@ -871,43 +871,5 @@
       "accessiBe",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "schufleet.com",
-    "title": "Reliable Commercial Trucks & Vans in New Jersey | SchuFleet",
-    "business_name": "Schumacher Used",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 17445,
-    "crawled_at": "2026-04-15T12:29:20.024858306Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "AutoLeadStar",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "EmbedPress",
-      "Express",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Maps",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Gravity",
-      "Gravity Forms",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Lazy Load for WordPress",
-      "Microdata for Google Shopping",
-      "PHP",
-      "UTF-8",
-      "WP Rocket",
-      "WordPress",
-      "WordPress Multisite",
-      "accessiBe"
-    ]
   }
 ]

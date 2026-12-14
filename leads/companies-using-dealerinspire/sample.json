@@ -1,5 +1,23 @@
 [
   {
+    "domain": "cronicautogroup.com",
+    "title": "LeadLasso — Solutions that Convert",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 33000,
+    "crawled_at": "2026-12-14T10:10:24.439997283Z",
+    "technologies": [
+      "Apache",
+      "ClientSuccess",
+      "Dealer.com",
+      "DealerInspire",
+      "GZIP Module",
+      "Pico CSS",
+      "Tailwind CSS"
+    ]
+  },
+  {
     "domain": "woodgrovechrysler.com",
     "title": "Woodgrove Chrysler | Chrysler, Dodge, Jeep, Ram Dealership in Nanaimo",
     "business_name": "Woodgrove Chrysler ",
@@ -3890,23 +3908,6 @@
       "YouTube",
       "accessiBe",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "theleadlasso.com",
-    "title": "LeadLasso — Solutions that Convert",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 21000,
-    "crawled_at": "2026-05-29T07:07:32.635940048Z",
-    "technologies": [
-      "Apache",
-      "Dealer.com",
-      "DealerInspire",
-      "GZIP Module",
-      "Pico CSS",
-      "Tailwind CSS"
     ]
   },
   {
