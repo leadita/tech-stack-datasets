@@ -1,5 +1,84 @@
 [
   {
+    "domain": "aspenstreety.com",
+    "title": "Aspen Streety",
+    "business_name": "",
+    "country": "ZAF",
+    "seo_score": 52,
+    "tech_spend": "",
+    "crawled_at": "2026-12-15T20:23:12.379500726Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Gridsome",
+      "Instagram Follow Button",
+      "Netlify",
+      "UTF-8",
+      "University or College"
+    ]
+  },
+  {
+    "domain": "revlerrv.com",
+    "title": "Home - Revler",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 100098,
+    "crawled_at": "2026-12-15T12:55:13.438249641Z",
+    "technologies": [
+      "CCSI",
+      "Content Delivery Network",
+      "DAV",
+      "Financial Services Guide",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Idaq",
+      "Instagram Follow Button",
+      "K2F",
+      "Netlify",
+      "No-Q",
+      "PWA",
+      "QUIC",
+      "SMC",
+      "Silicon Valley Web Hosting",
+      "Tailwind CSS",
+      "UTF-8",
+      "WhatsApp Sharing"
+    ]
+  },
+  {
+    "domain": "agioweb.com",
+    "title": "Maximize the potential of your most important digital asset -your website. - agioweb",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 95598,
+    "crawled_at": "2026-12-14T22:50:34.839077396Z",
+    "technologies": [
+      "Content Delivery Network",
+      "DAV",
+      "Financial Services Guide",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Instagram Follow Button",
+      "K2F",
+      "KVH",
+      "Netlify",
+      "No-Q",
+      "PWA",
+      "Perl",
+      "QUIC",
+      "SMC",
+      "Subversion",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8",
+      "WhatsApp Sharing",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "boostgrowthhub.com",
     "title": "BoostWorkforce",
     "business_name": "",
@@ -11909,57 +11988,6 @@
       "Twitter Ads",
       "UTF-8",
       "WordPress"
-    ]
-  },
-  {
-    "domain": "g30.be",
-    "title": "Association of architects - G30",
-    "business_name": "",
-    "country": "BEL",
-    "seo_score": 67,
-    "tech_spend": 268,
-    "crawled_at": "2026-04-18T05:45:22.698467848Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Netlify",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "joncflint.com",
-    "title": "Home | FJ",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": "",
-    "crawled_at": "2026-04-18T01:02:19.978121033Z",
-    "technologies": [
-      "GZIP Module",
-      "Gridsome",
-      "Nginx",
-      "Ubuntu"
-    ]
-  },
-  {
-    "domain": "adamjlev.com",
-    "title": "Adam LeVasseur | adamjlev.com",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 40,
-    "tech_spend": 3,
-    "crawled_at": "2026-04-17T21:14:20.00152252Z",
-    "technologies": [
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Netlify",
-      "Tailwind CSS",
-      "UTF-8"
     ]
   }
 ]

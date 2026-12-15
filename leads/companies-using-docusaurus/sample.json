@@ -1,5 +1,29 @@
 [
   {
+    "domain": "bhargav.io",
+    "title": "AI/ML and SWE | Bhargav Singapuri",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 2400,
+    "crawled_at": "2026-12-15T11:41:43.032473346Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Investor Relations",
+      "Perl",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "bayrak.dev",
     "title": "Baris Bayrak",
     "business_name": "",
@@ -12755,28 +12779,6 @@
       "Vercel",
       "YouTube",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "ariadnegraphql.org",
-    "title": "Ariadne · Python GraphQL Schema-first",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 2400,
-    "crawled_at": "2026-04-25T07:41:19.997227542Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Perl",
-      "Python",
-      "UTF-8"
     ]
   }
 ]
