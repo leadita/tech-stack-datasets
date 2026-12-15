@@ -1,5 +1,29 @@
 [
   {
+    "domain": "philippinerealestate.org",
+    "title": "Welcome to PhilippineProperties.com",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 7780,
+    "crawled_at": "2026-12-15T03:18:18.838430155Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Prospective",
+      "QUIC",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "register.bar",
     "title": "Punto 2012 .BAR .REST | .rest and .bar domain names",
     "business_name": "",
@@ -139,30 +163,6 @@
       "Microdata for Google Shopping",
       "OpenResty",
       "Twitter Ads",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "muntinlupa.net",
-    "title": "Welcome to PhilippineProperties.com",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 7780,
-    "crawled_at": "2026-12-02T00:34:20.428279658Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "ArvanCloud",
-      "CloudFront",
-      "Content Delivery Network",
-      "Dynadot",
-      "ElementUI",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Prospective",
-      "QUIC",
       "UTF-8",
       "jsDelivr"
     ]
