@@ -1,5 +1,101 @@
 [
   {
+    "domain": "unrubble.com",
+    "title": "Staff Scheduling with Time and Attendance Tracking | Unrubble",
+    "business_name": "Unrubble",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 51650,
+    "crawled_at": "2026-12-15T18:46:35.617185223Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "Better Stack",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Coassemble",
+      "Crisp",
+      "Express",
+      "Fireblade",
+      "Headless UI",
+      "InitiativeS",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Perl",
+      "QUIC",
+      "Remix",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Walls.io",
+      "WordPress",
+      "YouTube",
+      "monday.com",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "playatom.co.uk",
+    "title": "Blaze Competitions | Competitions for Everyone",
+    "business_name": "Blaze Competitions",
+    "country": "FRA",
+    "seo_score": 77,
+    "tech_spend": 60764,
+    "crawled_at": "2026-12-15T08:19:24.232208059Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adult Content",
+      "Apture Linking Platform",
+      "Better Stack",
+      "ByteDance",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "Express",
+      "Facebook Reseller",
+      "Gambling Content",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "Klaviyo",
+      "Microdata for Google Shopping",
+      "Nuxt.js",
+      "QUIC",
+      "SiteW",
+      "Tailwind CSS",
+      "Telegram",
+      "UTF-8",
+      "Unsplash",
+      "Vignette OpenText",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "paweljw.eu",
+    "title": "Hi! | Paweł J. Wal",
+    "business_name": "",
+    "country": "",
+    "seo_score": 27,
+    "tech_spend": "",
+    "crawled_at": "2026-12-15T06:22:21.216903849Z",
+    "technologies": [
+      "Better Stack",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Next.js",
+      "Pleroma",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "jicoostatus.com",
     "title": "Jicoo, Inc. status",
     "business_name": "",
@@ -93,24 +189,6 @@
       "Tailwind CSS",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "paweljw.al",
-    "title": "Hi! | Paweł J. Wal",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": "",
-    "crawled_at": "2026-12-03T10:27:37.818524054Z",
-    "technologies": [
-      "Better Stack",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Next.js",
-      "Pleroma",
-      "UTF-8",
-      "Vercel"
     ]
   },
   {
@@ -4655,31 +4733,6 @@
       "Twitter Ads",
       "UTF-8",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "elescript.com",
-    "title": "Elescript",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 7119,
-    "crawled_at": "2026-04-16T06:26:20.023014363Z",
-    "technologies": [
-      "Better Stack",
-      "Framer Sites",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "KVH",
-      "Ntent",
-      "Point",
-      "QUIC",
-      "Subversion",
-      "Yandex Hosting",
-      "Zeald"
     ]
   }
 ]
