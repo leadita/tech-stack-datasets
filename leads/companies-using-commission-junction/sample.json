@@ -1,5 +1,29 @@
 [
   {
+    "domain": "hhmkcj.com",
+    "title": "Heacox Hartman",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 541,
+    "crawled_at": "2026-12-14T22:07:35.83060329Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Aruba",
+      "Commission Junction",
+      "Express",
+      "GZIP Module",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "canopy.us",
     "title": "Canopy: AI-Powered Content Filter & Parental Control App",
     "business_name": "Canopy",
@@ -11200,30 +11224,6 @@
       "WordPress Multisite",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "hhmkcj.com",
-    "title": "Heacox Hartman",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 541,
-    "crawled_at": "2026-04-15T23:11:20.01039606Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Aruba",
-      "Commission Junction",
-      "Express",
-      "GZIP Module",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
