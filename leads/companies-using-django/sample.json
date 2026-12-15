@@ -1,5 +1,80 @@
 [
   {
+    "domain": "coachsalmon.com",
+    "title": "CoachSalmon.com | A Management Consultant, Trainer & Coach",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 2308,
+    "crawled_at": "2026-12-15T06:52:20.267832777Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "QUIC",
+      "Thank You",
+      "Twitter Ads",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "mehfuzalam.com.np",
+    "title": "Mehfuz Alam — AI/ML Engineer & Data Scientist",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 70,
+    "tech_spend": 24012,
+    "crawled_at": "2026-12-14T19:19:53.702102598Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "ArvanCloud",
+      "Content Delivery Network",
+      "Django",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Related Website Sites",
+      "Line2",
+      "Python",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "Vector Internet Services",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "powertaxplan.com",
+    "title": "Business and Tax Planning - Power Tax Planning",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 1068,
+    "crawled_at": "2026-12-14T14:41:22.216742625Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "dretelny.com",
     "title": "Daniela Retelny Blum",
     "business_name": "",
@@ -5705,28 +5780,6 @@
     ]
   },
   {
-    "domain": "powercpa.net",
-    "title": "Business and Tax Planning - Power Tax Planning",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 1068,
-    "crawled_at": "2026-04-26T01:20:19.979044713Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "YouTube"
-    ]
-  },
-  {
     "domain": "rezarain.com.np",
     "title": "Reza Rain - Software Engineer",
     "business_name": "",
@@ -8027,59 +8080,6 @@
       "RM Education",
       "University or College",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "coachsalmon.com",
-    "title": "CoachSalmon.com | A Management Consultant, Trainer & Coach",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 2308,
-    "crawled_at": "2026-04-16T02:53:34.60432399Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "QUIC",
-      "Thank You",
-      "Twitter Ads",
-      "University or College",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "mehfuzalam.com.np",
-    "title": "Mehfuz Alam — AI/ML Engineer & Data Scientist",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 70,
-    "tech_spend": 24012,
-    "crawled_at": "2026-04-15T21:59:20.015153068Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "ArvanCloud",
-      "Content Delivery Network",
-      "Django",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Line2",
-      "Python",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "jsDelivr"
     ]
   }
 ]
