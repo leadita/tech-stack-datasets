@@ -1,5 +1,29 @@
 [
   {
+    "domain": "orbitive.io",
+    "title": "Herb | Design Engineer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 3100,
+    "crawled_at": "2026-12-14T23:21:35.050672626Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Bunny Fonts",
+      "Express",
+      "Ghost",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "UTF-8",
+      "University or College",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "jewishnevada.org",
     "title": "Your Jewish Community in Nevada | Jewish Nevada",
     "business_name": "",
@@ -5935,30 +5959,6 @@
       "Microdata for Google Shopping",
       "Stripe",
       "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "herbertrobe.com",
-    "title": "Herb | Design Engineer",
-    "business_name": "",
-    "country": "",
-    "seo_score": 82,
-    "tech_spend": 3100,
-    "crawled_at": "2026-09-08T01:45:06.249323085Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Bunny Fonts",
-      "Express",
-      "Ghost",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microdata for Google Shopping",
-      "UTF-8",
-      "University or College",
       "jsDelivr"
     ]
   },

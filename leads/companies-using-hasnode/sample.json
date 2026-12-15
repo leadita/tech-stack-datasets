@@ -11123,36 +11123,5 @@
       "YouTube",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "monteiro.consulting",
-    "title": "Valentin Monteiro | Data & AI Consultant",
-    "business_name": "",
-    "country": "GEO",
-    "seo_score": 72,
-    "tech_spend": 199588,
-    "crawled_at": "2026-04-16T04:02:19.993177918Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Content Delivery Network",
-      "Express",
-      "Fireblade",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Hasnode",
-      "NFOrce Internet",
-      "Next.js",
-      "Perl",
-      "Phew",
-      "Product Hunt",
-      "Python",
-      "QUIC",
-      "Salesforce Hosted",
-      "UTF-8",
-      "Vercel"
-    ]
   }
 ]
