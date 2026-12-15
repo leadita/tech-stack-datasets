@@ -6152,34 +6152,5 @@
       "eLand",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "vibranttravelandtours.com",
-    "title": "Vibrant Travel and Tours – Your trusted partner for unforgettable travel experiences",
-    "business_name": "",
-    "country": "JPN",
-    "seo_score": 65,
-    "tech_spend": 15596,
-    "crawled_at": "2026-04-16T02:05:20.014862877Z",
-    "technologies": [
-      "Adyen",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Express",
-      "Fireblade",
-      "IcoMoon",
-      "LiteSpeed",
-      "PHP",
-      "QUIC",
-      "Theme In WP",
-      "UTF-8",
-      "Woo Themes",
-      "WooCommerce",
-      "WooCommerce Checkout",
-      "WordPress",
-      "WordPress Multisite",
-      "eLand",
-      "jQuery"
-    ]
   }
 ]
