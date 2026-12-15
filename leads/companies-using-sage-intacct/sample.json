@@ -1,5 +1,32 @@
 [
   {
+    "domain": "scalenominal.com",
+    "title": "Nominal • Nominal | Agentic AI Platform That Runs Your Accounting",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 71366,
+    "crawled_at": "2026-12-14T17:12:37.24682464Z",
+    "technologies": [
+      "Content Delivery Network",
+      "DAV",
+      "Google Related Website Sites",
+      "Instagram Follow Button",
+      "K2F",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Netlify",
+      "No-Q",
+      "Oracle Cloud",
+      "QUIC",
+      "Sage Intacct",
+      "Sanity",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "sosconsultingservices.net",
     "title": "SOS Consulting Services",
     "business_name": "SOS Consulting Services",
@@ -3340,32 +3367,6 @@
       "Sage Intacct",
       "Tailwind CSS",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "nominalbooks.com",
-    "title": "Nominal • Nominal | Agentic AI Platform That Runs Your Accounting",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 71366,
-    "crawled_at": "2026-11-14T00:43:11.993166238Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Google Related Website Sites",
-      "Instagram Follow Button",
-      "K2F",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Netlify",
-      "No-Q",
-      "Oracle Cloud",
-      "QUIC",
-      "Sage Intacct",
-      "Sanity",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube"
     ]
   },
   {
@@ -15351,31 +15352,6 @@
       "UTF-8",
       "Xero",
       "arsys.es"
-    ]
-  },
-  {
-    "domain": "homebuilderaccountant.com",
-    "title": "HomebuildingCFO | Expert Financial Services for Homebuilders",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 70000,
-    "crawled_at": "2026-04-15T21:23:20.001860195Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "Fireblade",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pleroma",
-      "QUIC",
-      "Sage Intacct",
-      "UTF-8"
     ]
   }
 ]
