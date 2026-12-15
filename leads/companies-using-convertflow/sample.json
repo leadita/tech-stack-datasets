@@ -13947,39 +13947,5 @@
       "UTF-8",
       "Ylopo"
     ]
-  },
-  {
-    "domain": "viewshermanoakshomes.com",
-    "title": "Home Search",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 11503,
-    "crawled_at": "2026-04-16T04:50:19.993610148Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon S3 CDN",
-      "Apture Linking Platform",
-      "Cisco/Arrowpoint Content Service Switch",
-      "CloudFront",
-      "Coming Soon Page",
-      "ConvertFlow",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Maps",
-      "Google Tag Manager",
-      "Homes.com CMS",
-      "Material-UI",
-      "Perl",
-      "Prospective",
-      "QUIC",
-      "Storyblocks",
-      "Thank You",
-      "UTF-8",
-      "Ylopo"
-    ]
   }
 ]
