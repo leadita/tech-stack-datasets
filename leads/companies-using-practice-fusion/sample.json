@@ -1,5 +1,48 @@
 [
   {
+    "domain": "leonmarbukh.com",
+    "title": "Leon Marbukh — Software Engineer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 9504,
+    "crawled_at": "2026-12-16T03:31:07.851899348Z",
+    "technologies": [
+      "Builder",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Practice Fusion",
+      "Rev",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "revivesleepmedicine.com",
+    "title": "Revive Sleep Medicine | Dr. Shahnaz Rao | Sleep Specialist in Bowie, MD",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 5688,
+    "crawled_at": "2026-12-16T01:10:03.623698889Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Google Customer Reviews",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "Practice Fusion",
+      "Subversion",
+      "Tailwind CSS",
+      "UTF-8",
+      "Unsplash",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "secureexsolutions.com",
     "title": "Cloud-Based Clinical Exchange Software",
     "business_name": "",
@@ -2156,27 +2199,6 @@
       "Open Dental",
       "Practice Fusion",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "revivesleepmedicine.com",
-    "title": "Revive Sleep Medicine | Dr. Shahnaz Rao | Sleep Specialist Bowie, MD",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 20604,
-    "crawled_at": "2026-04-16T10:07:11.516144782Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Content Delivery Network",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pleroma",
-      "Practice Fusion",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "Vercel"
     ]
   }
 ]
