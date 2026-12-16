@@ -348,34 +348,5 @@
       "UTF-8",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "miapu.com",
-    "title": "MiCasino plays, WINS, and above all, CASHES OUT! – YOUR Online Sports Betting and Casino House.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 41579,
-    "crawled_at": "2026-04-16T07:53:19.992671162Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "CloudFront",
-      "GZIP Module",
-      "Gambling Content",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Nginx",
-      "Optimove",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vector Internet Services",
-      "reCAPTCHA"
-    ]
   }
 ]
