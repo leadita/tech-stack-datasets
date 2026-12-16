@@ -1,5 +1,36 @@
 [
   {
+    "domain": "lanzafly.es",
+    "title": "Tandem Paragliding in Lanzarote – Book Your Flight Online",
+    "business_name": "",
+    "country": "ARG",
+    "seo_score": 92,
+    "tech_spend": 16504,
+    "crawled_at": "2026-12-16T07:50:34.27246062Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Apache",
+      "Elfsight",
+      "Facebook Login",
+      "Facebook Reseller",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "PHP",
+      "QUIC",
+      "Setmore",
+      "Tagembed",
+      "Tailwind CSS",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "queencitysecurity.com",
     "title": "Modern Home Security",
     "business_name": "Queen City Security",
@@ -15919,37 +15950,6 @@
       "WordPress Multisite",
       "jQuery",
       "uPress"
-    ]
-  },
-  {
-    "domain": "lanzafly.es",
-    "title": "Tandem Paragliding in Lanzarote – Book Your Flight Online",
-    "business_name": "",
-    "country": "ARG",
-    "seo_score": 82,
-    "tech_spend": 16504,
-    "crawled_at": "2026-04-16T12:47:20.019308164Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Apache",
-      "Elfsight",
-      "Facebook Login",
-      "Facebook Reseller",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "PHP",
-      "QUIC",
-      "Setmore",
-      "Tagembed",
-      "Tailwind CSS",
-      "UTF-8",
-      "jsDelivr"
     ]
   }
 ]
