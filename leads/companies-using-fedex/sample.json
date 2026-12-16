@@ -1,5 +1,41 @@
 [
   {
+    "domain": "mailhubtx.com",
+    "title": "MailHub Tx – Pack | Ship | Receive",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 1032,
+    "crawled_at": "2026-12-16T08:43:57.792070887Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon Widgets",
+      "DAV",
+      "DHL Parcel",
+      "Easy Pie Chart",
+      "Elementor",
+      "ElementsKit Elementor",
+      "EmbedPress",
+      "Express",
+      "FedEx",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "Linktree",
+      "Metform Elemento",
+      "PHP",
+      "Parcel",
+      "Theme In WP",
+      "UPS",
+      "USPS",
+      "UTF-8",
+      "Woo Themes",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "grandair.gr",
     "title": "grand air – grand air",
     "business_name": "",
@@ -19331,37 +19367,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "narazlogistics.com",
-    "title": "Naraz Logistics | Canadian Fulfillment, Warehousing & 3PL Services",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 82,
-    "tech_spend": 1667,
-    "crawled_at": "2026-05-06T19:24:32.683461022Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Better Lead Generation Services",
-      "Canada Post",
-      "Content Delivery Network",
-      "DHL Parcel",
-      "FedEx",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Parcel",
-      "QUIC",
-      "Shopify",
-      "Shopify Collabs",
-      "UPS",
-      "UTF-8",
-      "Vercel",
-      "Woo Themes"
     ]
   }
 ]
