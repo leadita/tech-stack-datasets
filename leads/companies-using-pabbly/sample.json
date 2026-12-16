@@ -1,5 +1,53 @@
 [
   {
+    "domain": "gourmet-corporation.com",
+    "title": "Excellence & Cuisines - Home Page",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 6676,
+    "crawled_at": "2026-12-16T17:42:55.114967521Z",
+    "technologies": [
+      "Better Lead Generation Services",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "ImageKit.io",
+      "Instagram Follow Button",
+      "Microsoft Clarity",
+      "PHP",
+      "Pabbly",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "svepindia.com",
+    "title": "Best Event Management Company in Delhi NCR | SMART VISION",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 65,
+    "tech_spend": 547,
+    "crawled_at": "2026-12-15T19:19:41.629942733Z",
+    "technologies": [
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "Font Awesome",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "Pabbly",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "gampa.in",
     "title": "Welcome | FIRSTEP EDUCATION",
     "business_name": "",
@@ -5357,88 +5405,6 @@
       "Vimeo",
       "YouTube",
       "eLand"
-    ]
-  },
-  {
-    "domain": "gourmet-corporation.com",
-    "title": "Excellence & Cuisines - Home Page",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 6676,
-    "crawled_at": "2026-04-16T16:32:20.001795956Z",
-    "technologies": [
-      "Better Lead Generation Services",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "ImageKit.io",
-      "Instagram Follow Button",
-      "Microsoft Clarity",
-      "PHP",
-      "Pabbly",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "inglewoodbeachclub.org",
-    "title": "Inglewood Beach Club – An optional membership for property owners in the Inglewood plat of Sammamish, WA",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 38276,
-    "crawled_at": "2026-04-16T10:26:19.984397721Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Beaver Builder Lite",
-      "Cloudflare",
-      "CoBlocks",
-      "Content Delivery Network",
-      "Elementor",
-      "EmbedPress",
-      "GoDaddy",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Jetpack",
-      "KVH",
-      "NFOrce Internet",
-      "PHP",
-      "Pabbly",
-      "Primer",
-      "Theme In WP",
-      "UTF-8",
-      "WP Responsive Recent Post Slider",
-      "Wangsu",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Stats",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "svepindia.com",
-    "title": "Best Event Management Company in Delhi NCR | SMART VISION",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 65,
-    "tech_spend": 547,
-    "crawled_at": "2026-04-16T07:47:20.01540558Z",
-    "technologies": [
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Font Awesome",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "LiteSpeed",
-      "Pabbly",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "YouTube"
     ]
   }
 ]
