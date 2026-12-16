@@ -1,5 +1,40 @@
 [
   {
+    "domain": "akreferrals.com",
+    "title": "HOME | referraldirectory",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 70,
+    "tech_spend": 139388,
+    "crawled_at": "2026-12-16T17:29:42.406996338Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "Bing Cashback",
+      "Cloudflare",
+      "Content Delivery Network",
+      "DAV",
+      "DC74",
+      "Express",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "PWA",
+      "QUIC",
+      "SMC",
+      "Seflow Italy",
+      "Seismic",
+      "Sentry",
+      "UTF-8",
+      "Vector Internet Services",
+      "Wix",
+      "Wix Media",
+      "mlcom"
+    ]
+  },
+  {
     "domain": "shriseismic.com",
     "title": "Home - SHRI - Seismic Hazard Research & Investigation",
     "business_name": "SHRI - Seismic Hazard Research & Investigation",
@@ -2587,37 +2622,6 @@
       "Visual Studio",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "akreferrals.com",
-    "title": "HOME | referraldirectory",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 125488,
-    "crawled_at": "2026-04-16T16:26:20.026154852Z",
-    "technologies": [
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Bing Cashback",
-      "Content Delivery Network",
-      "DAV",
-      "Express",
-      "Fastly",
-      "Fastly CDN",
-      "Google My Business",
-      "Microdata for Google Shopping",
-      "PWA",
-      "QUIC",
-      "SMC",
-      "Seismic",
-      "Sentry",
-      "UTF-8",
-      "Vector Internet Services",
-      "Wix",
-      "Wix Media",
-      "mlcom"
     ]
   }
 ]

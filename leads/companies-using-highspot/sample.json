@@ -1,5 +1,37 @@
 [
   {
+    "domain": "claregould.com",
+    "title": "Clare Gould Portfolio – Strategic Programs | Cross-Functional Execution | Global Operations & AI | Transformation",
+    "business_name": "Clare Gould Portfolio",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 37247,
+    "crawled_at": "2026-12-16T17:29:42.438540365Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Automattic",
+      "Better Lead Generation Services",
+      "Content Delivery Network",
+      "EmbedPress",
+      "Highspot",
+      "InitiativeS",
+      "Jetpack",
+      "Jetpack Site Accelerator",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "Oracle Cloud",
+      "Perl",
+      "Sitelinks Search Box",
+      "UTF-8",
+      "University or College",
+      "WordPress",
+      "WordPress Multisite",
+      "WordPress Stats",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "nbhrconsulting.com",
     "title": "NBHR Consulting | Specialists in Outplacement and Organisational Development",
     "business_name": "NBHR Consulting",
@@ -394,37 +426,6 @@
       "Vercel",
       "YouTube",
       "eLand"
-    ]
-  },
-  {
-    "domain": "clarehegg.com",
-    "title": "Clare Gould Portfolio – Strategic Programs | Cross-Functional Execution | Global Operations & AI | Transformation",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 37247,
-    "crawled_at": "2026-09-15T20:00:13.438365465Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Automattic",
-      "Better Lead Generation Services",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Highspot",
-      "InitiativeS",
-      "Jetpack",
-      "Jetpack Site Accelerator",
-      "Nginx",
-      "Oracle Cloud",
-      "Perl",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Stats",
-      "YouTube"
     ]
   },
   {
