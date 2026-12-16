@@ -1,5 +1,40 @@
 [
   {
+    "domain": "nikireid.co.nz",
+    "title": "Niki Reid",
+    "business_name": "Niki Reid",
+    "country": "NZL",
+    "seo_score": 45,
+    "tech_spend": 49,
+    "crawled_at": "2026-12-16T06:49:57.685522594Z",
+    "technologies": [
+      "Apache",
+      "GZIP Module",
+      "Investor Relations",
+      "Microdata for Google Shopping",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
+    "domain": "structural-bodyworks.com",
+    "title": "Structural Bodyworks | Rolfing® Structural Integration in Perth Western Australia",
+    "business_name": "Structural Bodyworks",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 149,
+    "crawled_at": "2026-12-15T22:19:48.641514591Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "Publii",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "sevyntech.com",
     "title": "SevynTech",
     "business_name": "SevynTech",
@@ -7835,40 +7870,6 @@
       "Tailwind CSS",
       "UTF-8",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "nikireid.co.nz",
-    "title": "Niki Reid",
-    "business_name": "Niki Reid",
-    "country": "NZL",
-    "seo_score": 45,
-    "tech_spend": 49,
-    "crawled_at": "2026-04-16T12:24:15.021720891Z",
-    "technologies": [
-      "Apache",
-      "GZIP Module",
-      "Investor Relations",
-      "Microdata for Google Shopping",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "structural-bodyworks.com",
-    "title": "Structural Bodyworks | Rolfing® Structural Integration in Perth Western Australia",
-    "business_name": "Structural Bodyworks",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 149,
-    "crawled_at": "2026-04-16T08:59:19.977411279Z",
-    "technologies": [
-      "Google My Business",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Publii",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin"
     ]
   }
 ]
