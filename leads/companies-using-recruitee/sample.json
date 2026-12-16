@@ -1,5 +1,28 @@
 [
   {
+    "domain": "red-sky.eu",
+    "title": "Startup Studio | Red Sky",
+    "business_name": "",
+    "country": "POL",
+    "seo_score": 87,
+    "tech_spend": 45766,
+    "crawled_at": "2026-12-16T00:19:25.479221619Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Font Awesome",
+      "GZIP Module",
+      "Gambling Content",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "M247",
+      "Nginx",
+      "Parcel",
+      "Recruitee",
+      "Vector Internet Services"
+    ]
+  },
+  {
     "domain": "fashion.cloud",
     "title": "Transform your Wholesale Business with Fashion Cloud",
     "business_name": "Fashion Cloud",
@@ -9281,29 +9304,6 @@
       "WordPress Multisite",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "red-sky.eu",
-    "title": "Startup Studio | Red Sky",
-    "business_name": "",
-    "country": "POL",
-    "seo_score": 72,
-    "tech_spend": 45766,
-    "crawled_at": "2026-04-16T09:49:14.252604769Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Font Awesome",
-      "GZIP Module",
-      "Gambling Content",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "M247",
-      "Nginx",
-      "Parcel",
-      "Recruitee",
-      "Vector Internet Services"
     ]
   }
 ]
