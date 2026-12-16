@@ -1,5 +1,39 @@
 [
   {
+    "domain": "lifeabundant.ca",
+    "title": "Come Grow In Your Faith With Life Abundant Church in Los Angeles",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 44842,
+    "crawled_at": "2026-12-15T18:14:04.432230419Z",
+    "technologies": [
+      "Amazon",
+      "Amazon API Gateway",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "CloudFront",
+      "Content Delivery Network",
+      "Create React App",
+      "DAV",
+      "Financial Services Guide",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "HMDG",
+      "Instagram Follow Button",
+      "KVH",
+      "Line2",
+      "Pleroma",
+      "Storyblocks",
+      "Styled Components",
+      "Tailwind CSS",
+      "University or College",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "fbcfairbury.com",
     "title": "Welcome to First Baptist Church of Fairbury",
     "business_name": "",
@@ -343,37 +377,6 @@
       "UTF-8",
       "YouTube",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "palabradevidachurch.org",
-    "title": "Homepage | Palabra de Vida Church",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 74842,
-    "crawled_at": "2026-12-07T21:31:28.151292552Z",
-    "technologies": [
-      "Amazon",
-      "Amazon API Gateway",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Amazon S3 CDN",
-      "CloudFront",
-      "Content Delivery Network",
-      "Create React App",
-      "Financial Services Guide",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "KVH",
-      "Line2",
-      "Pleroma",
-      "SMC",
-      "Storyblocks",
-      "Styled Components",
-      "Subversion"
     ]
   },
   {

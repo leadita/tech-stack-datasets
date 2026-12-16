@@ -1,5 +1,98 @@
 [
   {
+    "domain": "thillphotos.com",
+    "title": "Timothy Hill Photography LLC | Home",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 2268,
+    "crawled_at": "2026-12-16T10:28:55.238035438Z",
+    "technologies": [
+      "Apture Linking Platform",
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "autocreditgatineau.ca",
+    "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 17308,
+    "crawled_at": "2026-12-16T08:30:54.950344504Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "Twitter Ads",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "lancosolutions.com",
+    "title": "LANCO Solutions, Inc. - Home",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 2308,
+    "crawled_at": "2026-12-16T00:49:00.333312195Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Express",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Interchange",
+      "Perl",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "gbc.school",
+    "title": "Georgia Bible College - A Georgia-based online bible college",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 2608,
+    "crawled_at": "2026-12-15T18:03:33.85712239Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "RM Education",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "coachsalmon.com",
     "title": "CoachSalmon.com | A Management Consultant, Trainer & Coach",
     "business_name": "",
@@ -603,31 +696,6 @@
       "Python",
       "Twitter Ads",
       "Unix"
-    ]
-  },
-  {
-    "domain": "ez-carloans.ca",
-    "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 82,
-    "tech_spend": 17308,
-    "crawled_at": "2026-11-26T02:41:59.215117341Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "Twitter Ads",
-      "University or College",
-      "reCAPTCHA"
     ]
   },
   {
@@ -7692,29 +7760,6 @@
     ]
   },
   {
-    "domain": "turnkeysolutionsus.com",
-    "title": "LANCO Solutions, Inc. - Home",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 2308,
-    "crawled_at": "2026-04-17T09:14:22.778592476Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Express",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Interchange",
-      "Perl",
-      "University or College",
-      "reCAPTCHA"
-    ]
-  },
-  {
     "domain": "simcalendar.net",
     "title": "SimCalendar - Organize Your Racing Events",
     "business_name": "",
@@ -8011,74 +8056,6 @@
       "Line2",
       "Perl",
       "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "thillphotos.com",
-    "title": "Timothy Hill Photography LLC | Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-16T13:53:19.979677438Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "socpanow.com",
-    "title": "Speaking on Cancer Patient Advocacy | Empowering Your Cancer Journey",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 3478,
-    "crawled_at": "2026-04-16T11:59:27.142091485Z",
-    "technologies": [
-      "501c3 Status Nonprofit",
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Perl",
-      "QUIC",
-      "UserWay",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "gbc.school",
-    "title": "Georgia Bible College - A Georgia-based online bible college",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 2608,
-    "crawled_at": "2026-04-16T07:20:29.623364084Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "RM Education",
-      "University or College",
       "reCAPTCHA"
     ]
   }
