@@ -4023,40 +4023,5 @@
       "YouTube",
       "eLand"
     ]
-  },
-  {
-    "domain": "drangeldominguez.com",
-    "title": "Dr. Angel Dominguez",
-    "business_name": "",
-    "country": "VEN",
-    "seo_score": 72,
-    "tech_spend": 104908,
-    "crawled_at": "2026-04-16T06:14:19.999074714Z",
-    "technologies": [
-      "CDN JS",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "DealerOn",
-      "DoubleClick Bid Manager",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Recommendations AI",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Schema Plugin",
-      "Solodev",
-      "Subversion",
-      "Tailwind CSS",
-      "The Fresh",
-      "Ubuntu",
-      "University or College"
-    ]
   }
 ]
