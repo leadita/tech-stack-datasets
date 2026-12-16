@@ -1,5 +1,35 @@
 [
   {
+    "domain": "foundercommandsystem.com",
+    "title": "Founder Command System | AI Chief of Staff for Agency Founders",
+    "business_name": "Founder Command System",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 9364,
+    "crawled_at": "2026-12-16T01:31:17.599811685Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Facebook Reseller",
+      "Fastly",
+      "FreshBooks",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "HighLevel",
+      "Microdata for Google Shopping",
+      "Microsoft Clarity",
+      "Next.js",
+      "PWA",
+      "QUIC",
+      "Tailwind CSS",
+      "Trello",
+      "UTF-8",
+      "Vercel",
+      "Xero"
+    ]
+  },
+  {
     "domain": "eventplanningtoronto.com",
     "title": "Luxury Event Planning Across North America | Amber Walker Events",
     "business_name": "Amber Walker Events",
@@ -3241,35 +3271,6 @@
       "WordPress Multisite",
       "WordPress Stats",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "foundercommandsystem.com",
-    "title": "Founder Command System - The Business Operating System for 7-Figure Founders",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 9364,
-    "crawled_at": "2026-04-16T10:17:19.978073187Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Facebook Reseller",
-      "Fastly",
-      "FreshBooks",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "HighLevel",
-      "Microsoft Clarity",
-      "Next.js",
-      "PWA",
-      "QUIC",
-      "Tailwind CSS",
-      "Trello",
-      "UTF-8",
-      "Vercel",
-      "Xero"
     ]
   }
 ]
