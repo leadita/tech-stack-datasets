@@ -1,5 +1,49 @@
 [
   {
+    "domain": "newmanners.co.uk",
+    "title": "New Manners",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 72,
+    "tech_spend": 75110,
+    "crawled_at": "2026-12-16T18:06:12.353751597Z",
+    "technologies": [
+      "Cart.com",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "QUIC",
+      "Tailwind CSS",
+      "TemplateMela",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "eu-pliera.com",
+    "title": "Pliera",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 30156,
+    "crawled_at": "2026-12-16T17:29:42.424407204Z",
+    "technologies": [
+      "AutoComplete",
+      "Cart.com",
+      "GZIP Module",
+      "IcoMoon",
+      "Nginx",
+      "OpenCart",
+      "QUIC",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "motivtrailers.co.uk",
     "title": "Motiv Trailers supply trailers for boats box flatbed general purpose and bespoke trailers",
     "business_name": "",
@@ -12312,50 +12356,6 @@
       "UTF-8",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "emflabor.com.tr",
-    "title": "Emf Labor",
-    "business_name": "",
-    "country": "TUR",
-    "seo_score": 67,
-    "tech_spend": 75040,
-    "crawled_at": "2026-09-15T23:07:04.299675044Z",
-    "technologies": [
-      "Apache",
-      "Cart.com",
-      "Express",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "smcmattresses.com",
-    "title": "smcmattress",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 67,
-    "tech_spend": 125468,
-    "crawled_at": "2026-09-15T22:47:45.530691545Z",
-    "technologies": [
-      "Cart.com",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "OpenCart",
-      "PHP",
-      "QUIC",
-      "SMC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
