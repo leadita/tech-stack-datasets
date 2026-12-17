@@ -1,5 +1,41 @@
 [
   {
+    "domain": "thetravelmaverick.com",
+    "title": "thetravelmaverick – /ˈmav(ə)rik/… Noun: An unorthodox or independent-minded person… tips, tales and trends for the maverick traveller",
+    "business_name": "thetravelmaverick",
+    "country": "IND",
+    "seo_score": 87,
+    "tech_spend": 32147,
+    "crawled_at": "2026-12-17T01:48:11.476305854Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Automattic",
+      "Automattic Direct",
+      "Blackboard Open LMS",
+      "DAV",
+      "EmbedPress",
+      "GDPR Consent Management Platform",
+      "Global Privacy Control",
+      "Google Maps",
+      "Google My Business",
+      "Jetpack",
+      "Jetpack Site Accelerator",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Nginx",
+      "Sitelinks Search Box",
+      "Twitter Ads",
+      "US Privacy User Signal Mechanism",
+      "UTF-8",
+      "Vector Internet Services",
+      "WordPress",
+      "WordPress Multisite",
+      "WordPress Stats",
+      "eLand"
+    ]
+  },
+  {
     "domain": "c4edu.org",
     "title": "Connect For Education - Premier Online Music Courses & Platforms",
     "business_name": "",
@@ -3174,41 +3210,6 @@
       "Visual Studio",
       "YouTube",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "thetravelmaverick.com",
-    "title": "thetravelmaverick | /ˈmav(ə)rik/… Noun: An unorthodox or independent-minded person… tips, tales and trends for the maverick traveller",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 87,
-    "tech_spend": 27147,
-    "crawled_at": "2026-04-16T19:43:13.207303075Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Automattic",
-      "Automattic Direct",
-      "Blackboard Open LMS",
-      "DAV",
-      "EmbedPress",
-      "GDPR Consent Management Platform",
-      "Global Privacy Control",
-      "Google Analytics",
-      "Google Maps",
-      "Google My Business",
-      "Jetpack",
-      "Jetpack Site Accelerator",
-      "NFOrce Internet",
-      "Nginx",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "US Privacy User Signal Mechanism",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Stats",
-      "eLand"
     ]
   }
 ]
