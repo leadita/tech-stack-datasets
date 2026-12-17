@@ -7842,34 +7842,5 @@
       "WhatsApp Sharing",
       "YouTube"
     ]
-  },
-  {
-    "domain": "friendsofpalilibrary.org",
-    "title": "Friends of the Palisades Library",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 95838,
-    "crawled_at": "2026-04-16T16:29:19.994486761Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Apache",
-      "DAV",
-      "Debian",
-      "Financial Services Guide",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "HHVM",
-      "IcoMoon",
-      "K2F",
-      "KVH",
-      "No-Q",
-      "Publii",
-      "SMC",
-      "Subversion",
-      "Tailwind CSS",
-      "UTF-8",
-      "jQuery"
-    ]
   }
 ]

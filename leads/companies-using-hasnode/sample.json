@@ -1,5 +1,29 @@
 [
   {
+    "domain": "cechiorlu.com",
+    "title": "Chimzi Chiorlu - Software Engineer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 6128,
+    "crawled_at": "2026-12-17T12:02:01.190890298Z",
+    "technologies": [
+      "Chakra UI",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Hasnode",
+      "Medium",
+      "Microdata for Google Shopping",
+      "Python",
+      "Twitter Ads",
+      "UTF-8",
+      "University or College",
+      "Vector Internet Services",
+      "Vercel",
+      "Visual Studio"
+    ]
+  },
+  {
     "domain": "chikere.dev",
     "title": "Chikere Ezekannagha - Software Engineer",
     "business_name": "",
@@ -11097,31 +11121,6 @@
       "UTF-8",
       "Vercel",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "cechiorlu.com",
-    "title": "Chimzi Chiorlu - Software Engineer",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 1200,
-    "crawled_at": "2026-04-16T23:52:03.726617749Z",
-    "technologies": [
-      "Chakra UI",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Hasnode",
-      "Medium",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pleroma",
-      "Python",
-      "Twitter Ads",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "Vercel"
     ]
   }
 ]
