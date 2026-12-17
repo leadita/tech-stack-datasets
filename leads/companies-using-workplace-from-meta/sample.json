@@ -1,5 +1,40 @@
 [
   {
+    "domain": "huxlo.co.uk",
+    "title": "Huxlo: Booths, Tiered Seating, Cabinets, Storage, Bespoke Joinery",
+    "business_name": "Huxlo",
+    "country": "VAT",
+    "seo_score": 82,
+    "tech_spend": 35636,
+    "crawled_at": "2026-12-17T02:35:09.605247145Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "Apture Linking Platform",
+      "Baidu Cloud",
+      "CloudFront",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Google Cloud DNS",
+      "Google Cloud Storage",
+      "Google Related Website Sites",
+      "Instagram Follow Button",
+      "KVH",
+      "MailChimp",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "QUIC",
+      "Shopify",
+      "Shopify Collabs",
+      "UTF-8",
+      "University or College",
+      "Workplace from Meta",
+      "Yandex Hosting",
+      "eLand",
+      "hCaptcha",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "lovingworkplace.net",
     "title": "CLW",
     "business_name": "",
@@ -5186,37 +5221,6 @@
       "Wix Media",
       "Workplace from Meta",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "huxlo.com",
-    "title": "Huxlo: Booths, Tiered Seating, Cabinets, Storage, Bespoke Joinery",
-    "business_name": "Huxlo",
-    "country": "VAT",
-    "seo_score": 77,
-    "tech_spend": 9336,
-    "crawled_at": "2026-05-11T12:44:19.984967978Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "Apture Linking Platform",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Related Website Sites",
-      "Instagram Follow Button",
-      "MailChimp",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Shopify",
-      "Shopify Collabs",
-      "UTF-8",
-      "University or College",
-      "Workplace from Meta",
-      "eLand",
-      "hCaptcha",
-      "reCAPTCHA"
     ]
   },
   {
