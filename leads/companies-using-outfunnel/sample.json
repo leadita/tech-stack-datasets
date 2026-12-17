@@ -1,5 +1,39 @@
 [
   {
+    "domain": "fullcircleglobal.com",
+    "title": "Professional & Personal Development Courses - Full Circle",
+    "business_name": "Full Circle by Gillian McMichael",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 16903,
+    "crawled_at": "2026-12-17T10:54:36.729870369Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adobe Creative Cloud WebFonts",
+      "Adult Content",
+      "Cybot",
+      "Facebook Conversion Tracking",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "No-Q",
+      "Outfunnel",
+      "PHP",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vimeo",
+      "jQuery",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "saashop.com",
     "title": "SaaShop | All software from one place, on a single invoice",
     "business_name": "SaaShop Oy",
@@ -6891,41 +6925,6 @@
       "Outfunnel",
       "Twitter Ads",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "fullcircleglobal.com",
-    "title": "Professional & Personal Development Courses - Full Circle",
-    "business_name": "Full Circle by Gillian McMichael",
-    "country": "GBR",
-    "seo_score": 77,
-    "tech_spend": 16722,
-    "crawled_at": "2026-04-16T23:25:24.429924685Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adobe Creative Cloud WebFonts",
-      "Adult Content",
-      "Cybot",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Outfunnel",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vimeo",
-      "WordPress SEO Structured Data Schema Plugin",
-      "jQuery",
-      "shadcn ui"
     ]
   }
 ]
