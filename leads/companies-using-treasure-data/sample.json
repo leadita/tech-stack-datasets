@@ -1,5 +1,32 @@
 [
   {
+    "domain": "mymitsubishiapps.com",
+    "title": "Mitsubishi Motors Digital Kit",
+    "business_name": "",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 45099,
+    "crawled_at": "2026-12-17T00:35:59.827898881Z",
+    "technologies": [
+      "CookieConsent",
+      "Engage",
+      "Font Awesome",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microsoft Clarity",
+      "MoEngage",
+      "Treasure Data",
+      "Twitter Ads",
+      "UTF-8",
+      "YouTube",
+      "iAPPS",
+      "jsDelivr",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "cspretailmedianetworks.com",
     "title": "CSP Retail Media Network Forum | Growth from Launch to Leadership",
     "business_name": "",
@@ -2203,32 +2230,6 @@
       "WordPress Multisite",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "mymitsubishiapps.com",
-    "title": "Mitsubishi Motors Digital Kit",
-    "business_name": "",
-    "country": "",
-    "seo_score": 40,
-    "tech_spend": 45099,
-    "crawled_at": "2026-04-16T19:19:53.02125292Z",
-    "technologies": [
-      "CookieConsent",
-      "Engage",
-      "Font Awesome",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microsoft Clarity",
-      "MoEngage",
-      "PHP",
-      "Treasure Data",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube",
-      "iAPPS",
-      "jsDelivr"
     ]
   }
 ]
