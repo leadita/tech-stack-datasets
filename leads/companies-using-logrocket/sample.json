@@ -1,5 +1,37 @@
 [
   {
+    "domain": "madisoncres.com",
+    "title": "Madison Title Agency",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 9311,
+    "crawled_at": "2026-12-17T06:07:46.471018756Z",
+    "technologies": [
+      "Bulma",
+      "Cloudinary",
+      "Content ad",
+      "DAV",
+      "Fireblade",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "InitiativeS",
+      "LogRocket",
+      "Microsoft Application Insights",
+      "Microsoft Azure",
+      "Microsoft Clarity",
+      "Microsoft IIS",
+      "NFOrce Internet",
+      "UTF-8",
+      "University or College",
+      "Visual Studio",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "assethub.io",
     "title": "AssetHub | From One Image to Editable 3D",
     "business_name": "AssetHub",
