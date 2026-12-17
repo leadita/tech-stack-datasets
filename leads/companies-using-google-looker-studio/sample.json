@@ -1,5 +1,37 @@
 [
   {
+    "domain": "frontconstruction.com",
+    "title": "Front Construction |",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 62,
+    "tech_spend": 18279,
+    "crawled_at": "2026-12-17T10:34:52.698804288Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Contact Form Plugin",
+      "EmbedPress",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Looker Studio",
+      "Google Maps",
+      "Google My Business",
+      "MaxCDN",
+      "Nginx",
+      "PHP",
+      "Parallels Plesk Panel",
+      "Perl",
+      "Theme In WP",
+      "UTF-8",
+      "University or College",
+      "UserWay",
+      "WordPress",
+      "WordPress Multisite"
+    ]
+  },
+  {
     "domain": "msdigroup.com",
     "title": "หน้าหลัก - สถาบันพัฒนาโรงเรียนคุณธรรม",
     "business_name": "",
@@ -6310,38 +6342,6 @@
       "Tailwind CSS",
       "Twitter Ads",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "frontconstruction.com",
-    "title": "Front Construction |",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 62,
-    "tech_spend": 18279,
-    "crawled_at": "2026-04-16T23:14:19.986769508Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Contact Form Plugin",
-      "EmbedPress",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Looker Studio",
-      "Google Maps",
-      "Google My Business",
-      "MaxCDN",
-      "Nginx",
-      "PHP",
-      "Parallels Plesk Panel",
-      "Perl",
-      "Theme In WP",
-      "UTF-8",
-      "University or College",
-      "UserWay",
-      "WordPress",
-      "WordPress Multisite"
     ]
   }
 ]
