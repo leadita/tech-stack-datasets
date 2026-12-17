@@ -1,5 +1,33 @@
 [
   {
+    "domain": "bbtransport.cl",
+    "title": "Business & Business Transport SPA",
+    "business_name": "",
+    "country": "BOL",
+    "seo_score": 70,
+    "tech_spend": 3348,
+    "crawled_at": "2026-12-16T14:06:38.977262884Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Apache",
+      "Aruba",
+      "Dialogflow",
+      "Express",
+      "FreeCSSTemplates",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Maps",
+      "IcoMoon",
+      "QUIC",
+      "Tailwind CSS",
+      "YouTube",
+      "eLand",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "senorbubbles.com",
     "title": "Laundry Near Me | Senor Bubbles Laundromat | Jersey City",
     "business_name": "Senor Bubbles Laundromat",
@@ -8157,34 +8185,6 @@
       "UTF-8",
       "Yelp Badge",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "bbtransport.cl",
-    "title": "Business & Business Transport SPA",
-    "business_name": "",
-    "country": "BOL",
-    "seo_score": 70,
-    "tech_spend": 3348,
-    "crawled_at": "2026-04-16T15:11:20.010159699Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Apache",
-      "Aruba",
-      "Dialogflow",
-      "Express",
-      "FreeCSSTemplates",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Maps",
-      "IcoMoon",
-      "QUIC",
-      "Tailwind CSS",
-      "YouTube",
-      "eLand",
-      "jQuery"
     ]
   }
 ]
