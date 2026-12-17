@@ -3234,43 +3234,5 @@
       "Website Tonight",
       "Zyro"
     ]
-  },
-  {
-    "domain": "ethicstaxes.com",
-    "title": "Financial and Tax Solution for Small Businesses and Individuals",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 16446,
-    "crawled_at": "2026-04-16T16:17:20.024066652Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Automattic",
-      "CoBlocks",
-      "EmbedPress",
-      "Facebook Customer Chat SDK",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Reseller",
-      "Fireblade",
-      "Formidable Pro Form",
-      "FreshBooks",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Gutenberg",
-      "Jetpack",
-      "Jetpack Site Accelerator",
-      "MailMunch",
-      "Nginx",
-      "Perl",
-      "QUIC",
-      "Thank You",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Stats",
-      "jQuery"
-    ]
   }
 ]
