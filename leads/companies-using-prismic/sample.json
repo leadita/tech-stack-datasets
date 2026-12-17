@@ -1,5 +1,106 @@
 [
   {
+    "domain": "cloudplusplus.com",
+    "title": "Cloud++ | Digital Development Partner",
+    "business_name": "Cloud++",
+    "country": "NLD",
+    "seo_score": 82,
+    "tech_spend": 25070,
+    "crawled_at": "2026-12-17T10:14:50.429788475Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "CloudFront",
+      "Content Delivery Network",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "KVH",
+      "Microdata for Google Shopping",
+      "Nuxt.js",
+      "Prismic",
+      "QUIC",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "skyndoctor.co.uk",
+    "title": "Skyn Doctor | Huddersfield & Cheshire Clinic",
+    "business_name": "",
+    "country": "",
+    "seo_score": 82,
+    "tech_spend": 1110,
+    "crawled_at": "2026-12-17T09:22:17.342687404Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Elfsight",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "No-Q",
+      "Prismic",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "unity-advisory.info",
+    "title": "CFO Advisory, Finance, Tax & Deals | Unity Advisory",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 16248,
+    "crawled_at": "2026-12-17T06:07:46.478792834Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Advisory Board",
+      "Alternate Protocol",
+      "Apollo IO",
+      "Apture Linking Platform",
+      "Content Delivery Network",
+      "Google Analytics",
+      "Google Tag Manager",
+      "LinkedIn Insights",
+      "LinkedIn Pixel",
+      "Microsoft Clarity",
+      "Next.js",
+      "Perl",
+      "Pleroma",
+      "Prismic",
+      "Styled Components",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "blueprintapps.io",
+    "title": "Hire Vetted Mobile Engineers | Blueprint",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-16T18:25:58.863185655Z",
+    "technologies": [
+      "Calendly",
+      "Content Delivery Network",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Netlify",
+      "Nuxt.js",
+      "Prismic",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "ferozkhanfvc.com",
     "title": "Your Journey to a Brighter Future Starts Here",
     "business_name": "",
@@ -143,35 +244,6 @@
       "UTF-8",
       "Vercel",
       "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "unityadvisory.co.uk",
-    "title": "CFO Advisory, Finance, Tax & Deals | Unity Advisory",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 16248,
-    "crawled_at": "2026-12-16T06:29:48.336154196Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Advisory Board",
-      "Alternate Protocol",
-      "Apollo IO",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "Google Analytics",
-      "Google Tag Manager",
-      "LinkedIn Insights",
-      "LinkedIn Pixel",
-      "Microsoft Clarity",
-      "Next.js",
-      "Perl",
-      "Pleroma",
-      "Prismic",
-      "Styled Components",
-      "UTF-8",
-      "Vercel"
     ]
   },
   {
@@ -14051,71 +14123,6 @@
       "Tailwind CSS",
       "UTF-8",
       "Vector Internet Services"
-    ]
-  },
-  {
-    "domain": "onirism.com",
-    "title": "Onirism",
-    "business_name": "",
-    "country": "ITA",
-    "seo_score": 47,
-    "tech_spend": "",
-    "crawled_at": "2026-05-18T21:59:19.971443175Z",
-    "technologies": [
-      "Adult Content",
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "DAV",
-      "Instagram Follow Button",
-      "Next.js",
-      "Perl",
-      "Pleroma",
-      "Prismic",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "gregorrodriguez.com",
-    "title": "Gregor's Portfolio",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": "",
-    "crawled_at": "2026-05-18T17:29:19.998466828Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Express",
-      "Facebook Reseller",
-      "Giphy",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Next.js",
-      "Nginx",
-      "Pleroma",
-      "Prismic",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel"
-    ]
-  },
-  {
-    "domain": "henceforth.productions",
-    "title": "Henceforth Productions",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": "",
-    "crawled_at": "2026-05-18T15:20:19.978531358Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Netlify",
-      "Nuxt.js",
-      "Prismic",
-      "UTF-8"
     ]
   }
 ]
