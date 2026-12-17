@@ -1,5 +1,53 @@
 [
   {
+    "domain": "taguig.net",
+    "title": "Welcome to PhilippineProperties.com",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 7780,
+    "crawled_at": "2026-12-17T12:43:32.946344573Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Prospective",
+      "QUIC",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "crreflexology.co.uk",
+    "title": "CR-Reflexology",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 780,
+    "crawled_at": "2026-12-16T20:15:06.999310247Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "karate-do.academy",
     "title": "Karate Classes in Somerset for Kids & Adults | Karate-Do Academy",
     "business_name": "",
@@ -59,30 +107,6 @@
       "Twitter Ads",
       "UTF-8",
       "YouTube",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "philippinerealestate.org",
-    "title": "Welcome to PhilippineProperties.com",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 7780,
-    "crawled_at": "2026-12-15T03:18:18.838430155Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "ArvanCloud",
-      "CloudFront",
-      "Content Delivery Network",
-      "Dynadot",
-      "ElementUI",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Prospective",
-      "QUIC",
-      "UTF-8",
       "jsDelivr"
     ]
   },
@@ -4324,26 +4348,6 @@
       "ElementUI",
       "Font Awesome",
       "GZIP Module",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "crreflexology.co.uk",
-    "title": "CR-Reflexology",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": 135,
-    "crawled_at": "2026-04-16T17:32:20.022736045Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "CloudFront",
-      "Dynadot",
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
       "UTF-8"
     ]
   }
