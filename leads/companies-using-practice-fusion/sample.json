@@ -2181,24 +2181,5 @@
       "eClinicalWorks",
       "intakeQ"
     ]
-  },
-  {
-    "domain": "mindmeshai.us",
-    "title": "MindMesh AI | AI Receptionist Solutions for Dental Practices",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 4136,
-    "crawled_at": "2026-04-16T22:29:20.021227279Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Netlify",
-      "Open Dental",
-      "Practice Fusion",
-      "UTF-8"
-    ]
   }
 ]

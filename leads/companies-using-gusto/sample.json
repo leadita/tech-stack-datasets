@@ -1,5 +1,61 @@
 [
   {
+    "domain": "patersonpediatrics.com",
+    "title": "Paterson Pediatric Therapy | Empower Educators Today",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 78133,
+    "crawled_at": "2026-12-17T00:16:30.900787793Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Gusto",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
+    "domain": "mypetalsurgery.com",
+    "title": "Petal Acoustic Liquefaction Surgery",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 157869,
+    "crawled_at": "2026-12-16T23:17:59.252801842Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Aruba",
+      "Contento",
+      "Express",
+      "Fireblade",
+      "FormSubmit",
+      "GZIP Module",
+      "Gusto",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "University or College",
+      "Vector Internet Services",
+      "Waveform Technology",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "tabernacleco.org",
     "title": "Tabernacle Co. | Raleigh, NC",
     "business_name": "",
@@ -6112,37 +6168,6 @@
       "Unsplash",
       "shadcn ui",
       "symfony PHP Framework"
-    ]
-  },
-  {
-    "domain": "lucidvascular.com",
-    "title": "Petal Acoustic Liquefaction Surgery",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 157869,
-    "crawled_at": "2026-09-25T23:58:25.10694063Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Aruba",
-      "Contento",
-      "Express",
-      "Fireblade",
-      "FormSubmit",
-      "GZIP Module",
-      "Gusto",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "Waveform Technology",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   },
   {
@@ -18535,31 +18560,6 @@
       "WordPress Multisite",
       "Yelp Badge",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "patersonpediatrics.com",
-    "title": "Paterson Pediatric Therapy | Empower Educators Today",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 78133,
-    "crawled_at": "2026-04-16T19:08:20.018115809Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Gusto",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]

@@ -1,5 +1,93 @@
 [
   {
+    "domain": "exclamationlabs.com",
+    "title": "Identity and Access Management for Credit Unions & Community Banks | Provision IAM",
+    "business_name": "Provision IAM",
+    "country": "USA",
+    "seo_score": 92,
+    "tech_spend": 20697,
+    "crawled_at": "2026-12-17T01:06:01.635909603Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "CloudFront",
+      "Content Delivery Network",
+      "Federal Deposit Insurance Corporation",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "HubSpot Conversations",
+      "Hubspot",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Recruitee"
+    ]
+  },
+  {
+    "domain": "27hotel.eu",
+    "title": "Hotel TwentySeven - Luxury Boutique Hotel in Amsterdam",
+    "business_name": "",
+    "country": "NLD",
+    "seo_score": 72,
+    "tech_spend": 8979,
+    "crawled_at": "2026-12-17T01:06:01.625495039Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon CloudFront",
+      "CloudFront",
+      "Duda",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Hoteliers.com",
+      "Instagram Follow Button",
+      "Nginx",
+      "QUIC",
+      "Recruitee",
+      "Styled Components",
+      "Tailwind CSS",
+      "UK Cookie Consent",
+      "UTF-8",
+      "Vimeo",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "oceansofenergy.blue",
+    "title": "Home | Oceans of Energy | Offshore solar: clean and renewable energy",
+    "business_name": "",
+    "country": "NLD",
+    "seo_score": 92,
+    "tech_spend": 45836,
+    "crawled_at": "2026-12-17T00:35:59.808611812Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Contact Form Plugin",
+      "Content Delivery Network",
+      "Contento",
+      "EmbedPress",
+      "Fireblade",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Impreza",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Recruitee",
+      "Theme In WP",
+      "UTF-8",
+      "WPBakery",
+      "WordPress",
+      "WordPress Multisite",
+      "YouTube",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "red-sky.eu",
     "title": "Startup Studio | Red Sky",
     "business_name": "",
@@ -495,34 +583,6 @@
       "UTF-8",
       "Wistia",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "27amsterdam.com",
-    "title": "Hotel TwentySeven - Luxury Boutique Hotel in Amsterdam",
-    "business_name": "",
-    "country": "NLD",
-    "seo_score": 72,
-    "tech_spend": 8979,
-    "crawled_at": "2026-12-06T08:31:58.914751759Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Duda",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Hoteliers.com",
-      "Instagram Follow Button",
-      "Nginx",
-      "QUIC",
-      "Recruitee",
-      "Styled Components",
-      "Tailwind CSS",
-      "UK Cookie Consent",
-      "UTF-8",
-      "Vimeo",
-      "jsDelivr"
     ]
   },
   {
@@ -2189,35 +2249,6 @@
       "Vector Internet Services",
       "WF Cookie Consent",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "provisioniam.app",
-    "title": "Identity and Access Management for Credit Unions & Community Banks | Provision IAM",
-    "business_name": "Provision IAM",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 20697,
-    "crawled_at": "2026-10-21T22:11:40.177434533Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Amazon S3 CDN",
-      "CloudFront",
-      "Content Delivery Network",
-      "Federal Deposit Insurance Corporation",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "HubSpot Conversations",
-      "Hubspot",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Recruitee"
     ]
   },
   {
@@ -9272,38 +9303,6 @@
       "UTF-8",
       "WF Cookie Consent",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "oceansofenergy.blue",
-    "title": "Home | Oceans of Energy | Offshore solar: clean and renewable energy",
-    "business_name": "",
-    "country": "NLD",
-    "seo_score": 82,
-    "tech_spend": 45836,
-    "crawled_at": "2026-04-16T19:17:19.997582159Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Contact Form Plugin",
-      "Content Delivery Network",
-      "Contento",
-      "EmbedPress",
-      "Fireblade",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Impreza",
-      "LiteSpeed",
-      "Microdata for Google Shopping",
-      "PHP",
-      "QUIC",
-      "Recruitee",
-      "Theme In WP",
-      "UTF-8",
-      "WPBakery",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]
