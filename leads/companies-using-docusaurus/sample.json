@@ -1,5 +1,70 @@
 [
   {
+    "domain": "daredoes.work",
+    "title": "Home | DareDoes.Work",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 141900,
+    "crawled_at": "2026-12-17T16:35:42.48315255Z",
+    "technologies": [
+      "501c3 Status Nonprofit",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "BLR",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Community",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "Financial Services Guide",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Tag Manager",
+      "PWA",
+      "Perl",
+      "Python",
+      "QUIC",
+      "Rev",
+      "Salesforce Experience Cloud",
+      "Tailwind CSS",
+      "Tumblr",
+      "UTF-8",
+      "University or College"
+    ]
+  },
+  {
+    "domain": "lotfielhafi.com",
+    "title": "Lotfi El Hafi",
+    "business_name": "",
+    "country": "JPN",
+    "seo_score": 77,
+    "tech_spend": 19200,
+    "crawled_at": "2026-12-16T23:06:51.710323415Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Agoda",
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Community",
+      "Discord",
+      "Docusaurus",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Hugging Face Space",
+      "Instagram Follow Button",
+      "Mastodon",
+      "Perl",
+      "QUIC",
+      "UTF-8",
+      "University or College",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "leonardosalles.com",
     "title": "Leonardo Salles | Lead Software Engineer | Mobile | React Native | Expo | React | Typescript | Full-stack | Next.js | Nest.js | MCP | AI",
     "business_name": "",
@@ -12555,51 +12620,6 @@
       "Perl",
       "UTF-8",
       "WordPress"
-    ]
-  },
-  {
-    "domain": "mutexlocked.com",
-    "title": "Hello from Alex Stanley | Alex Stanley",
-    "business_name": "",
-    "country": "FLK",
-    "seo_score": 62,
-    "tech_spend": 240,
-    "crawled_at": "2026-04-25T09:59:19.981505414Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "GitHub Hosting",
-      "Instagram Follow Button",
-      "Perl",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vercel"
-    ]
-  },
-  {
-    "domain": "jfirwin.com",
-    "title": "Home | Foster's Portfolio",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 17400,
-    "crawled_at": "2026-04-25T09:41:20.029715437Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Jekyll",
-      "Perl",
-      "UTF-8"
     ]
   }
 ]
