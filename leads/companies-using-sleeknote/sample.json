@@ -18240,45 +18240,5 @@
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
     ]
-  },
-  {
-    "domain": "jacoblundart.dk",
-    "title": "Jacob Lund Art Paintings, Posters, Art Prints & Canvas Print",
-    "business_name": "",
-    "country": "FRA",
-    "seo_score": 77,
-    "tech_spend": 12241,
-    "crawled_at": "2026-04-17T02:04:54.426112792Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Apture Linking Platform",
-      "Better Lead Generation Services",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Express",
-      "Fastly",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Hotjar",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Klaviyo",
-      "Microdata for Google Shopping",
-      "Microsoft Clarity",
-      "QUIC",
-      "Shopify",
-      "Shopify Collabs",
-      "Shopify Payments",
-      "Sleeknote",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube",
-      "hCaptcha",
-      "jQuery",
-      "reCAPTCHA"
-    ]
   }
 ]
