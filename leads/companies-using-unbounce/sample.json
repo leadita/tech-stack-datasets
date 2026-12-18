@@ -3368,31 +3368,5 @@
       "UTF-8",
       "Unbounce"
     ]
-  },
-  {
-    "domain": "dpa-il.com",
-    "title": "Illinois Down Payment Assistance Programs | Ron Lawson",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 65,
-    "tech_spend": 18946,
-    "crawled_at": "2026-04-17T11:02:20.006430394Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Cloudflare",
-      "Financial Services Guide",
-      "Fireblade",
-      "FormSubmit",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Nationwide Mortgage Licensing System and Registry",
-      "Perl",
-      "UTF-8",
-      "Unbounce",
-      "YouTube"
-    ]
   }
 ]
