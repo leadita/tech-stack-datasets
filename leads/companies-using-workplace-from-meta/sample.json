@@ -1,5 +1,33 @@
 [
   {
+    "domain": "normal-lies.com",
+    "title": "Normal Lies - Podcast - Apple Podcasts",
+    "business_name": "",
+    "country": "BRA",
+    "seo_score": 77,
+    "tech_spend": 23017,
+    "crawled_at": "2026-12-17T17:30:14.559281276Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "DAV",
+      "Eventbrite",
+      "Express",
+      "Fastly",
+      "GZIP Module",
+      "IcoMoon",
+      "PWA",
+      "QUIC",
+      "Svelte",
+      "Thank You",
+      "University or College",
+      "WordPress SEO Structured Data Schema Plugin",
+      "Workplace from Meta",
+      "eLand"
+    ]
+  },
+  {
     "domain": "huxlo.co.uk",
     "title": "Huxlo: Booths, Tiered Seating, Cabinets, Storage, Bespoke Joinery",
     "business_name": "Huxlo",
@@ -8110,34 +8138,6 @@
       "WordPress Related Posts",
       "Workplace from Meta",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "normal-lies.com",
-    "title": "Normal Lies - Podcast - Apple Podcasts",
-    "business_name": "",
-    "country": "BRA",
-    "seo_score": 77,
-    "tech_spend": 25617,
-    "crawled_at": "2026-04-17T02:05:20.015226621Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Akamai EdgeConnect",
-      "Alternate Protocol",
-      "Azure Edge",
-      "Content Delivery Network",
-      "DAV",
-      "Eventbrite",
-      "Express",
-      "IcoMoon",
-      "PWA",
-      "QUIC",
-      "Svelte",
-      "Thank You",
-      "University or College",
-      "WordPress SEO Structured Data Schema Plugin",
-      "Workplace from Meta",
-      "eLand"
     ]
   }
 ]
