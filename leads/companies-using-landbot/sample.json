@@ -14009,42 +14009,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "triumphpt.net",
-    "title": "Physical Therapy Commerce Township MI - Triumph PT",
-    "business_name": "Triumph Physical Therapy",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 25348,
-    "crawled_at": "2026-04-17T08:20:19.988427592Z",
-    "technologies": [
-      "Alternate Protocol",
-      "CDN JS",
-      "Clicky",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Fireblade",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Font API",
-      "Google Related Website Sites",
-      "IcoMoon",
-      "Imgix",
-      "Kitco",
-      "LandBot",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "PHP",
-      "QUIC",
-      "Theme In WP",
-      "UTF-8",
-      "WP Engine",
-      "WordPress",
-      "WordPress Multisite",
-      "Yelp Badge",
-      "jQuery"
-    ]
   }
 ]
