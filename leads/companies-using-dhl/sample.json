@@ -1,5 +1,23 @@
 [
   {
+    "domain": "thermobox.tm.fr",
+    "title": "Thermobox",
+    "business_name": "",
+    "country": "",
+    "seo_score": 35,
+    "tech_spend": "",
+    "crawled_at": "2026-12-18T00:39:16.283374886Z",
+    "technologies": [
+      "DHL Parcel",
+      "Express",
+      "GZIP Module",
+      "Nginx",
+      "Pleroma",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "mailhubtx.com",
     "title": "MailHub Tx – Pack | Ship | Receive",
     "business_name": "",
@@ -19083,35 +19101,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "madniinternational.in",
-    "title": "Madni International | TNT Express, courier service, International courier services",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 72,
-    "tech_spend": 1160,
-    "crawled_at": "2026-04-28T19:17:19.979055398Z",
-    "technologies": [
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "DHL Parcel",
-      "Express",
-      "FedEx",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Related Website Sites",
-      "LiteSpeed",
-      "Parcel",
-      "QUIC",
-      "TNT",
-      "Twitter Ads",
-      "UPS",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
