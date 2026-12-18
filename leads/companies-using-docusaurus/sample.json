@@ -1,5 +1,29 @@
 [
   {
+    "domain": "sanjogkshetri.com.np",
+    "title": "Hello from Sanjog Chhetri Sapkota | Sanjog Chhetri Sapkota",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 15240,
+    "crawled_at": "2026-12-18T17:30:01.874959303Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Google My Business",
+      "InitiativeS",
+      "Ntent",
+      "Perl",
+      "QUIC",
+      "RawGit",
+      "UTF-8",
+      "Vercel",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "daredoes.work",
     "title": "Home | DareDoes.Work",
     "business_name": "",
@@ -12597,29 +12621,6 @@
       "UTF-8",
       "Vector Internet Services",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "hoot.mx",
-    "title": "Hello from HooT | HooT",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 2400,
-    "crawled_at": "2026-04-25T16:32:20.000236548Z",
-    "technologies": [
-      "Alternate Protocol",
-      "App Store",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Google Play",
-      "Perl",
-      "UTF-8",
-      "WordPress"
     ]
   }
 ]

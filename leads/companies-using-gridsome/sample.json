@@ -1,5 +1,91 @@
 [
   {
+    "domain": "aldorr.net",
+    "title": "aldorr - Home - aldorr v48",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 21216,
+    "crawled_at": "2026-12-18T19:22:47.709202088Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Bulma",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "Form.IO",
+      "GitHub Hosting",
+      "Gridsome",
+      "License Buttons",
+      "Material Design Icons",
+      "Ntent",
+      "Plausible Analytics"
+    ]
+  },
+  {
+    "domain": "simonluyts.be",
+    "title": "Home - Simon Luyts",
+    "business_name": "",
+    "country": "",
+    "seo_score": 45,
+    "tech_spend": 3,
+    "crawled_at": "2026-12-18T17:06:55.864602736Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Netlify",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "istiqlal.now.sh",
+    "title": "Istiqlal - Web",
+    "business_name": "",
+    "country": "IDN",
+    "seo_score": 37,
+    "tech_spend": 15198,
+    "crawled_at": "2026-12-18T03:07:56.943459626Z",
+    "technologies": [
+      "Content Delivery Network",
+      "DAV",
+      "Financial Services Guide",
+      "Gridsome",
+      "No-Q",
+      "SMC",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "reitrifecta.com",
+    "title": "REI Trifecta - Real Estate Wealth Network",
+    "business_name": "",
+    "country": "MYS",
+    "seo_score": 45,
+    "tech_spend": 11236,
+    "crawled_at": "2026-12-17T23:14:51.241015263Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "CloudFront",
+      "Facebook Conversion Tracking",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Gridsome",
+      "HERO",
+      "Market Hero",
+      "Proof"
+    ]
+  },
+  {
     "domain": "estudio42.com.br",
     "title": "Home! - Estúdio 42",
     "business_name": "",
@@ -1192,33 +1278,6 @@
       "Google Font API",
       "Gridsome",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "camwebclass.com",
-    "title": "Webinar Registration - Real Estate Wealth Network",
-    "business_name": "",
-    "country": "MYS",
-    "seo_score": 55,
-    "tech_spend": 11236,
-    "crawled_at": "2026-11-21T17:55:02.545779075Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Gridsome",
-      "HERO",
-      "Market Hero",
-      "Proof",
-      "QUIC"
     ]
   },
   {
@@ -11899,82 +11958,6 @@
       "Tailwind CSS",
       "Thomson Reuters Corporate Solutions",
       "Twitter Ads"
-    ]
-  },
-  {
-    "domain": "schoonheidssalonhelmich.nl",
-    "title": "Schoonheidssalon Helmich - Schoonheidssalon Helmich",
-    "business_name": "",
-    "country": "NLD",
-    "seo_score": 55,
-    "tech_spend": 63,
-    "crawled_at": "2026-04-19T09:35:19.99535864Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Netlify",
-      "Tailwind CSS",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "satoprinterstore.com",
-    "title": "Shop SATO Printers, Accessories, Replacement Parts & Supplies",
-    "business_name": "SATO Printer Store",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 3028,
-    "crawled_at": "2026-04-19T02:39:07.712944975Z",
-    "technologies": [
-      "501c3 Status Nonprofit",
-      "Amazon CloudFront",
-      "Bing Cashback",
-      "Bing Conversion Tracking",
-      "Clicky",
-      "CloudFront",
-      "Cloudflare",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "IcoMoon",
-      "Oracle Cloud",
-      "QUIC",
-      "WordPress"
-    ]
-  },
-  {
-    "domain": "muhaddis.info",
-    "title": "Muhaddis – Security Engineer",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 65464,
-    "crawled_at": "2026-04-18T23:41:20.012910152Z",
-    "technologies": [
-      "AutoComplete",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "DAV",
-      "FormSubmit",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "HackerOne",
-      "Netlify",
-      "Nuxt.js",
-      "PHP",
-      "PostNL",
-      "Python",
-      "Twitter Ads",
-      "UTF-8",
-      "jQuery"
     ]
   }
 ]
