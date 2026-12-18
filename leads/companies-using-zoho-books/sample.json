@@ -1539,33 +1539,5 @@
       "Zoho SalesIQ",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "bosynservicesllc.com",
-    "title": "handyman, skid steer, Home improvement, land, business",
-    "business_name": "",
-    "country": "LIE",
-    "seo_score": 67,
-    "tech_spend": 3171,
-    "crawled_at": "2026-04-17T02:47:19.978233929Z",
-    "technologies": [
-      "Alternate Protocol",
-      "BrandCrowd Website Builder",
-      "CoreUI",
-      "DAV",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Nuxt.js",
-      "Perl",
-      "QUIC",
-      "UTF-8",
-      "Unsplash",
-      "Zoho Books",
-      "eLand"
-    ]
   }
 ]
