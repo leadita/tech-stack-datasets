@@ -1898,26 +1898,5 @@
       "Yandex Hosting",
       "Zeald"
     ]
-  },
-  {
-    "domain": "remarkartsnews.com",
-    "title": "Doist Inc. - Todoist: Planner & Calendar",
-    "business_name": "",
-    "country": "",
-    "seo_score": 55,
-    "tech_spend": "",
-    "crawled_at": "2026-04-17T04:44:20.005530451Z",
-    "technologies": [
-      "Apache",
-      "Bulma",
-      "GZIP Module",
-      "Google My Business",
-      "Google Play",
-      "Ntent",
-      "QUIC",
-      "Tailwind CSS",
-      "Todoist",
-      "UTF-8"
-    ]
   }
 ]
