@@ -1,5 +1,31 @@
 [
   {
+    "domain": "paywithoccupi.com",
+    "title": "Occupi™ — Payments Reinvented. Life Simplified.",
+    "business_name": "Occupi",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 42874,
+    "crawled_at": "2026-12-18T17:06:55.894025686Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "CloudFront",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Cybot",
+      "Federal Deposit Insurance Corporation",
+      "Financial Services Guide",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "UTF-8",
+      "Yardi Systems",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "pleasantvalleymanormo.com",
     "title": "Home - Pleasant Valley Manor Care Center",
     "business_name": "Pleasant Valley Manor Care Center",
