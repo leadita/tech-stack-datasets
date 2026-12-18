@@ -1,5 +1,33 @@
 [
   {
+    "domain": "rockfordcitymarket.com",
+    "title": "Rockford City Market",
+    "business_name": "Rockford City Market",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 2789,
+    "crawled_at": "2026-12-18T09:40:30.602555861Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Aruba",
+      "Better Lead Generation Services",
+      "Express",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "Line2",
+      "Microdata for Google Shopping",
+      "Newsletter for Wordpress",
+      "Pico CSS",
+      "QUIC",
+      "Sleeknote",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "oxylabs.us",
     "title": "Oxylabs – High Quality Proxy Service & Web Search API for AI",
     "business_name": "Oxylabs",
@@ -18213,32 +18241,6 @@
       "YouTube",
       "e-maerket",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "rockfordcitymarket.com",
-    "title": "Rockford City Market",
-    "business_name": "Rockford City Market",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 2690,
-    "crawled_at": "2026-04-17T08:20:19.97735839Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Aruba",
-      "Better Lead Generation Services",
-      "Express",
-      "GZIP Module",
-      "Instagram Follow Button",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Sleeknote",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
