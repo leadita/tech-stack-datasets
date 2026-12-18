@@ -1,5 +1,34 @@
 [
   {
+    "domain": "lokamaico.com",
+    "title": "Lokam | Voice AI Follow Up for Automotive Dealerships",
+    "business_name": "Lokam",
+    "country": "VEN",
+    "seo_score": 92,
+    "tech_spend": 45712,
+    "crawled_at": "2026-12-18T02:37:48.778996591Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Calendly",
+      "Cisco/Arrowpoint Content Service Switch",
+      "Content Delivery Network",
+      "GetResponse",
+      "Global Privacy Control",
+      "Google",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Snitcher",
+      "UTF-8",
+      "Vercel",
+      "VinSolutions"
+    ]
+  },
+  {
     "domain": "level10racing.com",
     "title": "Home - Level 10 Racing",
     "business_name": "",
@@ -1057,35 +1086,6 @@
       "Vercel",
       "VinSolutions",
       "eLand",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "lokam.ai",
-    "title": "Lokam | Voice AI Follow Up for Automotive Dealerships",
-    "business_name": "Lokam",
-    "country": "VEN",
-    "seo_score": 67,
-    "tech_spend": 29020,
-    "crawled_at": "2026-09-10T09:01:58.495390102Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Calendly",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Content Delivery Network",
-      "Google",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Sanity",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "VinSolutions",
       "shadcn ui"
     ]
   },
