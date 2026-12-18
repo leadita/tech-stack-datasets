@@ -1,5 +1,44 @@
 [
   {
+    "domain": "mistrynet.co.uk",
+    "title": "mistrynet UK",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 55,
+    "tech_spend": 1203,
+    "crawled_at": "2026-12-18T02:57:50.06225686Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Barchart",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Looker Studio",
+      "Google My Business",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "smkpanda.sch.id",
+    "title": "SMK PANCASILA 2 KUTOARJO",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-17T18:48:25.769889712Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Bulma",
+      "Fastly",
+      "Google Looker Studio",
+      "Google My Business",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "frontconstruction.com",
     "title": "Front Construction |",
     "business_name": "",
@@ -6303,45 +6342,6 @@
       "WordPress Multisite",
       "YouTube",
       "eLand"
-    ]
-  },
-  {
-    "domain": "mistrynet.co.uk",
-    "title": "mistrynet UK",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 55,
-    "tech_spend": 1203,
-    "crawled_at": "2026-04-17T05:47:20.008675875Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Barchart",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Looker Studio",
-      "Google My Business",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "smkpanda.sch.id",
-    "title": "SMK PANCASILA 2 KUTOARJO",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 600,
-    "crawled_at": "2026-04-17T02:37:32.056362903Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Bulma",
-      "Fastly",
-      "Google Looker Studio",
-      "Google My Business",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8"
     ]
   }
 ]
