@@ -1,12 +1,57 @@
 [
   {
-    "domain": "taguig.net",
+    "domain": "punto2012.com",
+    "title": "Punto 2012 .BAR .REST | .rest and .bar domain names",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 26268,
+    "crawled_at": "2026-12-18T09:27:56.419159623Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon CloudFront",
+      "CloudFront",
+      "Duda",
+      "Dynadot",
+      "GoDaddy",
+      "Google Analytics",
+      "Google Tag Manager",
+      "K2F",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "Tailwind CSS",
+      "UTF-8",
+      "Website Tonight"
+    ]
+  },
+  {
+    "domain": "bremmyjames.com",
+    "title": "BREMMY JAMES",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 57,
+    "tech_spend": 168,
+    "crawled_at": "2026-12-18T06:09:32.291260442Z",
+    "technologies": [
+      "ArvanCloud",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "cityoflaspinas.com",
     "title": "Welcome to PhilippineProperties.com",
     "business_name": "",
     "country": "",
     "seo_score": 67,
     "tech_spend": 7780,
-    "crawled_at": "2026-12-17T12:43:32.946344573Z",
+    "crawled_at": "2026-12-18T03:07:56.92276093Z",
     "technologies": [
       "Amazon CloudFront",
       "ArvanCloud",
@@ -21,6 +66,40 @@
       "QUIC",
       "UTF-8",
       "jsDelivr"
+    ]
+  },
+  {
+    "domain": "fabzi.com",
+    "title": "Fabzi.com",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 40476,
+    "crawled_at": "2026-12-17T18:37:03.98374934Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Apture Linking Platform",
+      "Baidu Cloud",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Dynadot",
+      "Express",
+      "Fireblade",
+      "Google Analytics",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Schema Plugin",
+      "Shopify",
+      "Shopify Collabs",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "Yandex Hosting",
+      "hCaptcha",
+      "reCAPTCHA"
     ]
   },
   {
@@ -108,31 +187,6 @@
       "UTF-8",
       "YouTube",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "register.bar",
-    "title": "Punto 2012 .BAR .REST | .rest and .bar domain names",
-    "business_name": "",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 26268,
-    "crawled_at": "2026-12-14T09:19:34.7264961Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Duda",
-      "Dynadot",
-      "GoDaddy",
-      "Google Analytics",
-      "Google Tag Manager",
-      "K2F",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Tailwind CSS",
-      "UTF-8",
-      "Website Tonight"
     ]
   },
   {
@@ -4332,22 +4386,6 @@
       "GZIP Module",
       "Tumblr",
       "Twitter Ads",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "bremmyjames.com",
-    "title": "BREMMY JAMES",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 52,
-    "tech_spend": 135,
-    "crawled_at": "2026-04-17T07:02:19.985121482Z",
-    "technologies": [
-      "Dynadot",
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
       "UTF-8"
     ]
   }
