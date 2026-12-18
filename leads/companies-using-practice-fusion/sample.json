@@ -1,5 +1,41 @@
 [
   {
+    "domain": "medreceptionist.com",
+    "title": "AI Medical Receptionist for Clinics | MedReceptionist",
+    "business_name": "MedReceptionist",
+    "country": "USA",
+    "seo_score": 92,
+    "tech_spend": 74782,
+    "crawled_at": "2026-12-17T21:35:40.909641466Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "AthenaHealth",
+      "Content Delivery Network",
+      "Cornerstone",
+      "Express",
+      "Google",
+      "Google Cloud DNS",
+      "Google Customer Reviews",
+      "Google Font API",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Open Dental",
+      "Oracle Cloud",
+      "Practice Fusion",
+      "QUIC",
+      "Smith.ai",
+      "TherapyNotes",
+      "UTF-8",
+      "Vagaro",
+      "Vercel",
+      "eClinicalWorks",
+      "intakeQ"
+    ]
+  },
+  {
     "domain": "leonmarbukh.com",
     "title": "Leon Marbukh — Software Engineer",
     "business_name": "",
@@ -2149,37 +2185,6 @@
       "WordPress Multisite",
       "eLand",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "medreceptionist.com",
-    "title": "MedReceptionist — AI Phone Receptionist for Healthcare Practices",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 90102,
-    "crawled_at": "2026-04-17T03:41:20.005220084Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "AthenaHealth",
-      "Book Direct",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Fireblade",
-      "Google",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Font API",
-      "Microdata for Google Shopping",
-      "Open Dental",
-      "Oracle Cloud",
-      "Practice Fusion",
-      "Smith.ai",
-      "TherapyNotes",
-      "UTF-8",
-      "Vercel",
-      "eClinicalWorks",
-      "intakeQ"
     ]
   }
 ]

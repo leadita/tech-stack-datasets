@@ -1,5 +1,33 @@
 [
   {
+    "domain": "mentors.so",
+    "title": "Prolena.io | Connect with top African experts",
+    "business_name": "",
+    "country": "IRQ",
+    "seo_score": 87,
+    "tech_spend": 21428,
+    "crawled_at": "2026-12-18T17:06:55.907144929Z",
+    "technologies": [
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudinary",
+      "Content Delivery Network",
+      "Corporate Governance and Regulatory Compliance",
+      "DAV",
+      "DatoCMS",
+      "Fireblade",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Nuxt.js",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "invitedhome.com",
     "title": "Luxury Mountain Vacation Rentals | InvitedHome",
     "business_name": "InvitedHome",
@@ -14585,39 +14613,6 @@
       "Tailwind CSS",
       "UTF-8",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "spiritsanddistilling.com",
-    "title": "Spirits & Distilling - Craft Spirits Recipes, Reviews, and Industry Insights",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 7684,
-    "crawled_at": "2026-05-24T19:18:23.343354793Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "DAV",
-      "DatoCMS",
-      "DoubleClick Bid Manager",
-      "Drip",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "JW Player Platform",
-      "Next.js",
-      "Pleroma",
-      "Tailwind CSS",
-      "Tapfiliate",
-      "Twitter Ads",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
