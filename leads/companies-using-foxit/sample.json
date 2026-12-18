@@ -782,27 +782,5 @@
       "YouTube",
       "Zendesk Embeddables"
     ]
-  },
-  {
-    "domain": "crematoriu-uman.ro",
-    "title": "Phoenix Cremation Services",
-    "business_name": "",
-    "country": "ROU",
-    "seo_score": 77,
-    "tech_spend": 2242,
-    "crawled_at": "2026-04-17T07:20:20.021251123Z",
-    "technologies": [
-      "Apache",
-      "Azion",
-      "Cybot",
-      "Foxit",
-      "FreeCSSTemplates",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "ISO/IEC 8859",
-      "IcoMoon",
-      "Tailwind CSS"
-    ]
   }
 ]
