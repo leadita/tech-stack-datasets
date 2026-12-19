@@ -1,5 +1,24 @@
 [
   {
+    "domain": "quotemarks.app",
+    "title": "Quotemarks",
+    "business_name": "",
+    "country": "",
+    "seo_score": 40,
+    "tech_spend": 3,
+    "crawled_at": "2026-12-19T12:12:34.419421388Z",
+    "technologies": [
+      "Apple Auto Link Maker",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "QUIC",
+      "Trello",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "turtlehouz.com",
     "title": "Turtle Houz",
     "business_name": "",
@@ -20016,33 +20035,6 @@
       "Zoom Video Conferencing",
       "jsDelivr",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "angelodeleon.com",
-    "title": "© AngeloDeleon.com",
-    "business_name": "",
-    "country": "VEN",
-    "seo_score": 72,
-    "tech_spend": 25588,
-    "crawled_at": "2026-05-10T08:08:19.977849667Z",
-    "technologies": [
-      "CM Commerce",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Express",
-      "Fireblade",
-      "LiteSpeed",
-      "Medium",
-      "Python",
-      "QUIC",
-      "Trello",
-      "Vector Internet Services",
-      "Vimeo",
-      "WordPress",
-      "jQuery"
     ]
   }
 ]
