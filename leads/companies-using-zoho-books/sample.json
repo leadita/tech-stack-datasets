@@ -1505,39 +1505,5 @@
       "Zoho Projects",
       "Zoho Sites"
     ]
-  },
-  {
-    "domain": "bloodbikes.co.nz",
-    "title": "Metro Ambulance Ltd | Ambulance Patient Transport Service",
-    "business_name": "",
-    "country": "NZL",
-    "seo_score": 77,
-    "tech_spend": 1696,
-    "crawled_at": "2026-04-17T16:36:58.695365873Z",
-    "technologies": [
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Line2",
-      "Nginx",
-      "PHP",
-      "Slider Revolution",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "University or College",
-      "VisitorTracking",
-      "Zoho Books",
-      "Zoho SalesIQ",
-      "jsDelivr"
-    ]
   }
 ]

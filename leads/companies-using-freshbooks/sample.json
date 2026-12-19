@@ -1,5 +1,38 @@
 [
   {
+    "domain": "tbilisidigitalbank.com",
+    "title": "Tbilisi Digital Bank | Compare Digital Banks & Accounts",
+    "business_name": "",
+    "country": "GEO",
+    "seo_score": 77,
+    "tech_spend": 24139,
+    "crawled_at": "2026-12-19T03:22:22.676207331Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Coinbase",
+      "Content Delivery Network",
+      "Crypto.com",
+      "DAV",
+      "Dext",
+      "Express",
+      "Financial Services Guide",
+      "Fireblade",
+      "FreshBooks",
+      "Google Related Website Sites",
+      "Gusto",
+      "Kitco",
+      "Klarna",
+      "Microdata for Google Shopping",
+      "Radix UI",
+      "Rakuten Affiliate",
+      "Tailwind CSS",
+      "TradingView",
+      "Trezor",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "foundercommandsystem.com",
     "title": "Founder Command System | AI Chief of Staff for Agency Founders",
     "business_name": "Founder Command System",
@@ -386,39 +419,6 @@
       "Webflow",
       "Website Tonight",
       "monday.com"
-    ]
-  },
-  {
-    "domain": "bandungdigitalbank.com",
-    "title": "Bandung Digital Bank | Compare Digital Banks & Accounts",
-    "business_name": "",
-    "country": "IDN",
-    "seo_score": 77,
-    "tech_spend": 24139,
-    "crawled_at": "2026-11-18T01:53:01.426619902Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Coinbase",
-      "Content Delivery Network",
-      "Crypto.com",
-      "DAV",
-      "Dext",
-      "Express",
-      "Financial Services Guide",
-      "Fireblade",
-      "FreshBooks",
-      "Google Related Website Sites",
-      "Gusto",
-      "Kitco",
-      "Klarna",
-      "Microdata for Google Shopping",
-      "Radix UI",
-      "Rakuten Affiliate",
-      "Tailwind CSS",
-      "TradingView",
-      "Trezor",
-      "UTF-8",
-      "Vercel"
     ]
   },
   {
