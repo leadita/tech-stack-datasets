@@ -1,12 +1,12 @@
 [
   {
-    "domain": "lokamaico.com",
+    "domain": "lokamhub.com",
     "title": "Lokam | Voice AI Follow Up for Automotive Dealerships",
     "business_name": "Lokam",
     "country": "VEN",
-    "seo_score": 92,
+    "seo_score": 87,
     "tech_spend": 45712,
-    "crawled_at": "2026-12-18T02:37:48.778996591Z",
+    "crawled_at": "2026-12-18T17:39:12.325379015Z",
     "technologies": [
       "AWS WAF Challenge",
       "Alternate Protocol",

@@ -5267,44 +5267,5 @@
       "UTF-8",
       "shadcn ui"
     ]
-  },
-  {
-    "domain": "audacitycp.com",
-    "title": "Audacity IB | The Innovator's Investment Bank",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 87421,
-    "crawled_at": "2026-04-17T17:01:53.685951694Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "DAV",
-      "Edmunds",
-      "Express",
-      "Fastly",
-      "Fastly CDN",
-      "Financial Industry Regulatory Authority",
-      "GZIP Module",
-      "InitiativeS",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PWA",
-      "Perl",
-      "QUIC",
-      "SMC",
-      "Sentry",
-      "SiteW",
-      "Thank You",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "WP Booking Calendar",
-      "Wix",
-      "Wix Media",
-      "mlcom"
-    ]
   }
 ]
