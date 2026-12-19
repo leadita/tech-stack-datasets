@@ -1,5 +1,49 @@
 [
   {
+    "domain": "freesewing.org",
+    "title": "Free Bespoke Sewing Patterns | FreeSewing",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-19T08:04:48.978811008Z",
+    "technologies": [
+      "Alternate Protocol",
+      "BunnyCDN Header",
+      "Content Delivery Network",
+      "Docusaurus",
+      "GZIP Module",
+      "PayPal Button",
+      "PayPal Form",
+      "Perl",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "session.it",
+    "title": "Session Technologies | Session Technologies",
+    "business_name": "",
+    "country": "ESP",
+    "seo_score": 77,
+    "tech_spend": 40268,
+    "crawled_at": "2026-12-19T06:55:12.553711848Z",
+    "technologies": [
+      "Alfresco",
+      "Alternate Protocol",
+      "Apache",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Netlify",
+      "Perl",
+      "Python",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "sanjogkshetri.com.np",
     "title": "Hello from Sanjog Chhetri Sapkota | Sanjog Chhetri Sapkota",
     "business_name": "",
@@ -3064,26 +3108,6 @@
       "Python",
       "UTF-8",
       "Vector Internet Services"
-    ]
-  },
-  {
-    "domain": "freesewing.eu",
-    "title": "Free Bespoke Sewing Patterns | FreeSewing",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 12,
-    "crawled_at": "2026-10-26T07:35:23.539718535Z",
-    "technologies": [
-      "Alternate Protocol",
-      "BunnyCDN Header",
-      "Content Delivery Network",
-      "Docusaurus",
-      "GZIP Module",
-      "PayPal Button",
-      "PayPal Form",
-      "Perl",
-      "UTF-8"
     ]
   },
   {
@@ -12592,35 +12616,6 @@
       "Python",
       "Tailwind CSS",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "difuse.io",
-    "title": "Difuse · Networks Simplified",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 40339,
-    "crawled_at": "2026-04-25T19:29:19.98627374Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Dialpad",
-      "Docusaurus",
-      "Fireblade",
-      "GitHub Hosting",
-      "Next.js",
-      "Pleroma",
-      "Svelte",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vector Internet Services",
-      "shadcn ui"
     ]
   }
 ]
