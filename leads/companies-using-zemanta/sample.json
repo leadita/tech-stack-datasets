@@ -1,5 +1,35 @@
 [
   {
+    "domain": "vodostan.ba",
+    "title": "Oficijelna web stranica JKP \"Vodostan\" d.o.o. Ilijaš - www.vodostan.ba",
+    "business_name": "JKP \"Vodostan\" d.o.o. Ilijaš",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 5089,
+    "crawled_at": "2026-12-19T08:27:16.97746926Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Contact Form Plugin",
+      "Content Delivery Network",
+      "EmbedPress",
+      "Engintron",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Nginx",
+      "PHP",
+      "Sitelinks Search Box",
+      "Theme In WP",
+      "Travelify",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "WordPress Related Posts",
+      "Zemanta",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "skidsteerhiresolutions.co.uk",
     "title": "Skid Steer Hire | Monmouth | Wales | UK - Skidsteer Hire Solutions Ltd",
     "business_name": "Skidsteer Hire Solutions Ltd",
@@ -28671,37 +28701,6 @@
       "WordPress Multisite",
       "WordPress Stats",
       "Zemanta"
-    ]
-  },
-  {
-    "domain": "vodostan.ba",
-    "title": "Oficijelna web stranica JKP \"Vodostan\" d.o.o. Ilijaš - www.vodostan.ba",
-    "business_name": "JKP \"Vodostan\" d.o.o. Ilijaš",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 5089,
-    "crawled_at": "2026-04-17T17:17:20.013749981Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Contact Form Plugin",
-      "Content Delivery Network",
-      "DAV",
-      "EmbedPress",
-      "Engintron",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Nginx",
-      "PHP",
-      "Sitelinks Search Box",
-      "Theme In WP",
-      "Travelify",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Related Posts",
-      "Zemanta",
-      "jQuery"
     ]
   }
 ]
