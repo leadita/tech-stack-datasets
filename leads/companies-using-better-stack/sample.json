@@ -4713,26 +4713,5 @@
       "WordPress Multisite",
       "YouTube"
     ]
-  },
-  {
-    "domain": "wilkin.xyz",
-    "title": "home | wilkin.xyz",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 200,
-    "crawled_at": "2026-04-17T16:38:20.027568066Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Astro",
-      "Better Stack",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "ElementUI",
-      "GitHub Hosting",
-      "Tailwind CSS",
-      "Website Carbon"
-    ]
   }
 ]
