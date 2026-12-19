@@ -1,5 +1,40 @@
 [
   {
+    "domain": "rushhome.com",
+    "title": "Delaware New Construction Homes | Rush Home Team at Compass",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 8044,
+    "crawled_at": "2026-12-19T11:24:56.960819801Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Follow Up Boss",
+      "Formspree",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Maps",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Neighborhoods",
+      "Next.js",
+      "OSS CDN",
+      "PWA",
+      "Pleroma",
+      "QUIC",
+      "UTF-8",
+      "Unsplash",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "nuburdick.com",
     "title": "Home | Nu Burdick",
     "business_name": "",
@@ -13669,41 +13704,6 @@
       "ResMan",
       "Silicon Valley Web Hosting",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "rushhome.com",
-    "title": "Delaware New Construction Homes | Rush Home Team at Compass",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 8044,
-    "crawled_at": "2026-04-17T18:29:19.993012083Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Follow Up Boss",
-      "Formspree",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Maps",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Neighborhoods",
-      "Next.js",
-      "OSS CDN",
-      "PWA",
-      "Pleroma",
-      "QUIC",
-      "UTF-8",
-      "Unsplash",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
