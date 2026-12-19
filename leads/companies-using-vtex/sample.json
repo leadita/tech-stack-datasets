@@ -1409,29 +1409,5 @@
       "YouTube",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "epyme.co",
-    "title": "ePyme | eCommerce & Tiendas online para tu PYME",
-    "business_name": "",
-    "country": "COL",
-    "seo_score": 77,
-    "tech_spend": 52440,
-    "crawled_at": "2026-04-17T17:11:17.460751106Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google No Translate",
-      "Google Tag Manager",
-      "LiteSpeed",
-      "QUIC",
-      "Tailwind CSS",
-      "VTEX Personalization",
-      "WordPress",
-      "jQuery"
-    ]
   }
 ]
