@@ -1,6 +1,6 @@
 # Companies Using Astro (Live Dataset 2026)
 
-This folder contains an active list of 44,197 companies using **Astro**. 
+This folder contains an active list of 44,100 companies using **Astro**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 44,197
+- **Total Leads:** 44,100
 - **Verified:** Yes
-- **Last Updated:** 2026-12-18 19:16 UTC
+- **Last Updated:** 2026-12-19 19:15 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **44,197+** companies using Astro.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **44,100+** companies using Astro.
 
 [**⚡ Unlock the Full Astro List with Contact Details**](https://leadita.com/leads/companies-using-astro)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-12-18 19:16 UTC*
+*Last updated: 2026-12-19 19:15 UTC*
 *Data source: Leadita Technographic Intelligence*
