@@ -3740,40 +3740,5 @@
       "jQuery",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "vsei.com",
-    "title": "AMD Completes Acquisition of ZT Systems",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 118715,
-    "crawled_at": "2026-04-17T15:23:20.011893657Z",
-    "technologies": [
-      "Akamai Global Host",
-      "Bulma",
-      "CM Commerce",
-      "Content Delivery Network",
-      "Corporate Governance and Regulatory Compliance",
-      "Coveo",
-      "Discord",
-      "Express",
-      "Font Awesome",
-      "GZIP Module",
-      "GitHub Hosting",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Investor Relations",
-      "Marketo",
-      "Microdata for Google Shopping",
-      "PathFactory",
-      "QUIC",
-      "Schema Plugin",
-      "Twitter Ads",
-      "UK Tax Strategy",
-      "University or College",
-      "YouTube",
-      "arsys.es"
-    ]
   }
 ]
