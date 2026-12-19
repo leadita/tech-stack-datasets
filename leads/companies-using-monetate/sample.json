@@ -1,5 +1,33 @@
 [
   {
+    "domain": "petdoctoraz.com",
+    "title": "Veterinarian in Chandler, AZ | Pet Doctor of Chandler – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 65380,
+    "crawled_at": "2026-12-18T17:30:01.828782404Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Express",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "Monetate",
+      "QUIC",
+      "Tailwind CSS",
+      "Visual Studio",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "trilogyveterinarymedicalcenter.com",
     "title": "Veterinarian in Chandler, AZ | Trilogy Veterinary Medical Center – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
     "business_name": "",
@@ -17592,35 +17620,6 @@
       "Monetate",
       "Tailwind CSS",
       "Twitter Ads",
-      "Visual Studio",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "petdoctoraz.com",
-    "title": "Veterinarian in Chandler, AZ | Pet Doctor of Chandler – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 65380,
-    "crawled_at": "2026-04-17T11:17:20.000137703Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Microsoft Azure",
-      "Microsoft IIS",
-      "Monetate",
-      "Tailwind CSS",
       "Visual Studio",
       "jQuery"
     ]
