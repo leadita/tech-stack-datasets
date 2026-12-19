@@ -1,5 +1,71 @@
 [
   {
+    "domain": "djmproductsolutions.com",
+    "title": "DJM Product Development Solutions - Business Consultant",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 17652,
+    "crawled_at": "2026-12-18T20:34:38.251885452Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "B12",
+      "Calendly",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "Line2",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "shivalingeshwaragroindustries.com",
+    "title": "Shivalingeshwar - Agro Industries",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 65,
+    "tech_spend": 2908,
+    "crawled_at": "2026-12-18T16:56:16.114884076Z",
+    "technologies": [
+      "Django",
+      "GZIP Module",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "Nginx",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "elkvalleyelectric.com",
+    "title": "Elk Valley Electric, LLC - Home",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 708,
+    "crawled_at": "2026-12-18T14:36:26.215003215Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "turnkeysolutionsus.com",
     "title": "LANCO Solutions, Inc. - Home",
     "business_name": "",
@@ -7790,122 +7856,6 @@
       "IcoMoon",
       "NFOrce Internet",
       "QUIC"
-    ]
-  },
-  {
-    "domain": "mymarketingtemps.com",
-    "title": "Event Staffing Agency Chicago | Marketingtemps Event Staffing, Inc",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 2308,
-    "crawled_at": "2026-04-17T17:39:32.029038137Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "University or College",
-      "Yelp Badge",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "djmproductsolutions.com",
-    "title": "DJM Product Development Solutions - Business Consultant",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 17652,
-    "crawled_at": "2026-04-17T12:32:19.984061854Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "B12",
-      "Calendly",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "Line2",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "warfightersrefugeproject.org",
-    "title": "Warfighters Refuge Project | Home",
-    "business_name": "",
-    "country": "",
-    "seo_score": 55,
-    "tech_spend": 908,
-    "crawled_at": "2026-04-17T11:29:20.003059295Z",
-    "technologies": [
-      "501c3 Status Nonprofit",
-      "AWS WAF Challenge",
-      "Apture Linking Platform",
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "QUIC",
-      "University or College",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "shivalingeshwaragroindustries.com",
-    "title": "Shivalingeshwar - Agro Industries",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 65,
-    "tech_spend": 2992,
-    "crawled_at": "2026-04-17T11:08:19.998727993Z",
-    "technologies": [
-      "Django",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "IcoMoon",
-      "Python",
-      "Tailwind CSS",
-      "UTF-8",
-      "Unsplash",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "elkvalleyelectric.com",
-    "title": "Elk Valley Electric, LLC - Home",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 708,
-    "crawled_at": "2026-04-17T10:11:19.991664179Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
     ]
   }
 ]

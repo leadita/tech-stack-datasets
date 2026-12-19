@@ -1,5 +1,28 @@
 [
   {
+    "domain": "johannesarnold.com",
+    "title": "Johannes Arnold | Photography | Photography",
+    "business_name": "Johannes Arnold | Photography",
+    "country": "DEU",
+    "seo_score": 77,
+    "tech_spend": 2736,
+    "crawled_at": "2026-12-19T04:40:51.810753563Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apache",
+      "CoreUI",
+      "Instagram Follow Button",
+      "Matomo",
+      "Matomo Tag Manager",
+      "Microdata for Google Shopping",
+      "Parcel",
+      "Publii",
+      "Unix",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "hmgextended.org",
     "title": "Minigui",
     "business_name": "Minigui",
@@ -7776,29 +7799,6 @@
       "Microdata for Google Shopping",
       "Publii",
       "QUIC",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "johannesarnold.com",
-    "title": "Johannes Arnold | Photography | Photography",
-    "business_name": "Johannes Arnold | Photography",
-    "country": "DEU",
-    "seo_score": 77,
-    "tech_spend": 2736,
-    "crawled_at": "2026-04-17T15:44:20.017864567Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "Apache",
-      "CoreUI",
-      "Instagram Follow Button",
-      "Matomo",
-      "Matomo Tag Manager",
-      "Microdata for Google Shopping",
-      "Parcel",
-      "Publii",
-      "Unix",
       "WordPress SEO Structured Data Schema Plugin"
     ]
   }
