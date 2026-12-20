@@ -1,5 +1,32 @@
 [
   {
+    "domain": "dvhpc.com",
+    "title": "Veterinarian in Douglassville, PA | Douglassville Veterinary Hospital, P.c. – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 65380,
+    "crawled_at": "2026-12-20T04:52:58.032069388Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Express",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "Monetate",
+      "QUIC",
+      "Tailwind CSS",
+      "Visual Studio",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "petdoctoraz.com",
     "title": "Veterinarian in Chandler, AZ | Pet Doctor of Chandler – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
     "business_name": "",
@@ -14126,34 +14153,6 @@
     "seo_score": 77,
     "tech_spend": 65380,
     "crawled_at": "2026-05-07T09:02:20.008487139Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Microsoft Azure",
-      "Microsoft IIS",
-      "Monetate",
-      "Tailwind CSS",
-      "Visual Studio",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "douglassvillepets.com",
-    "title": "Veterinarian in Douglassville, PA | Douglassville Veterinary Hospital, P.c. – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 65380,
-    "crawled_at": "2026-05-07T08:29:19.981043669Z",
     "technologies": [
       "AJAX Libraries API",
       "Express",

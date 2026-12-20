@@ -7686,40 +7686,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "vintagecandyco.com",
-    "title": "Vintage Candy - Nostalgia Candy Gifts For All Ages – Vintage Candy Co.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 26612,
-    "crawled_at": "2026-04-17T18:52:29.687580174Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Convert",
-      "Create React App",
-      "Google Cloud DNS",
-      "Google Related Website Sites",
-      "Gorgias",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Klaviyo",
-      "Microdata for Google Shopping",
-      "PageFly",
-      "QUIC",
-      "Schema Plugin",
-      "Shopify",
-      "Shopify Collabs",
-      "UTF-8",
-      "University or College",
-      "YouTube",
-      "hCaptcha",
-      "jQuery",
-      "reCAPTCHA"
-    ]
   }
 ]
