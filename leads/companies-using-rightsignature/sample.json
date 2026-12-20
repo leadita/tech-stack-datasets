@@ -1,5 +1,31 @@
 [
   {
+    "domain": "hkbcpas.com",
+    "title": "Home | Hummingbird, King & Butler CPAs & Advisors, LLC",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 13060,
+    "crawled_at": "2026-12-19T18:28:20.386178848Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Amazon WAF Blocked",
+      "Cloudinary",
+      "Fastly CDN",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "QUIC",
+      "RightSignature",
+      "Tailwind CSS",
+      "UTF-8",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "clientpointflow.link",
     "title": "ClientPoint | We Make it Easy for People to do Business with You",
     "business_name": "",
@@ -1729,31 +1755,6 @@
       "YouTube",
       "eLand",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "hkbcpas.com",
-    "title": "Home | Hummingbird, King & Butler CPAs & Advisors, LLC",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 13060,
-    "crawled_at": "2026-04-17T21:14:20.00127041Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Cloudinary",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "QUIC",
-      "RightSignature",
-      "Tailwind CSS",
-      "UTF-8",
-      "reCAPTCHA"
     ]
   }
 ]
