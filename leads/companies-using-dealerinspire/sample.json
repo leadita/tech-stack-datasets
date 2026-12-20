@@ -1,5 +1,37 @@
 [
   {
+    "domain": "automaxxwindsor.ca",
+    "title": "AutoMAXX Windsor | Dealership in Windsor",
+    "business_name": "AutoMAXX Windsor",
+    "country": "CAN",
+    "seo_score": 82,
+    "tech_spend": 33687,
+    "crawled_at": "2026-12-19T16:37:24.668888815Z",
+    "technologies": [
+      "501c3 Status Nonprofit",
+      "Alternate Protocol",
+      "DealerInspire",
+      "DealerSites",
+      "Express",
+      "Fastly",
+      "Font Awesome",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "ISO/IEC 8859",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "cronicautogroup.com",
     "title": "LeadLasso — Solutions that Convert",
     "business_name": "",
@@ -904,38 +936,6 @@
       "Unsplash",
       "WordPress",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "servicemaxxwindsor.ca",
-    "title": "AutoMAXX Windsor | Dealership in Windsor",
-    "business_name": "AutoMAXX Windsor",
-    "country": "CAN",
-    "seo_score": 82,
-    "tech_spend": 33687,
-    "crawled_at": "2026-11-18T04:09:39.435181039Z",
-    "technologies": [
-      "501c3 Status Nonprofit",
-      "Alternate Protocol",
-      "DealerInspire",
-      "DealerSites",
-      "Express",
-      "Fastly",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "ISO/IEC 8859",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8"
     ]
   },
   {
