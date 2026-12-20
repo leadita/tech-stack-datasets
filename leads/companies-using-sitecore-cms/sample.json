@@ -1,12 +1,42 @@
 [
   {
-    "domain": "blueskyproperties.ca",
+    "domain": "firstqualitytissue.com",
+    "title": "Make Things Better™ | First Quality",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 65,
+    "tech_spend": 180700,
+    "crawled_at": "2026-12-20T04:45:08.46191048Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "ArvanCloud",
+      "AutoComplete",
+      "Brightcove",
+      "Bulma",
+      "Fastly",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Line2",
+      "Microsoft Azure",
+      "Sitecore CMS",
+      "Tailwind CSS",
+      "UTF-8",
+      "Visual Studio",
+      "YouTube",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "rowebybosaproperties.com",
     "title": "Bosa Properties Inc",
     "business_name": "IPB Group",
     "country": "CAN",
-    "seo_score": 75,
+    "seo_score": 65,
     "tech_spend": 154946,
-    "crawled_at": "2026-12-19T07:48:20.103124915Z",
+    "crawled_at": "2026-12-19T16:37:24.69811052Z",
     "technologies": [
       "Alternate Protocol",
       "AppNexus Direct",
@@ -39,6 +69,37 @@
       "Vimeo CDN",
       "YouTube",
       "shadcn ui"
+    ]
+  },
+  {
+    "domain": "dentalimplantreading.com",
+    "title": "Oral Surgery in Allentown, Bethlehem, Easton & Beyond",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 183497,
+    "crawled_at": "2026-12-19T14:40:34.774044732Z",
+    "technologies": [
+      "501c3 Status Nonprofit",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Material Design Icons",
+      "Sitecore CMS",
+      "Twitter Ads",
+      "UTF-8",
+      "University or College",
+      "Usablenet",
+      "Vector Internet Services",
+      "Vimeo",
+      "Wufoo",
+      "YouTube"
     ]
   },
   {
@@ -3042,37 +3103,6 @@
     ]
   },
   {
-    "domain": "oralsurgerynazareth.com",
-    "title": "Oral Surgery in Allentown, Bethlehem, Easton & Beyond",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 183497,
-    "crawled_at": "2026-11-18T00:01:40.961872982Z",
-    "technologies": [
-      "501c3 Status Nonprofit",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Material Design Icons",
-      "Sitecore CMS",
-      "Twitter Ads",
-      "UTF-8",
-      "University or College",
-      "Usablenet",
-      "Vector Internet Services",
-      "Vimeo",
-      "Wufoo",
-      "YouTube"
-    ]
-  },
-  {
     "domain": "dur.travel",
     "title": "Hajj & Umrah Packages | Dur Hajj & Umrah",
     "business_name": "",
@@ -4397,36 +4427,6 @@
       "University or College",
       "Visual Studio",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "firstqualitytowels.com",
-    "title": "Make Things Better™ | First Quality",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 55,
-    "tech_spend": 57116,
-    "crawled_at": "2026-11-03T08:04:18.276322874Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "ArvanCloud",
-      "AutoComplete",
-      "Brightcove",
-      "Bulma",
-      "Fastly",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Line2",
-      "Microsoft Azure",
-      "Sitecore CMS",
-      "Tailwind CSS",
-      "UTF-8",
-      "Visual Studio",
-      "YouTube",
-      "jsDelivr"
     ]
   },
   {
