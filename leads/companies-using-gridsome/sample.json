@@ -1,5 +1,59 @@
 [
   {
+    "domain": "dfbrown.dev",
+    "title": "Work Hard, Live Passionately - Work Hard, Live Passionately",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 99,
+    "crawled_at": "2026-12-20T19:14:57.23992261Z",
+    "technologies": [
+      "Bulma",
+      "Content Delivery Network",
+      "DAV",
+      "Formspree",
+      "GitHub Hosting",
+      "Gridsome",
+      "License Buttons",
+      "Material Design Icons",
+      "Netlify",
+      "PHP",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "g30.be",
+    "title": "Association of architects - G30",
+    "business_name": "",
+    "country": "BEL",
+    "seo_score": 52,
+    "tech_spend": 3,
+    "crawled_at": "2026-12-20T16:17:49.804358659Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Netlify",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "joncflint.com",
+    "title": "Home | FJ",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": "",
+    "crawled_at": "2026-12-20T04:21:36.114314133Z",
+    "technologies": [
+      "GZIP Module",
+      "Gridsome",
+      "Nginx",
+      "Ubuntu"
+    ]
+  },
+  {
     "domain": "adamjlev.com",
     "title": "Adam LeVasseur | adamjlev.com",
     "business_name": "",
@@ -11890,64 +11944,6 @@
       "UTF-8",
       "WordPress SEO Structured Data Schema Plugin",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "conwince.de",
-    "title": "- Conwince",
-    "business_name": "",
-    "country": "",
-    "seo_score": 40,
-    "tech_spend": 20000,
-    "crawled_at": "2026-04-20T10:38:19.986562886Z",
-    "technologies": [
-      "Apache",
-      "DAV",
-      "Gridsome",
-      "K2F",
-      "SMC",
-      "Tailwind CSS",
-      "Unix"
-    ]
-  },
-  {
-    "domain": "reubenjohn.com",
-    "title": "Home - Reuben Koppenheffer - Web Developer",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 1251,
-    "crawled_at": "2026-04-19T22:29:19.98586478Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Financial Services Guide",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Idaq",
-      "Netlify",
-      "No-Q",
-      "Python",
-      "Subversion",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "asw.io",
-    "title": "Home - asw.io",
-    "business_name": "",
-    "country": "",
-    "seo_score": 35,
-    "tech_spend": 84,
-    "crawled_at": "2026-04-19T22:17:44.401604078Z",
-    "technologies": [
-      "Gridsome",
-      "Nginx",
-      "Python",
-      "Tailwind CSS",
-      "Unsplash"
     ]
   }
 ]

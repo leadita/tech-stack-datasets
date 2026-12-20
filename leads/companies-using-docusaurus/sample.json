@@ -1,5 +1,49 @@
 [
   {
+    "domain": "clientwire.com",
+    "title": "Hello from Wire | Wire",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 4123,
+    "crawled_at": "2026-12-20T15:55:03.443514485Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "CloudFront",
+      "Content Delivery Network",
+      "Cybot",
+      "Docusaurus",
+      "GZIP Module",
+      "Matomo",
+      "Perl",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "domain": "miltykh.com",
+    "title": "Home | Ilias Miltiadis, Researcher",
+    "business_name": "",
+    "country": "RUS",
+    "seo_score": 57,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-19T23:20:10.916637439Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Perl",
+      "UTF-8",
+      "University or College"
+    ]
+  },
+  {
     "domain": "freesewing.org",
     "title": "Free Bespoke Sewing Patterns | FreeSewing",
     "business_name": "",
@@ -2461,30 +2505,6 @@
       "Tailwind CSS",
       "UTF-8",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "clientwire.net",
-    "title": "Hello from Wire | Wire",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 66,
-    "crawled_at": "2026-11-08T22:36:23.817813917Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Amazon S3 CDN",
-      "CloudFront",
-      "Content Delivery Network",
-      "Cybot",
-      "Docusaurus",
-      "GZIP Module",
-      "Matomo",
-      "Perl",
-      "Tailwind CSS"
     ]
   },
   {
@@ -12596,26 +12616,6 @@
       "University or College",
       "Vector Internet Services",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "simpleofac.com",
-    "title": "Welcome to SimpleOFAC Compliance Platform | SimpleOFAC Compliance Platform",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 60,
-    "crawled_at": "2026-04-25T21:37:02.338025062Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Docusaurus",
-      "OpenSSL",
-      "Oracle Cloud",
-      "Perl",
-      "Python",
-      "Tailwind CSS",
-      "UTF-8"
     ]
   }
 ]
