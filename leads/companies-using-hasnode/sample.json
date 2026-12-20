@@ -1,5 +1,32 @@
 [
   {
+    "domain": "itsfranciscoluna.com",
+    "title": "Francisco Luna",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 72,
+    "tech_spend": 10888,
+    "crawled_at": "2026-12-20T09:28:33.824226155Z",
+    "technologies": [
+      "Cisco/Arrowpoint Content Service Switch",
+      "Cloudflare",
+      "Cloudflare Workers",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Hasnode",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Nginx",
+      "Python",
+      "Radix UI",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vector Internet Services",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "nandinibajaj.me",
     "title": "Nandini Bajaj | AI Engineer",
     "business_name": "",
@@ -11197,24 +11224,6 @@
       "UTF-8",
       "Wantedly",
       "about.me"
-    ]
-  },
-  {
-    "domain": "sandeepdev.space",
-    "title": "Sandeep | FullStack Developer",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": "",
-    "crawled_at": "2026-04-17T19:26:43.390675732Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Hasnode",
-      "Next.js",
-      "Pleroma",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
