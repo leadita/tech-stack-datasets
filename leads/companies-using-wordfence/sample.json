@@ -1,5 +1,31 @@
 [
   {
+    "domain": "easyhaullogistics.com",
+    "title": "Easy-Haul Logistics Logistics Made Easy - Delivering for you",
+    "business_name": "Logistics Made Easy Easy-Haul Logistics",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 386,
+    "crawled_at": "2026-12-20T05:04:06.694085741Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Blocksy",
+      "EmbedPress",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Perl",
+      "Stackable Page Builder Gutenberg Blocks",
+      "Theme In WP",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "Wordfence"
+    ]
+  },
+  {
     "domain": "perfectstamps.co.za",
     "title": "Home - Perfect Stamps",
     "business_name": "",
