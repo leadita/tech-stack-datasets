@@ -1,5 +1,101 @@
 [
   {
+    "domain": "djangoadventure.fr",
+    "title": "Django Adventure by Peugeot Scooter",
+    "business_name": "",
+    "country": "FRA",
+    "seo_score": 72,
+    "tech_spend": 2448,
+    "crawled_at": "2026-12-20T08:04:46.748518601Z",
+    "technologies": [
+      "Apache",
+      "Brevo",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Django",
+      "Facebook Embedded Posts",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Reseller",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "YouTube",
+      "reCAPTCHA",
+      "taggbox"
+    ]
+  },
+  {
+    "domain": "battleborngaragedoor.com",
+    "title": "Battle Born Garage Door | Installation and Repairs in Nevada",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2268,
+    "crawled_at": "2026-12-20T05:38:32.307599041Z",
+    "technologies": [
+      "B12",
+      "Better Lead Generation Services",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "innorisk.ca",
+    "title": "InnoRisk Inc. - Home",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 72,
+    "tech_spend": 3076,
+    "crawled_at": "2026-12-20T00:34:38.267440095Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "IcoMoon",
+      "NFOrce Internet",
+      "QUIC"
+    ]
+  },
+  {
+    "domain": "caballeroandassociatesrealty.com",
+    "title": "Caballero & Associates Realty - Home",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 16576,
+    "crawled_at": "2026-12-19T23:53:50.901898099Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Fireblade",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "QUIC"
+    ]
+  },
+  {
     "domain": "djmproductsolutions.com",
     "title": "DJM Product Development Solutions - Business Consultant",
     "business_name": "",
@@ -606,28 +702,6 @@
       "Share Link",
       "Twitter Ads",
       "University or College"
-    ]
-  },
-  {
-    "domain": "caballero-realty.com",
-    "title": "Caballero & Associates Realty - Home",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 16576,
-    "crawled_at": "2026-12-07T23:51:40.793744536Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fireblade",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "IcoMoon",
-      "QUIC"
     ]
   },
   {
@@ -7783,79 +7857,6 @@
       "Vector Internet Services",
       "jsDelivr",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "djangoadventure.fr",
-    "title": "Django Adventure by Peugeot Scooter",
-    "business_name": "",
-    "country": "FRA",
-    "seo_score": 72,
-    "tech_spend": 2448,
-    "crawled_at": "2026-04-18T02:26:20.009138394Z",
-    "technologies": [
-      "Brevo",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Django",
-      "Facebook Embedded Posts",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Reseller",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "YouTube",
-      "reCAPTCHA",
-      "taggbox"
-    ]
-  },
-  {
-    "domain": "battleborngaragedoor.com",
-    "title": "Battle Born Garage Door | Installation and Repairs in Nevada",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-18T01:30:13.750612604Z",
-    "technologies": [
-      "B12",
-      "Better Lead Generation Services",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "innorisk.ca",
-    "title": "InnoRisk Inc. - Home",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 72,
-    "tech_spend": 3076,
-    "crawled_at": "2026-04-17T23:32:20.029615217Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "IcoMoon",
-      "NFOrce Internet",
-      "QUIC"
     ]
   }
 ]
