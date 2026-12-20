@@ -1,32 +1,15 @@
 [
   {
-    "domain": "cloudca.co.za",
-    "title": "Cloud CA | Technology for professional teams, set up properly",
+    "domain": "cancundigitalbank.com",
+    "title": "Cancún Digital Bank | Compare Digital Banks & Accounts",
     "business_name": "",
-    "country": "ZAF",
-    "seo_score": 67,
-    "tech_spend": 1080,
-    "crawled_at": "2026-12-19T10:02:15.759934184Z",
-    "technologies": [
-      "Apache",
-      "Astro",
-      "Dext",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Perl",
-      "Xero"
-    ]
-  },
-  {
-    "domain": "tbilisidigitalbank.com",
-    "title": "Tbilisi Digital Bank | Compare Digital Banks & Accounts",
-    "business_name": "",
-    "country": "GEO",
+    "country": "MEX",
     "seo_score": 77,
-    "tech_spend": 24139,
-    "crawled_at": "2026-12-19T03:22:22.676207331Z",
+    "tech_spend": 29139,
+    "crawled_at": "2026-12-20T04:33:00.72395953Z",
     "technologies": [
       "Alternate Protocol",
+      "Cisco/Arrowpoint Content Service Switch",
       "Coinbase",
       "Content Delivery Network",
       "Crypto.com",
@@ -48,6 +31,24 @@
       "Trezor",
       "UTF-8",
       "Vercel"
+    ]
+  },
+  {
+    "domain": "cloudca.co.za",
+    "title": "Cloud CA | Technology for professional teams, set up properly",
+    "business_name": "",
+    "country": "ZAF",
+    "seo_score": 67,
+    "tech_spend": 1080,
+    "crawled_at": "2026-12-19T10:02:15.759934184Z",
+    "technologies": [
+      "Apache",
+      "Astro",
+      "Dext",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "Perl",
+      "Xero"
     ]
   },
   {

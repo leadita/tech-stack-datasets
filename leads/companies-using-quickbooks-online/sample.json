@@ -9950,30 +9950,5 @@
       "Vector Internet Services",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "internetadminportal.com",
-    "title": "Login – IAP",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 611,
-    "crawled_at": "2026-04-17T22:50:20.006128174Z",
-    "technologies": [
-      "501c3 Status Nonprofit",
-      "AWS WAF Challenge",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Amazon S3 CDN",
-      "CloudFront",
-      "Content Delivery Network",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "Line2",
-      "QuickBooks Online",
-      "UTF-8",
-      "University or College"
-    ]
   }
 ]
