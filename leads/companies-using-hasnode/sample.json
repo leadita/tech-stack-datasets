@@ -1,5 +1,38 @@
 [
   {
+    "domain": "sayt-rf.ru",
+    "title": "Website Catalog",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 27754,
+    "crawled_at": "2026-12-21T08:11:56.728391359Z",
+    "technologies": [
+      "Azion",
+      "BLR",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "DAV",
+      "Flat Icon",
+      "Flip",
+      "GZIP Module",
+      "Hasnode",
+      "Linktree",
+      "Nginx",
+      "PHP",
+      "QUIC",
+      "RM Education",
+      "Scholastica",
+      "Telegram",
+      "Trustami",
+      "Tumblr",
+      "UTF-8",
+      "Wantedly",
+      "about.me"
+    ]
+  },
+  {
     "domain": "itsfranciscoluna.com",
     "title": "Francisco Luna",
     "business_name": "",
@@ -11191,39 +11224,6 @@
       "Tailwind CSS",
       "UTF-8",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "sayt-rf.ru",
-    "title": "Website Catalog",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 27754,
-    "crawled_at": "2026-04-18T12:17:20.009074301Z",
-    "technologies": [
-      "Azion",
-      "BLR",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "DAV",
-      "Flat Icon",
-      "Flip",
-      "GZIP Module",
-      "Hasnode",
-      "Linktree",
-      "Nginx",
-      "PHP",
-      "QUIC",
-      "RM Education",
-      "Scholastica",
-      "Telegram",
-      "Trustami",
-      "Tumblr",
-      "UTF-8",
-      "Wantedly",
-      "about.me"
     ]
   }
 ]
