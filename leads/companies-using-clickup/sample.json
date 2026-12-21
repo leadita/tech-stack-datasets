@@ -1,5 +1,74 @@
 [
   {
+    "domain": "hsconsulting.co.nz",
+    "title": "HS Consulting (HSC)",
+    "business_name": "",
+    "country": "NZL",
+    "seo_score": 62,
+    "tech_spend": 4860,
+    "crawled_at": "2026-12-21T17:57:48.119583901Z",
+    "technologies": [
+      "CDN JS",
+      "ClickUp",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Google",
+      "Google Cloud CDN",
+      "Google My Business",
+      "NFOrce Internet",
+      "Nginx",
+      "Pico CSS",
+      "QUIC",
+      "SiteW"
+    ]
+  },
+  {
+    "domain": "westngn.org",
+    "title": "WestNGN | Closing the Digital Divide in WNC",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 120077,
+    "crawled_at": "2026-12-21T12:17:57.307770856Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "ClickUp",
+      "Cloudflare",
+      "Content Delivery Network",
+      "DAV",
+      "DC74",
+      "Express",
+      "Fireblade",
+      "FormSubmit",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Related Website Sites",
+      "Hexo",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Microsoft 365",
+      "NFOrce Internet",
+      "PWA",
+      "Perl",
+      "Pico CSS",
+      "QUIC",
+      "SMC",
+      "Seflow Italy",
+      "Sentry",
+      "SiteW",
+      "Thank You",
+      "UTF-8",
+      "Vector Internet Services",
+      "WP Booking Calendar",
+      "Wix",
+      "Wix Media",
+      "mlcom"
+    ]
+  },
+  {
     "domain": "northamericansynthetics.us",
     "title": "AMSOIL Synthetic Oil in Birmingham, MO | North American Synthetics",
     "business_name": "AMSOIL INC.",
@@ -14490,29 +14559,6 @@
     ]
   },
   {
-    "domain": "connectbuncombeonline.org",
-    "title": "Connect Buncombe Online",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 19152,
-    "crawled_at": "2026-05-23T10:11:19.997738226Z",
-    "technologies": [
-      "ClickUp",
-      "GitHub Hosting",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Line2",
-      "PWA",
-      "QUIC",
-      "UTF-8",
-      "Wangsu",
-      "Website Tonight"
-    ]
-  },
-  {
     "domain": "avivapsych.com",
     "title": "Aviva Psychology Services is located in Boston, MA",
     "business_name": "",
@@ -18807,25 +18853,6 @@
       "Wix",
       "Wix Media",
       "mlcom"
-    ]
-  },
-  {
-    "domain": "nexrad.dev",
-    "title": "Nexrad - Your senior product engineering partner",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 1080,
-    "crawled_at": "2026-05-07T22:08:19.99650919Z",
-    "technologies": [
-      "ClickUp",
-      "Content Delivery Network",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Next.js",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
