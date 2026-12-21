@@ -1,5 +1,27 @@
 [
   {
+    "domain": "cvecho.com",
+    "title": "CV. ECHO Main Page",
+    "business_name": "",
+    "country": "IDN",
+    "seo_score": 72,
+    "tech_spend": 6028,
+    "crawled_at": "2026-12-21T13:44:56.344327892Z",
+    "technologies": [
+      "DatoCMS",
+      "Gatsby JS",
+      "GitHub Hosting",
+      "Google My Business",
+      "HostGator",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "Parallels Plesk Panel",
+      "Tailwind CSS",
+      "Visual Studio",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "111w57th.com",
     "title": "111 West 57th Street",
     "business_name": "",
@@ -14624,31 +14646,6 @@
       "Tailwind CSS",
       "UTF-8",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "ellicottvilleny.com",
-    "title": "Homepage - Ellicottville, NY",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 3384,
-    "crawled_at": "2026-05-26T19:54:50.381285905Z",
-    "technologies": [
-      "Astro",
-      "Constant Contact",
-      "Content Delivery Network",
-      "DatoCMS",
-      "ElementUI",
-      "Gambling Content",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "MediaMath",
-      "Netlify",
-      "Plausible Analytics",
-      "Tailwind CSS",
-      "YouTube"
     ]
   }
 ]
