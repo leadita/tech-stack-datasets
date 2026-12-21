@@ -1,5 +1,73 @@
 [
   {
+    "domain": "rawiwater.sa",
+    "title": "راوي الخير",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 30159,
+    "crawled_at": "2026-12-21T03:43:04.609483539Z",
+    "technologies": [
+      "Apache",
+      "Cart.com",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "OpenCart",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "smlocksmiths.co.uk",
+    "title": "SM Locksmiths",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 78160,
+    "crawled_at": "2026-12-21T00:19:08.195654481Z",
+    "technologies": [
+      "Cart.com",
+      "Formilla",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "Nginx",
+      "OpenCart",
+      "Pico CSS",
+      "QUIC",
+      "Trustpilot Reviews for WordPress",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "gastrogrupa.lv",
+    "title": "gastrogrupa.lv",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 30259,
+    "crawled_at": "2026-12-20T19:56:51.880121866Z",
+    "technologies": [
+      "Cart.com",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "Microsoft Azure Blob Storage",
+      "Nginx",
+      "OpenCart",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "lipalapa.ee",
     "title": "Lipa-Lapa",
     "business_name": "",
@@ -6004,22 +6072,6 @@
       "Tailwind CSS",
       "UTF-8",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "bnali.com",
-    "title": "Ali BinAli Holding",
-    "business_name": "",
-    "country": "JPN",
-    "seo_score": 52,
-    "tech_spend": 30000,
-    "crawled_at": "2026-11-05T03:57:24.086993253Z",
-    "technologies": [
-      "Apache",
-      "Cart.com",
-      "GZIP Module",
-      "OpenCart",
-      "UTF-8"
     ]
   },
   {
@@ -12298,59 +12350,6 @@
       "Tailwind CSS",
       "TemplateMela",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "ceramofasad.ru",
-    "title": "Компания «КерамоФасад» поставщик немецкого клинкера и прочих отделочных материалов. - Компания «ТД КерамоФасад» поставщик российского, беларусского, иранского, польского, немецкого, испанского клинкера и прочих отделочных материалов.",
-    "business_name": "",
-    "country": "RUS",
-    "seo_score": 72,
-    "tech_spend": 83440,
-    "crawled_at": "2026-09-18T15:41:30.79134001Z",
-    "technologies": [
-      "ADFOX",
-      "Cart.com",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "OpenCart",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Yandex Hosting",
-      "Yandex Metrika",
-      "YouTube",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "ovalpet.com.ua",
-    "title": "Oval Pet Food Limited",
-    "business_name": "",
-    "country": "UKR",
-    "seo_score": 72,
-    "tech_spend": 75110,
-    "crawled_at": "2026-09-18T15:33:13.700543633Z",
-    "technologies": [
-      "Cart.com",
-      "Express",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "TemplateMela",
-      "UTF-8",
-      "WhatsApp Sharing",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]
