@@ -1,5 +1,27 @@
 [
   {
+    "domain": "shira.app",
+    "title": "Shira",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 1500,
+    "crawled_at": "2026-12-21T08:37:35.070198938Z",
+    "technologies": [
+      "501c3 Status Nonprofit",
+      "Alternate Protocol",
+      "Docusaurus",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Tag Manager",
+      "NFOrce Internet",
+      "Nginx",
+      "Perl",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "clientwire.com",
     "title": "Hello from Wire | Wire",
     "business_name": "",
@@ -12588,34 +12610,6 @@
       "University or College",
       "Vercel",
       "uPress"
-    ]
-  },
-  {
-    "domain": "geoda.us",
-    "title": "GeoDa - An Introduction to Spatial Data Science | GeoDa",
-    "business_name": "",
-    "country": "JPN",
-    "seo_score": 72,
-    "tech_spend": 12400,
-    "crawled_at": "2026-04-26T00:05:19.998637113Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Content Delivery Network",
-      "DAV",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Tag Manager",
-      "PHP",
-      "Perl",
-      "Python",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "YouTube"
     ]
   }
 ]

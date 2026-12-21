@@ -1,5 +1,37 @@
 [
   {
+    "domain": "ramirezwilliam.com",
+    "title": "William Ramirez - Graphic Design and Modern Website Development",
+    "business_name": "",
+    "country": "DOM",
+    "seo_score": 77,
+    "tech_spend": 78097,
+    "crawled_at": "2026-12-21T13:44:56.34146959Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Bulma",
+      "CloudFront",
+      "Content Delivery Network",
+      "DAV",
+      "Font Awesome",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Gridsome",
+      "K2F",
+      "Netlify",
+      "No-Q",
+      "PHP",
+      "SMC",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "dfbrown.dev",
     "title": "Work Hard, Live Passionately - Work Hard, Live Passionately",
     "business_name": "",
@@ -11917,33 +11949,6 @@
       "Gridsome",
       "Instagram Follow Button",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "elitecanines.com.au",
-    "title": "Dog Training Sunshine Coast | Elite Canines",
-    "business_name": "Elite Canine Training & Behaviour",
-    "country": "AUS",
-    "seo_score": 82,
-    "tech_spend": 7264,
-    "crawled_at": "2026-04-20T17:56:20.012616184Z",
-    "technologies": [
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Gridsome",
-      "Idaq",
-      "Netlify",
-      "PWA",
-      "Sanity",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "jsDelivr"
     ]
   }
 ]
