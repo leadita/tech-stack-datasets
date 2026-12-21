@@ -1,5 +1,37 @@
 [
   {
+    "domain": "lwvcentrecounty.org",
+    "title": "League of Women Voters of Centre County",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 28109,
+    "crawled_at": "2026-12-21T10:37:44.604967565Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Coming Soon Page",
+      "Express",
+      "Financial Services Guide",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "JotForm",
+      "Kaltura",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SMC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "University or College",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube",
+      "Zoom Video Conferencing",
+      "eLand"
+    ]
+  },
+  {
     "domain": "thirdeyethreads.com",
     "title": "Third Eye Threads",
     "business_name": "Third Eye Threads",
@@ -18391,38 +18423,6 @@
       "WF Cookie Consent",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "lwvcentrecounty.org",
-    "title": "League of Women Voters of Centre County",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 13109,
-    "crawled_at": "2026-04-18T13:23:19.993740839Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "DAV",
-      "Express",
-      "Financial Services Guide",
-      "GZIP Module",
-      "JotForm",
-      "Kaltura",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Twitter Ads",
-      "UTF-8",
-      "University or College",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube",
-      "Zoom",
-      "Zoom Video Conferencing",
-      "eLand"
     ]
   }
 ]
