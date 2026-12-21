@@ -5503,37 +5503,5 @@
       "WordPress Related Posts",
       "mlcom"
     ]
-  },
-  {
-    "domain": "sagesolutionsnek.com",
-    "title": "Sage Solutions NEK",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 26252,
-    "crawled_at": "2026-04-18T16:04:18.025530898Z",
-    "technologies": [
-      "Accordion Blocks",
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Express",
-      "FormSubmit",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "Newsletter for Wordpress",
-      "Pico CSS",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "TherapyNotes",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
-    ]
   }
 ]
