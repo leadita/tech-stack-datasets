@@ -1,5 +1,35 @@
 [
   {
+    "domain": "cfoonspeeddial.com",
+    "title": "CFO on Speeddial",
+    "business_name": "CFO on Speeddial",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 81498,
+    "crawled_at": "2026-12-21T03:07:27.268537868Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "ConvertBox",
+      "Express",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Medium",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "Vector Internet Services",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "commercialpools.co.nz",
     "title": "Commercial Pool Company - Construction, Refurbishment & Cleaning",
     "business_name": "Wellington Pool Services",
@@ -22423,45 +22453,6 @@
       "eLand",
       "jQuery",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "divinedesertdestination.com",
-    "title": "New Divine Desert Retreat wt. Pool & Spa: Book Direct for Exclusive Deals | Divine Desert Destination",
-    "business_name": "",
-    "country": "ZAF",
-    "seo_score": 77,
-    "tech_spend": 4247,
-    "crawled_at": "2026-05-17T17:56:19.999225212Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Astra Theme",
-      "Beaver Builder Lite",
-      "Book Direct",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "ConvertBox",
-      "EmbedPress",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "PHP",
-      "QUIC",
-      "Theme In WP",
-      "TruConversion",
-      "UTF-8",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Related Posts",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]
