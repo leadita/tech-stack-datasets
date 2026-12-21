@@ -33480,37 +33480,5 @@
       "eLand",
       "shadcn ui"
     ]
-  },
-  {
-    "domain": "ps4k.org",
-    "title": "Patrick Schmidt for US Senate – Patrick Schmidt is a former U.S. Naval Intelligence Officer running to represent Kansas in the US Senate",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 35855,
-    "crawled_at": "2026-04-18T10:20:19.999958401Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Fastly",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "Iterable",
-      "PHP",
-      "SAS",
-      "Theme In WP",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube",
-      "jQuery",
-      "jsDelivr"
-    ]
   }
 ]
