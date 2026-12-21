@@ -2516,32 +2516,5 @@
       "reCAPTCHA",
       "shadcn ui"
     ]
-  },
-  {
-    "domain": "globalcareltd.com",
-    "title": "Prospect House | Care Home | Barnsley",
-    "business_name": "Global Care Ltd",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 3180,
-    "crawled_at": "2026-04-18T16:29:19.985862094Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Elementor",
-      "EmbedPress",
-      "Freshteam",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Hello Elementor",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Table Addons for Elementor",
-      "UTF-8",
-      "WP Engine",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
-    ]
   }
 ]
