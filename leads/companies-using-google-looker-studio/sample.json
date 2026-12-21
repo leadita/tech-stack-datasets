@@ -1,5 +1,35 @@
 [
   {
+    "domain": "midstatebrewcrew.com",
+    "title": "Middle Tennessee's own brewclub",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 65,
+    "tech_spend": 3419,
+    "crawled_at": "2026-12-20T13:17:27.449317677Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Beaver Builder Lite",
+      "Cloudflare",
+      "Content Delivery Network",
+      "EmbedPress",
+      "GoDaddy",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Looker Studio",
+      "Newsletter for Wordpress",
+      "PHP",
+      "The Events Calendar",
+      "Theme In WP",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "motusvehiclesolutions.com",
     "title": "Motus Vehicle Solutions Vehicle Solutions - Comprehensive Commercial Vehicle Support",
     "business_name": "Motus",
