@@ -1,5 +1,36 @@
 [
   {
+    "domain": "firstchurchls.org",
+    "title": "Welcome to First Presbyterian Church of Lee’s Summit",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 4842,
+    "crawled_at": "2026-12-20T19:34:19.214297179Z",
+    "technologies": [
+      "Amazon",
+      "Amazon API Gateway",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "CloudFront",
+      "Content Delivery Network",
+      "Create React App",
+      "DAV",
+      "Financial Services Guide",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Forms",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Line2",
+      "Pleroma",
+      "Storyblocks",
+      "Styled Components"
+    ]
+  },
+  {
     "domain": "shinraitechnologies.io",
     "title": "Shinrai Technologies | AWS, Snowflake & Informatica Partner",
     "business_name": "Shinrai Technologies",
@@ -18212,35 +18243,6 @@
       "Tailwind CSS",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "dkarki.com.np",
-    "title": "Welcome To My World",
-    "business_name": "",
-    "country": "NPL",
-    "seo_score": 60,
-    "tech_spend": 1419,
-    "crawled_at": "2026-05-17T01:02:19.972091377Z",
-    "technologies": [
-      "Amazon API Gateway",
-      "Apache",
-      "BootstrapMade",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Heroku",
-      "IcoMoon",
-      "Netlify",
-      "Python",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "jQuery"
     ]
   }
 ]
