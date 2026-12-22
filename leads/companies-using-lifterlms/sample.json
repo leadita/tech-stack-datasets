@@ -1,5 +1,41 @@
 [
   {
+    "domain": "vm-consultants.com",
+    "title": "Value Management Consultants LLC",
+    "business_name": "Value Management Consultants",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 17282,
+    "crawled_at": "2026-12-22T11:29:31.984816654Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Angular",
+      "Content Delivery Network",
+      "Corporate Governance and Regulatory Compliance",
+      "Divi",
+      "Elegant Themes",
+      "EmbedPress",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "LifterLMS",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "PHP",
+      "Pagekit",
+      "Sapper",
+      "Smush Image Optimization",
+      "Theme In WP",
+      "UTF-8",
+      "Woo Themes",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "smebanking.club",
     "title": "SME Banking Club | Magazine | We believe in SME",
     "business_name": "",
@@ -17492,41 +17528,6 @@
       "YouTube",
       "jQuery",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "vm-consultants.com",
-    "title": "Value Management Consultants LLC",
-    "business_name": "Value Management Consultants",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 17282,
-    "crawled_at": "2026-04-18T23:23:20.01081584Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Corporate Governance and Regulatory Compliance",
-      "Divi",
-      "Elegant Themes",
-      "EmbedPress",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "LifterLMS",
-      "LiteSpeed",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PHP",
-      "Pagekit",
-      "Sapper",
-      "Smush Image Optimization",
-      "Theme In WP",
-      "UTF-8",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]
