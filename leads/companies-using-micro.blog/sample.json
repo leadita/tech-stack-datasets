@@ -1,5 +1,24 @@
 [
   {
+    "domain": "nezteb.com",
+    "title": "Noah Betzen",
+    "business_name": "",
+    "country": "",
+    "seo_score": 37,
+    "tech_spend": 260,
+    "crawled_at": "2026-12-21T15:39:50.433804198Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "GitHub Hosting",
+      "Hugo",
+      "Micro.blog",
+      "Twitter Ads",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "ttk.me",
     "title": "Tantek Çelik",
     "business_name": "",
@@ -1250,25 +1269,6 @@
       "UTF-8",
       "University or College",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "betzen.io",
-    "title": "Noah Betzen",
-    "business_name": "",
-    "country": "",
-    "seo_score": 37,
-    "tech_spend": 260,
-    "crawled_at": "2026-11-10T12:41:31.987755251Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "GitHub Hosting",
-      "Hugo",
-      "Micro.blog",
-      "Twitter Ads",
-      "UTF-8",
-      "shadcn ui"
     ]
   },
   {
