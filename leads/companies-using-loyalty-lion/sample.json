@@ -789,44 +789,5 @@
       "itch.io",
       "jQuery"
     ]
-  },
-  {
-    "domain": "pureboost.com",
-    "title": "Clean Energy Drink Mix | No Sugar. No Surcralose. No Crash – Pureboost",
-    "business_name": "Pureboost",
-    "country": "GBR",
-    "seo_score": 82,
-    "tech_spend": 57400,
-    "crawled_at": "2026-04-18T22:33:26.612719251Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Amazon",
-      "Amazon CloudFront",
-      "Apture Linking Platform",
-      "Attentive",
-      "CDN JS",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Express",
-      "Google Related Website Sites",
-      "Gorgias",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Iubenda",
-      "Klaviyo",
-      "Loyalty Lion",
-      "Microdata for Google Shopping",
-      "Okendo",
-      "QUIC",
-      "Rebuy",
-      "Shopify",
-      "Shopify Collabs",
-      "Swell Rewards",
-      "UTF-8",
-      "hCaptcha",
-      "jsDelivr",
-      "reCAPTCHA"
-    ]
   }
 ]
