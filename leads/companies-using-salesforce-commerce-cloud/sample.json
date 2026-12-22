@@ -1,5 +1,37 @@
 [
   {
+    "domain": "savyo.ai",
+    "title": "Savyo - Style for LESS | Find similar styles at better price",
+    "business_name": "Savyo",
+    "country": "FRA",
+    "seo_score": 77,
+    "tech_spend": 503388,
+    "crawled_at": "2026-12-22T02:42:06.643865218Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Google",
+      "Google Analytics",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Pico CSS",
+      "Pleroma",
+      "Reddit Conversion Tracking",
+      "Salesforce Commerce Cloud",
+      "Shopify",
+      "Shopify Collabs",
+      "Tailwind CSS",
+      "UTF-8",
+      "VigLink",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "experts-expedite.com",
     "title": "EXPERTS EXPEDITE",
     "business_name": "",
@@ -15720,39 +15752,6 @@
       "Umbler",
       "Workable",
       "Yotpo",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "savyo.ai",
-    "title": "Savyo - Style for LESS | Find similar styles at better price",
-    "business_name": "Savyo",
-    "country": "FRA",
-    "seo_score": 72,
-    "tech_spend": 503388,
-    "crawled_at": "2026-04-18T19:50:19.985553606Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pico CSS",
-      "Pleroma",
-      "Reddit Conversion Tracking",
-      "Salesforce Commerce Cloud",
-      "Shopify",
-      "Shopify Collabs",
-      "Tailwind CSS",
-      "UTF-8",
-      "VigLink",
       "shadcn ui"
     ]
   }
