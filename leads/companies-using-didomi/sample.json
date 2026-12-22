@@ -1,5 +1,38 @@
 [
   {
+    "domain": "royalsorrento.com",
+    "title": "Home | Historic Sorrento hotel with pool | Grand Hotel Royal",
+    "business_name": "Grand Hotel Royal",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 23009,
+    "crawled_at": "2026-12-21T18:18:30.813729906Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Alternate Protocol",
+      "Booking Affiliate",
+      "Cloudflare",
+      "Content Delivery Network",
+      "Didomi",
+      "EmbedPress",
+      "Fireblade",
+      "GDPR Consent Management Platform",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Subversion",
+      "Theme In WP",
+      "UTF-8",
+      "WP Engine",
+      "WordPress",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "chargemap.com",
     "title": "Chargemap - charging stations for electric cars",
     "business_name": "Chargemap",
@@ -19753,42 +19786,6 @@
       "WF Cookie Consent",
       "YouTube",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "enzogregorysbirthday.com",
-    "title": "Evite: Online Invitations, Greeting Cards & Party Ideas",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": 14983,
-    "crawled_at": "2026-04-26T00:38:20.014446513Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Amazon WAF Blocked",
-      "Amazon Widgets",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Didomi",
-      "DoubleClick Bid Manager",
-      "GDPR Consent Management Platform",
-      "Gambling Content",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Hotjar",
-      "Microsoft 365",
-      "Perl",
-      "Prebid",
-      "QUIC",
-      "Rokt",
-      "UTF-8",
-      "eLand"
     ]
   }
 ]
