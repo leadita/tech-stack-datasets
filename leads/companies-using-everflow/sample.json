@@ -1,5 +1,57 @@
 [
   {
+    "domain": "cleansmileled.com",
+    "title": "Home | CleanSmile LED Kit",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 80,
+    "tech_spend": 23088,
+    "crawled_at": "2026-12-22T07:08:11.537108342Z",
+    "technologies": [
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Everflow",
+      "GZIP Module",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "QUIC",
+      "Tailwind CSS",
+      "Tidio",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "shopsleepconnection.com",
+    "title": "Home",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 75,
+    "tech_spend": 25956,
+    "crawled_at": "2026-12-21T23:33:06.223332748Z",
+    "technologies": [
+      "Advisory Board",
+      "Bulma",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Everflow",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "QUIC",
+      "StackPath",
+      "Tailwind CSS",
+      "Tidio",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "crazybulk.in",
     "title": "CrazyBulk.in",
     "business_name": "CrazyBulk.in",
@@ -7410,30 +7462,6 @@
       "Storyblocks",
       "UTF-8",
       "jQuery",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "cleansmileled.com",
-    "title": "Home | CleanSmile LED Kit",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 23088,
-    "crawled_at": "2026-04-18T21:38:19.997382282Z",
-    "technologies": [
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Everflow",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "QUIC",
-      "Tailwind CSS",
-      "Tidio",
-      "UTF-8",
       "jsDelivr"
     ]
   }
