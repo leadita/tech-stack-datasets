@@ -1,5 +1,33 @@
 [
   {
+    "domain": "ocean.uk",
+    "title": "Credit Cards, Personal & Secured Loans & Remortgages | Ocean Finance®",
+    "business_name": "Ocean Finance",
+    "country": "GBR",
+    "seo_score": 87,
+    "tech_spend": 9106,
+    "crawled_at": "2026-12-21T23:45:23.913691596Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "ButterCMS",
+      "CloudFront",
+      "Cloudflare",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "DAV",
+      "Feefo",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Nuxt.js",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "joelovesmdneo.com",
     "title": "Shop MDHearing's Tiny Rechargeable Hearing Aids",
     "business_name": "",
