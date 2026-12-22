@@ -1,5 +1,32 @@
 [
   {
+    "domain": "invopps.com",
+    "title": "Invus Opportunities",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 47312,
+    "crawled_at": "2026-12-22T12:22:06.684511435Z",
+    "technologies": [
+      "Astro",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "DAV",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Housecall Pro",
+      "IcoMoon",
+      "Practice Fusion",
+      "Socure",
+      "SplashThat",
+      "Taboola Direct",
+      "Taboola Reseller",
+      "Tailwind CSS",
+      "UTF-8",
+      "ezCater"
+    ]
+  },
+  {
     "domain": "medreceptionist.com",
     "title": "AI Medical Receptionist for Clinics | MedReceptionist",
     "business_name": "MedReceptionist",
@@ -975,33 +1002,6 @@
       "WordPress Multisite",
       "YouTube",
       "eClinicalWorks"
-    ]
-  },
-  {
-    "domain": "ifanyc.com",
-    "title": "Invus Opportunities",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 47312,
-    "crawled_at": "2026-08-01T00:57:12.655071117Z",
-    "technologies": [
-      "Astro",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "DAV",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Housecall Pro",
-      "IcoMoon",
-      "Practice Fusion",
-      "Socure",
-      "SplashThat",
-      "Taboola Direct",
-      "Taboola Reseller",
-      "Tailwind CSS",
-      "UTF-8",
-      "ezCater"
     ]
   },
   {
