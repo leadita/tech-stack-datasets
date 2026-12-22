@@ -1,5 +1,61 @@
 [
   {
+    "domain": "satoprinterstore.com",
+    "title": "Shop SATO Printers, Accessories, Replacement Parts & Supplies",
+    "business_name": "SATO Printer Store",
+    "country": "USA",
+    "seo_score": 87,
+    "tech_spend": 3028,
+    "crawled_at": "2026-12-22T19:51:50.154160697Z",
+    "technologies": [
+      "501c3 Status Nonprofit",
+      "Amazon CloudFront",
+      "Bing Cashback",
+      "Bing Conversion Tracking",
+      "Clicky",
+      "CloudFront",
+      "Cloudflare",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "IcoMoon",
+      "Oracle Cloud",
+      "QUIC",
+      "WordPress"
+    ]
+  },
+  {
+    "domain": "muhaddis.info",
+    "title": "Muhaddis – Security Engineer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 65464,
+    "crawled_at": "2026-12-22T12:15:57.005567968Z",
+    "technologies": [
+      "AutoComplete",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "DAV",
+      "FormSubmit",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "HackerOne",
+      "Netlify",
+      "Nuxt.js",
+      "PHP",
+      "PostNL",
+      "Python",
+      "Twitter Ads",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "ramirezwilliam.com",
     "title": "William Ramirez - Graphic Design and Modern Website Development",
     "business_name": "",
@@ -11913,41 +11969,6 @@
       "Google Font API",
       "Gridsome",
       "Medium",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "muzych.uk",
-    "title": "Andrei Muzychuk — Software Engineer",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 60,
-    "crawled_at": "2026-04-20T22:44:20.014570503Z",
-    "technologies": [
-      "GZIP Module",
-      "Gridsome",
-      "Nginx",
-      "Oracle Cloud",
-      "PHP",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College"
-    ]
-  },
-  {
-    "domain": "l-s-a.ch",
-    "title": "Ludovic Schober Architectes | Sion | Valais",
-    "business_name": "",
-    "country": "CHE",
-    "seo_score": 67,
-    "tech_spend": "",
-    "crawled_at": "2026-04-20T18:29:20.014337096Z",
-    "technologies": [
-      "Apache",
-      "GZIP Module",
-      "Gridsome",
-      "Instagram Follow Button",
       "UTF-8"
     ]
   }
