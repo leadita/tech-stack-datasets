@@ -1873,30 +1873,5 @@
       "itch.io",
       "jQuery"
     ]
-  },
-  {
-    "domain": "samuel-cardenas.com",
-    "title": "Samuel Cárdenas - Product Designer",
-    "business_name": "",
-    "country": "BRA",
-    "seo_score": 62,
-    "tech_spend": 31880,
-    "crawled_at": "2026-04-18T13:02:20.008969984Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Framer Sites",
-      "Google",
-      "Google Cloud CDN",
-      "Instagram Follow Button",
-      "KVH",
-      "Notion",
-      "Ntent",
-      "QUIC",
-      "Slack",
-      "Todoist",
-      "Twitter Ads",
-      "Yandex Hosting",
-      "Zeald"
-    ]
   }
 ]

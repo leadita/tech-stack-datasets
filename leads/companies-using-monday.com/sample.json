@@ -1,5 +1,28 @@
 [
   {
+    "domain": "quillswitch.com",
+    "title": "QuillSwitch — CRM Migration and Change Management for RevOps Consultancies",
+    "business_name": "QuillSwitch",
+    "country": "USA",
+    "seo_score": 87,
+    "tech_spend": 153240,
+    "crawled_at": "2026-12-22T18:34:24.248255246Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Harbor",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Pico CSS",
+      "Pleroma",
+      "Salesforce Hosted",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "monday.com",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "tryrafiki.com",
     "title": "Rafiki AI — AI Sales Intelligence Platform | Close More Deals",
     "business_name": "Rafiki AI",
@@ -17590,54 +17613,6 @@
       "Zendesk Embeddables",
       "monday.com",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "schwabnetwork.com",
-    "title": "Market News & Programming for Investors | Schwab Network",
-    "business_name": "",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 586612,
-    "crawled_at": "2026-11-22T18:18:32.458021316Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "ArvanCloud",
-      "Baidu Cloud",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Cloudflare",
-      "Content Delivery Network",
-      "DAV",
-      "DC74",
-      "Express",
-      "Fastly",
-      "Financial Industry Regulatory Authority",
-      "Fireblade",
-      "GZIP Module",
-      "Gambling Content",
-      "GoDaddy",
-      "Instagram Follow Button",
-      "K2F",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Nginx",
-      "Oracle Cloud",
-      "PagerDuty",
-      "Parcel",
-      "Perl",
-      "Pleroma",
-      "SMC",
-      "Salesforce Hosted",
-      "Tealium",
-      "Twitter Ads",
-      "Tyler Technologies",
-      "UTF-8",
-      "Underscores",
-      "University or College",
-      "YouTube",
-      "eLand",
-      "jsDelivr",
-      "monday.com"
     ]
   }
 ]
