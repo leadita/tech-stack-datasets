@@ -1,5 +1,34 @@
 [
   {
+    "domain": "tradecopierproduction.com",
+    "title": "Copy paper high quality brand printing paper A4 Paper",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 81080,
+    "crawled_at": "2026-12-23T06:14:30.96498143Z",
+    "technologies": [
+      "Cart.com",
+      "DAV",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Conversion Tracking",
+      "Google Font API",
+      "Google Tag Manager",
+      "HostGator",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "OpenCart",
+      "Parallels Plesk Panel",
+      "QUIC",
+      "StackPath",
+      "Tailwind CSS",
+      "UTF-8",
+      "Visual Studio",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "argentpublications.com.au",
     "title": "Argent Publications | Remuneration Consultancy Brisbane | Human Resource Consultancy",
     "business_name": "Argent Group",
@@ -12318,28 +12347,6 @@
       "OpenCart",
       "Tailwind CSS",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "top-malls.com",
-    "title": "Top-malls.com | Best Online Shopping Website for Discounted Deals",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 76540,
-    "crawled_at": "2026-09-20T00:45:29.325494773Z",
-    "technologies": [
-      "Cart.com",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "NFOrce Internet",
-      "Nginx",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "jQuery"
     ]
   }
 ]

@@ -3713,41 +3713,5 @@
       "Volusion",
       "Volusion Live Chat"
     ]
-  },
-  {
-    "domain": "palettebynature.com",
-    "title": "Palette by Nature: PPD / PTD Free All Natural Hair Color",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 37016,
-    "crawled_at": "2026-04-19T03:44:19.98422233Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "AWS WAF Challenge",
-      "AddThis",
-      "AddThis for Wordpress",
-      "Apture Linking Platform",
-      "AutoComplete",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Eber",
-      "Fireblade",
-      "FreeCSSTemplates",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Idaq",
-      "PayPal",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "Volusion",
-      "Volusion Live Chat",
-      "aWeber",
-      "jQuery"
-    ]
   }
 ]
