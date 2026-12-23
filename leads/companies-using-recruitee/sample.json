@@ -1,5 +1,39 @@
 [
   {
+    "domain": "thehelpersrecruit.com",
+    "title": "The Helpers – The Helpers is a staffing firm located in Minneapolis, MN, specializing in the Behavioral Health Field.",
+    "business_name": "",
+    "country": "",
+    "seo_score": 70,
+    "tech_spend": 36613,
+    "crawled_at": "2026-12-23T14:05:32.211518406Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Cloudflare",
+      "CoBlocks",
+      "Content Delivery Network",
+      "Elementor",
+      "EmbedPress",
+      "GoDaddy",
+      "Jupiter X Core",
+      "Microdata for Google Shopping",
+      "Ninja Forms",
+      "PHP",
+      "QUIC",
+      "Recruitee",
+      "Schema Plugin",
+      "Theme In WP",
+      "UTF-8",
+      "Wangsu",
+      "Woo Themes",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "careersatleonardohotels.com",
     "title": "Careers at Leonardo Hotels Benelux",
     "business_name": "",
@@ -9273,41 +9307,6 @@
       "Telegram",
       "UTF-8",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "thehelpersrecruit.com",
-    "title": "The Helpers – The Helpers is a staffing firm located in Minneapolis, MN, specializing in the Behavioral Health Field.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 6336,
-    "crawled_at": "2026-04-19T10:05:20.010619126Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "CoBlocks",
-      "Content Delivery Network",
-      "Elementor",
-      "EmbedPress",
-      "GoDaddy",
-      "Jupiter X Core",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Ninja Forms",
-      "PHP",
-      "QUIC",
-      "Recruitee",
-      "Schema Plugin",
-      "Theme In WP",
-      "UTF-8",
-      "Wangsu",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]
