@@ -1,5 +1,36 @@
 [
   {
+    "domain": "clevelandclinicheart.org",
+    "title": "Cleveland Clinic",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 60,
+    "tech_spend": 32063,
+    "crawled_at": "2026-12-23T00:07:46.121478759Z",
+    "technologies": [
+      "AFIB QR",
+      "Apture Linking Platform",
+      "Cloudflare",
+      "Content Delivery Network",
+      "Endis",
+      "FormSubmit",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Kaltura",
+      "Marketo",
+      "Placehold IT",
+      "Tailwind CSS",
+      "The Trade Desk Direct",
+      "UTF-8",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "journalofscientificinnovationinmedicine.org",
     "title": "Journal of Scientific Innovation in Medicine",
     "business_name": "",
@@ -15977,37 +16008,6 @@
       "cXense",
       "eLand",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "clevelandclinicheart.com",
-    "title": "Cleveland Clinic",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 32063,
-    "crawled_at": "2026-05-03T04:29:20.006816674Z",
-    "technologies": [
-      "AFIB QR",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Content Delivery Network",
-      "Endis",
-      "FormSubmit",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Kaltura",
-      "Marketo",
-      "Placehold IT",
-      "Tailwind CSS",
-      "The Trade Desk Direct",
-      "UTF-8",
-      "YouTube",
-      "eLand"
     ]
   },
   {
