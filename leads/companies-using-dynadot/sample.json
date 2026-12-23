@@ -1,5 +1,29 @@
 [
   {
+    "domain": "agn-uk.org",
+    "title": "AUK",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 780,
+    "crawled_at": "2026-12-22T21:38:58.470467955Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "License Buttons",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "UTF-8",
+      "University or College",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "punto2012.com",
     "title": "Punto 2012 .BAR .REST | .rest and .bar domain names",
     "business_name": "",
@@ -4346,26 +4370,6 @@
       "GZIP Module",
       "Thank You",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "agn-uk.org",
-    "title": "AUK",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": 135,
-    "crawled_at": "2026-04-19T03:20:20.000860181Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "CloudFront",
-      "Coming Soon Page",
-      "Dynadot",
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
-      "UTF-8",
-      "University or College"
     ]
   }
 ]
