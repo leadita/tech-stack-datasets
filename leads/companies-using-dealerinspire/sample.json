@@ -1,5 +1,38 @@
 [
   {
+    "domain": "readysetford.ca",
+    "title": "Oliver Ford | Ford Dealership in Thamesville",
+    "business_name": "Oliver Ford",
+    "country": "GBR",
+    "seo_score": 67,
+    "tech_spend": 88687,
+    "crawled_at": "2026-12-23T02:39:54.669609891Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "DealerInspire",
+      "DealerSites",
+      "Express",
+      "Fastly",
+      "Font Awesome",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "ISO/IEC 8859",
+      "IcoMoon",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Subversion",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8",
+      "iAPPS"
+    ]
+  },
+  {
     "domain": "fillbackhighlandford.com",
     "title": "Fillback Ford Highland | New & Used Ford Dealer in Highland, WI | Serving Dodgeville, Lancaster & Reedsburg",
     "business_name": "",
@@ -1946,38 +1979,6 @@
       "Twitter Ads",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "thamesvilleford.com",
-    "title": "Oliver Ford | Ford Dealership in Thamesville",
-    "business_name": "Oliver Ford",
-    "country": "GBR",
-    "seo_score": 77,
-    "tech_spend": 88687,
-    "crawled_at": "2026-10-31T14:49:16.241182966Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "DealerInspire",
-      "DealerSites",
-      "Express",
-      "Fastly",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "ISO/IEC 8859",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8",
-      "iAPPS"
     ]
   },
   {
@@ -9679,37 +9680,6 @@
       "UTF-8",
       "Unsplash",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "andersonhinowoodstock.com",
-    "title": "Anderson Hino | Dealership in Woodstock ,ON",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 33687,
-    "crawled_at": "2026-04-18T23:38:20.01469131Z",
-    "technologies": [
-      "Alternate Protocol",
-      "DealerInspire",
-      "DealerSites",
-      "Express",
-      "Fastly",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "ISO/IEC 8859",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "Perl",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8"
     ]
   }
 ]

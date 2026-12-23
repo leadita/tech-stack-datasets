@@ -3875,51 +3875,5 @@
       "jsDelivr",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "empireautoconsulting.com",
-    "title": "Empire Auto Consulting — Generate More Car Deals From Your Sold Customer Database",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 8063,
-    "crawled_at": "2026-04-19T01:26:20.02131379Z",
-    "technologies": [
-      "Better Lead Generation Services",
-      "Cloudflare",
-      "Coming Soon Page",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microdata for Google Shopping",
-      "VinSolutions",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "randycohen.info",
-    "title": "Drive EV's US",
-    "business_name": "",
-    "country": "NLD",
-    "seo_score": 65,
-    "tech_spend": 54120,
-    "crawled_at": "2026-04-19T00:05:19.994342534Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Dealer.com",
-      "GitHub Hosting",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "PWA",
-      "QUIC",
-      "UTF-8",
-      "University or College",
-      "VinSolutions",
-      "Wangsu",
-      "Website Tonight"
-    ]
   }
 ]
