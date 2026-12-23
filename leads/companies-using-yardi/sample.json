@@ -1,5 +1,32 @@
 [
   {
+    "domain": "hamiltonapartmentassociation.ca",
+    "title": "Hamilton & District Apartment Association",
+    "business_name": "HDAA",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 116333,
+    "crawled_at": "2026-12-23T16:29:26.525748406Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "Subversion",
+      "Twitter Ads",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "Yardi Systems",
+      "eLand"
+    ]
+  },
+  {
     "domain": "sheridanvillagerehab.com",
     "title": "Skilled Nursing and Psychiatric Facility located in Chicago, IL",
     "business_name": "Sheridan Village Nursing and Rehabilitation Center",
@@ -4290,36 +4317,6 @@
       "Walmart",
       "Yardi Systems",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "hamiltonapartmentassociation.ca",
-    "title": "Hamilton & District Apartment Association",
-    "business_name": "HDAA",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 118773,
-    "crawled_at": "2026-04-19T11:02:19.992887119Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Subversion",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "Yardi Systems",
-      "eLand"
     ]
   }
 ]
