@@ -1,5 +1,29 @@
 [
   {
+    "domain": "colegiofrayvirtual.com.ar",
+    "title": "Colegio Fray Virtual Plataforma Educativa",
+    "business_name": "",
+    "country": "ARG",
+    "seo_score": 60,
+    "tech_spend": 11103,
+    "crawled_at": "2026-12-23T09:53:50.327542032Z",
+    "technologies": [
+      "Fastly",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "Moodle",
+      "NFOrce Internet",
+      "PHP",
+      "Tailwind CSS",
+      "Totara",
+      "UTF-8",
+      "YouTube",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "streamlearn.us",
     "title": "StreamLearn Courses",
     "business_name": "",
@@ -1028,31 +1052,6 @@
       "Totara",
       "UTF-8",
       "University or College",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "colegiofrayvirtual.com.ar",
-    "title": "Colegio Fray Virtual Plataforma Educativa",
-    "business_name": "",
-    "country": "ARG",
-    "seo_score": 60,
-    "tech_spend": 11103,
-    "crawled_at": "2026-04-19T08:23:19.992041159Z",
-    "technologies": [
-      "Fastly",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "LiteSpeed",
-      "Moodle",
-      "NFOrce Internet",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "Totara",
-      "UTF-8",
-      "YouTube",
       "jsDelivr"
     ]
   }
