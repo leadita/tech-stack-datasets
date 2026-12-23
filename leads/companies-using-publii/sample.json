@@ -1,5 +1,48 @@
 [
   {
+    "domain": "sprout-grocery.co.uk",
+    "title": "Home - Sprout",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 2917,
+    "crawled_at": "2026-12-22T21:38:58.480952889Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "La Poste Suisse",
+      "Microdata for Google Shopping",
+      "Netlify",
+      "Perl",
+      "Publii",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
+    "domain": "karlfernandes.work",
+    "title": "Karl Fernandes • Selected Work",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": "",
+    "crawled_at": "2026-12-22T17:53:43.428343825Z",
+    "technologies": [
+      "Amazon Link Enchancer",
+      "Amazon Widgets",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Google Analytics",
+      "Google Tag Manager",
+      "InitiativeS",
+      "Publii",
+      "Tailwind CSS"
+    ]
+  },
+  {
     "domain": "chainplayr.com",
     "title": "ChainPlayr — Global Luxury Property Network (€1M+)",
     "business_name": "ChainPlayr — Global Luxury Property Network (€1M+)",
@@ -830,28 +873,6 @@
       "Thank You",
       "The Fresh",
       "Zyro"
-    ]
-  },
-  {
-    "domain": "karlfernandes.com",
-    "title": "Karl Fernandes — Product Designer",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 3000,
-    "crawled_at": "2026-12-01T20:15:43.182500017Z",
-    "technologies": [
-      "Amazon Link Enchancer",
-      "Amazon Widgets",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Community",
-      "DAV",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Publii",
-      "Tailwind CSS"
     ]
   },
   {
@@ -3197,29 +3218,6 @@
       "Unix",
       "WordPress SEO Structured Data Schema Plugin",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "sprout-grocery.com",
-    "title": "Home - Sprout",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 87,
-    "tech_spend": 2917,
-    "crawled_at": "2026-09-02T09:33:21.746911962Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "La Poste Suisse",
-      "Microdata for Google Shopping",
-      "Netlify",
-      "Perl",
-      "Publii",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin"
     ]
   },
   {

@@ -1,5 +1,57 @@
 [
   {
+    "domain": "autotouch.ai",
+    "title": "Your Outbound Harness for AI Sales Engagement | Autotouch AI",
+    "business_name": "Autotouch AI",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 169693,
+    "crawled_at": "2026-12-23T05:53:59.210818849Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amplemarket",
+      "Content Delivery Network",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Hasnode",
+      "Instagram Follow Button",
+      "Linktree",
+      "Medium",
+      "Microdata for Google Shopping",
+      "Microsoft Clarity",
+      "Product Hunt",
+      "QUIC",
+      "Salesforce Hosted",
+      "UTF-8",
+      "Vercel",
+      "WP Booking Calendar",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "pranjalkhare.me",
+    "title": "Pranjal Khare — Software Engineer | Backend Systems | Cyber Security | AI",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 77,
+    "tech_spend": 5188,
+    "crawled_at": "2026-12-23T01:43:36.705342521Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Express",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Hasnode",
+      "Python",
+      "UTF-8",
+      "University or College"
+    ]
+  },
+  {
     "domain": "titusconsulting.be",
     "title": "Home | Titus Consulting",
     "business_name": "",
@@ -11168,62 +11220,6 @@
       "Telegram",
       "UTF-8",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "pranjalkhare.me",
-    "title": "Pranjal Khare — Software Engineer | Backend Systems | Cyber Security | AI",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 77,
-    "tech_spend": 5188,
-    "crawled_at": "2026-04-19T05:02:20.008670289Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Express",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Hasnode",
-      "Python",
-      "UTF-8",
-      "University or College"
-    ]
-  },
-  {
-    "domain": "sharmaayush.site",
-    "title": "Ayush Sharma • Portfolio",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 72,
-    "tech_spend": 3916,
-    "crawled_at": "2026-04-19T03:59:19.998508478Z",
-    "technologies": [
-      "ArvanCloud",
-      "Bulma",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "ElementUI",
-      "Express",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Hasnode",
-      "Netlify",
-      "Nginx",
-      "Python",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "jQuery",
-      "jsDelivr"
     ]
   }
 ]
