@@ -7430,39 +7430,5 @@
       "WordPress Multisite",
       "jQuery"
     ]
-  },
-  {
-    "domain": "unfairadvantage.com",
-    "title": "Unfair Advantage | Debunking The Supplements Myth",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 9402,
-    "crawled_at": "2026-04-19T04:36:55.814033347Z",
-    "technologies": [
-      "Amazon",
-      "Amazon S3 CDN",
-      "Amazon WAF Blocked",
-      "Animate It",
-      "Apture Linking Platform",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Everflow",
-      "Express",
-      "Font Awesome",
-      "GetResponse",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "New Relic",
-      "Storyblocks",
-      "UTF-8",
-      "jQuery",
-      "jsDelivr"
-    ]
   }
 ]
