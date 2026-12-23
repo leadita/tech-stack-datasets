@@ -1,12 +1,12 @@
 [
   {
-    "domain": "conniglobal.com",
+    "domain": "conni.co.za",
     "title": "Conni Global | Trusted Absorbent Solutions Since 2003",
     "business_name": "",
     "country": "AUS",
     "seo_score": 72,
     "tech_spend": 19108,
-    "crawled_at": "2026-12-22T08:47:05.362396128Z",
+    "crawled_at": "2026-12-23T16:48:48.007495642Z",
     "technologies": [
       "CDN JS",
       "Cloudflare",
@@ -19,7 +19,35 @@
       "Oddle",
       "PHP",
       "Paperform",
+      "Subversion",
       "UTF-8"
+    ]
+  },
+  {
+    "domain": "mvdrywall.ca",
+    "title": "MV Drywall Inc.",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 4430,
+    "crawled_at": "2026-12-23T09:27:53.96737806Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Lightwidget",
+      "Nginx",
+      "Paperform",
+      "Parallels Plesk Panel",
+      "QUIC",
+      "Tailwind CSS",
+      "jQuery",
+      "reCAPTCHA"
     ]
   },
   {
@@ -20264,34 +20292,6 @@
       "UTF-8",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "dillingermotorcycle.com",
-    "title": "Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 65,
-    "tech_spend": 76671,
-    "crawled_at": "2026-05-16T18:05:19.993736889Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "Cart.com",
-      "CloudFront",
-      "Coming Soon Page",
-      "Duda",
-      "EmbedSocial",
-      "FormSubmit",
-      "GZIP Module",
-      "Instagram Follow Button",
-      "Nginx",
-      "Paperform",
-      "Perl",
-      "QUIC",
-      "Styled Components",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8"
     ]
   }
 ]
