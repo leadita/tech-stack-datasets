@@ -1,5 +1,25 @@
 [
   {
+    "domain": "schoonheidssalonhelmich.nl",
+    "title": "Schoonheidssalon Helmich - Schoonheidssalon Helmich",
+    "business_name": "",
+    "country": "NLD",
+    "seo_score": 60,
+    "tech_spend": 63,
+    "crawled_at": "2026-12-23T12:47:27.603214551Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Netlify",
+      "Tailwind CSS",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "satoprinterstore.com",
     "title": "Shop SATO Printers, Accessories, Replacement Parts & Supplies",
     "business_name": "SATO Printer Store",
@@ -11949,27 +11969,6 @@
       "Gridsome",
       "UTF-8",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "vinomahendran.com",
-    "title": "Home - Vino Mahendran",
-    "business_name": "",
-    "country": "",
-    "seo_score": 40,
-    "tech_spend": 721,
-    "crawled_at": "2026-04-20T23:11:41.944233948Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Fastly",
-      "Freepik",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Medium",
-      "UTF-8"
     ]
   }
 ]

@@ -1,5 +1,66 @@
 [
   {
+    "domain": "hocus.dev",
+    "title": "Blog | Hocus Blog",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 72,
+    "tech_spend": "",
+    "crawled_at": "2026-12-23T18:10:44.139683727Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Docusaurus",
+      "GitHub Hosting",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Ntent",
+      "Perl",
+      "Schema Plugin",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "saassy-saas.com",
+    "title": "Modern Apps + Software Solutions | Saassy SaaS",
+    "business_name": "Saassy SaaS",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2400,
+    "crawled_at": "2026-12-23T04:48:36.458906214Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Docusaurus",
+      "GZIP Module",
+      "Google Cloud",
+      "Microdata for Google Shopping",
+      "Perl",
+      "QUIC"
+    ]
+  },
+  {
+    "domain": "andrewkowalczyk.com",
+    "title": "Andrew Kowalczyk",
+    "business_name": "",
+    "country": "",
+    "seo_score": 42,
+    "tech_spend": "",
+    "crawled_at": "2026-12-23T04:37:07.714648495Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Docusaurus",
+      "Express",
+      "GitHub Hosting",
+      "Next.js",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "deeppast.org",
     "title": "Deep Past Initiative - Ancient Document Digitization Challenge",
     "business_name": "Deep Past Initiative",
@@ -12515,75 +12576,6 @@
       "Google Cloud DNS",
       "Google Font API",
       "Perl"
-    ]
-  },
-  {
-    "domain": "raphaelbessin.com",
-    "title": "Raphaël Bessin - Software Engineer",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 15240,
-    "crawled_at": "2026-04-27T06:14:19.983899403Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Express",
-      "Financial Services Guide",
-      "GitHub Hosting",
-      "InitiativeS",
-      "Next.js",
-      "Python",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "Vercel",
-      "itch.io"
-    ]
-  },
-  {
-    "domain": "baremetal.help",
-    "title": "BareMetal Help™ | BareMetal Help™",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 600,
-    "crawled_at": "2026-04-27T04:03:19.810931686Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Perl",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "linguister.io",
-    "title": "Linguist - Translate Web Pages Privately | Browser Translator Extension for Chrome & Firefox",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 77,
-    "tech_spend": 7630,
-    "crawled_at": "2026-04-27T03:38:36.333870409Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Chakra UI",
-      "Content Delivery Network",
-      "Docusaurus",
-      "ETranslate",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "No-Q",
-      "Perl",
-      "QUIC",
-      "UTF-8",
-      "Yandex Hosting"
     ]
   }
 ]
