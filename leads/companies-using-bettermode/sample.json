@@ -1465,32 +1465,5 @@
       "YouTube",
       "shadcn ui"
     ]
-  },
-  {
-    "domain": "beone.community",
-    "title": "BeOne Community | Sustainable Shopping",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 20856,
-    "crawled_at": "2026-04-19T09:26:20.004996483Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "BetterMode",
-      "Cloudflare",
-      "Cloudflare Web Analytics",
-      "ElementUI",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Imgix",
-      "Instagram Follow Button",
-      "PWA",
-      "QUIC",
-      "Tailwind CSS",
-      "Tribe.so",
-      "Vector Internet Services",
-      "shadcn ui"
-    ]
   }
 ]
