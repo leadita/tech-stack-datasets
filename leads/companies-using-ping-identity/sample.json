@@ -3299,19 +3299,5 @@
       "UTF-8",
       "Vector Internet Services"
     ]
-  },
-  {
-    "domain": "autozoneorderit.com",
-    "title": "Ignition Login",
-    "business_name": "",
-    "country": "",
-    "seo_score": 20,
-    "tech_spend": 20000,
-    "crawled_at": "2026-04-19T19:38:20.017753742Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Ping Identity",
-      "UTF-8"
-    ]
   }
 ]
