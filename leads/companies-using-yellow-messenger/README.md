@@ -1,6 +1,6 @@
 # Companies Using Yellow Messenger (Live Dataset 2026)
 
-This folder contains an active list of 130 companies using **Yellow Messenger**. 
+This folder contains an active list of 129 companies using **Yellow Messenger**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 130
+- **Total Leads:** 129
 - **Verified:** Yes
-- **Last Updated:** 2026-12-23 11:46 UTC
+- **Last Updated:** 2026-12-24 11:45 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **130+** companies using Yellow Messenger.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **129+** companies using Yellow Messenger.
 
 [**⚡ Unlock the Full Yellow Messenger List with Contact Details**](https://leadita.com/leads/companies-using-yellow-messenger)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-12-23 11:46 UTC*
+*Last updated: 2026-12-24 11:45 UTC*
 *Data source: Leadita Technographic Intelligence*

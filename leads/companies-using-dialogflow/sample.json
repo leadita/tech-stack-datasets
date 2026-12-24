@@ -8091,38 +8091,5 @@
       "Materialize CSS",
       "QUIC"
     ]
-  },
-  {
-    "domain": "cryptoswift.eu",
-    "title": "End-to-end Crypto Travel Rule Compliance Solution - CryptoSwift",
-    "business_name": "CryptoSwift",
-    "country": "EST",
-    "seo_score": 75,
-    "tech_spend": 29221,
-    "crawled_at": "2026-04-19T14:38:19.997534467Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Apache",
-      "CookieYes",
-      "Dialogflow",
-      "Elementor",
-      "EmbedPress",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Tag Manager",
-      "Hello Elementor",
-      "HubSpot WordPress Plugin",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PHP",
-      "Theme In WP",
-      "UTF-8",
-      "WP Fastest Cache",
-      "WordPress",
-      "WordPress Multisite"
-    ]
   }
 ]
