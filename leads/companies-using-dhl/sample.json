@@ -1,5 +1,29 @@
 [
   {
+    "domain": "yunsexpress.com",
+    "title": "远尚国际物流",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 123,
+    "crawled_at": "2026-12-24T04:10:04.913085875Z",
+    "technologies": [
+      "17TRACK",
+      "Alternate Protocol",
+      "DHL Parcel",
+      "Express",
+      "FedEx",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Nginx",
+      "Tailwind CSS",
+      "UPS",
+      "USPS",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "alienth.cn",
     "title": "ALIENTECH 2.4G/5.8G Antenna Signal booster long Range extender f DJI",
     "business_name": "",
@@ -19149,35 +19173,6 @@
       "Vercel",
       "WordPress",
       "YouTube",
-      "eLand"
-    ]
-  },
-  {
-    "domain": "mokhapackingshipping.com",
-    "title": "Mokha Packing & Shipping",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 76533,
-    "crawled_at": "2026-04-29T13:44:20.030045983Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "DHL Parcel",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UPS",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
       "eLand"
     ]
   }
