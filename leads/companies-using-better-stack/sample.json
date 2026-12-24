@@ -1,5 +1,39 @@
 [
   {
+    "domain": "youtubetranscript.dev",
+    "title": "YouTube Transcript | YouTubeTranscript.dev",
+    "business_name": "YouTubeTranscript.dev",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 3072,
+    "crawled_at": "2026-12-24T05:34:03.798591678Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Better Stack",
+      "Cloudflare",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google",
+      "Instagram Follow Button",
+      "Line2",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Otter Text",
+      "PWA",
+      "Pleroma",
+      "Python",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "betteruptime.com",
     "title": "Uptime Monitoring by Better Stack",
     "business_name": "",
@@ -4724,39 +4758,6 @@
       "Twitter Analytics",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "youtubetranscript.dev",
-    "title": "YouTube Transcript Extractor | Convert YouTube Video to Text Free",
-    "business_name": "YouTubeTranscript.dev",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 3111,
-    "crawled_at": "2026-04-19T16:32:19.983204239Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Better Stack",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google",
-      "Line2",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Otter Text",
-      "PWA",
-      "Pleroma",
-      "Python",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube",
-      "shadcn ui"
     ]
   }
 ]
