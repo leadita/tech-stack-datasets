@@ -1,5 +1,38 @@
 [
   {
+    "domain": "derekcooper.ca",
+    "title": "Derek Cooper, Investment Advisor,Kingston, ON | TD Wealth",
+    "business_name": "Derek Cooper",
+    "country": "JAM",
+    "seo_score": 77,
+    "tech_spend": 778128,
+    "crawled_at": "2026-12-24T11:40:21.251137243Z",
+    "technologies": [
+      "Adobe Analytics",
+      "Adobe Marketing Cloud",
+      "Alternate Protocol",
+      "Brightcove",
+      "Broadridge",
+      "Cloudflare",
+      "Ensighten",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Maps",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Microdata for Google Shopping",
+      "OneTrust Domain Verification",
+      "SproutVideo",
+      "Twitter Ads",
+      "UTF-8",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "societycorpgov.org",
     "title": "Home - Society for Corporate Governance",
     "business_name": "Society for Corporate Governance",
