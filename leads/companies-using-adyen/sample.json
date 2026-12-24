@@ -6174,36 +6174,5 @@
       "Workday",
       "YouTube"
     ]
-  },
-  {
-    "domain": "sok4it.com",
-    "title": "Products | Sok4it",
-    "business_name": "",
-    "country": "",
-    "seo_score": 40,
-    "tech_spend": 63,
-    "crawled_at": "2026-04-19T13:02:19.995636433Z",
-    "technologies": [
-      "Adyen",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "PayPal Adaptive Payments",
-      "QUIC",
-      "Schema Plugin",
-      "Stripe",
-      "Tawk",
-      "UTF-8",
-      "Ubuntu",
-      "jsDelivr"
-    ]
   }
 ]
