@@ -1,5 +1,60 @@
 [
   {
+    "domain": "heromode.app",
+    "title": "Gamified To-Do List & Habit Tracker | HeroMode App",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 4840,
+    "crawled_at": "2026-12-24T14:29:07.313576561Z",
+    "technologies": [
+      "Alternate Protocol",
+      "App Store",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Perl",
+      "Product Hunt",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "hilltop.co.nz",
+    "title": "Home | Hilltop Software",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 4950,
+    "crawled_at": "2026-12-24T09:34:35.962865339Z",
+    "technologies": [
+      "Agoda",
+      "Alternate Protocol",
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Apture Linking Platform",
+      "CloudFront",
+      "Content Delivery Network",
+      "DAV",
+      "Docusaurus",
+      "Express",
+      "Google Analytics",
+      "Google Tag Manager",
+      "JIRA",
+      "Nginx",
+      "PWA",
+      "Perl",
+      "QUIC",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "hocus.dev",
     "title": "Blog | Hocus Blog",
     "business_name": "",
@@ -11797,30 +11852,6 @@
     ]
   },
   {
-    "domain": "heromodeapp.com",
-    "title": "Home | HeroMode App",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 2619,
-    "crawled_at": "2026-04-30T02:01:37.838583969Z",
-    "technologies": [
-      "Alternate Protocol",
-      "App Store",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Material-UI",
-      "Perl",
-      "Product Hunt",
-      "UTF-8"
-    ]
-  },
-  {
     "domain": "hangingthingstogether.com",
     "title": "Hello from Hanging Things Together | Hanging Things Together",
     "business_name": "",
@@ -12557,25 +12588,6 @@
       "UTF-8",
       "WordPress",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "lightedstages.nl",
-    "title": "Home - Lighted Stages",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 102,
-    "crawled_at": "2026-04-27T06:18:28.927072598Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Docusaurus",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Perl"
     ]
   }
 ]
