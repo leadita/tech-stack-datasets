@@ -1,5 +1,33 @@
 [
   {
+    "domain": "armyites4s.net",
+    "title": "Pingwind",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 25741,
+    "crawled_at": "2026-12-23T22:02:26.466577244Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Google My Business",
+      "Lever",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "catalyst-talent.io",
     "title": "Catalyst Talent",
     "business_name": "",
@@ -1710,34 +1738,6 @@
       "Perl",
       "Storyblocks",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "pingwind.com",
-    "title": "Pingwind",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 25741,
-    "crawled_at": "2026-11-18T19:58:08.039063047Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Google My Business",
-      "Lever",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   },
   {
@@ -9101,52 +9101,6 @@
       "QUIC",
       "UTF-8",
       "Workable"
-    ]
-  },
-  {
-    "domain": "legacyrestorationllc.com",
-    "title": "Welcome to Legacy Restoration",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 36693,
-    "crawled_at": "2026-04-19T21:11:19.980980733Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cloudflare",
-      "Content Delivery Network",
-      "Elementor",
-      "Elementor Addon Elements",
-      "EmbedPress",
-      "Essential Addons for Elementor",
-      "Express",
-      "Fireblade",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Gravity",
-      "Gravity Forms",
-      "HandL UTM Grabber",
-      "Hello Elementor",
-      "HubSpot Conversations",
-      "Hubspot",
-      "Instagram Follow Button",
-      "Lever",
-      "Matomo",
-      "Matomo Tag Manager",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PHP",
-      "QUIC",
-      "Theme In WP",
-      "TrustIndex",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]
