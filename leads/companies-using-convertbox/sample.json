@@ -1,5 +1,24 @@
 [
   {
+    "domain": "weisbart.com",
+    "title": "Adam Weisbart - Agile & Scrum Resources",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 365,
+    "crawled_at": "2026-12-23T21:13:21.293444665Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "ConvertBox",
+      "Next.js",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "2-sec.com",
     "title": "UK's Leading Cyber Security Company » Boost Cyber Resilience » 2|SEC",
     "business_name": "2|SEC",
@@ -12166,25 +12185,6 @@
       "eLand",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "webglow.com",
-    "title": "Adam Weisbart - Agile & Scrum Resources",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 365,
-    "crawled_at": "2026-10-01T12:22:14.978169152Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "ConvertBox",
-      "Next.js",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube"
     ]
   },
   {
