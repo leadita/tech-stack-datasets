@@ -1,5 +1,33 @@
 [
   {
+    "domain": "resassistant.com",
+    "title": "Blog | Hotel Res Bot",
+    "business_name": "Hotel Res Bot UG (haftungsbeschränkt)",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 1190,
+    "crawled_at": "2026-12-24T01:17:40.256422241Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "Autoptimize",
+      "Booking Affiliate",
+      "EmbedPress",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Nginx",
+      "Twenty Seventeen",
+      "UTF-8",
+      "Unbounce",
+      "WordPress",
+      "WordPress Multisite",
+      "eLand",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "streamlineverify.ai",
     "title": "Streamline Verify",
     "business_name": "Streamline Verify",
