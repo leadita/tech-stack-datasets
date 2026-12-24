@@ -9191,37 +9191,5 @@
       "Znode",
       "nopCommerce"
     ]
-  },
-  {
-    "domain": "hakkasandubai.com",
-    "title": "Hakkasan Dubai (Michelin Star) - Best Chinese Restaurant in Dubai @ Atlantis, The Palm",
-    "business_name": "",
-    "country": "AE",
-    "seo_score": 57,
-    "tech_spend": 23600,
-    "crawled_at": "2026-04-19T14:38:20.00052268Z",
-    "technologies": [
-      "AI Log",
-      "Akamai Global Host",
-      "Alternate Protocol",
-      "Amazon",
-      "Amazon CloudFront",
-      "Angular",
-      "CloudFront",
-      "Content Delivery Network",
-      "Dynamic Yield",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Microsoft Azure",
-      "Newsletter for Wordpress",
-      "Next.js",
-      "OneTrust Domain Verification",
-      "QUIC",
-      "SEVENROOMS",
-      "Twitter Ads",
-      "YouTube"
-    ]
   }
 ]
