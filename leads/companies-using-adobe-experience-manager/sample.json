@@ -1,5 +1,26 @@
 [
   {
+    "domain": "brodskydigital.com",
+    "title": "Mitch Brodsky | Brodsky Digital",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 70,
+    "tech_spend": 250049,
+    "crawled_at": "2026-12-24T12:46:15.22227581Z",
+    "technologies": [
+      "Adobe Experience Manager",
+      "Alternate Protocol",
+      "EmbedPress",
+      "LiteSpeed",
+      "PHP",
+      "Tailwind CSS",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "cbussuperstadium.com.au",
     "title": "Cbus Super Stadium | Cbus Super Stadium",
     "business_name": "",
@@ -18204,56 +18225,6 @@
       "UTF-8",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "foustfirst.com",
-    "title": "Home | Annie Foust | Berkshire Hathaway HomeServices",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 65,
-    "tech_spend": 930790,
-    "crawled_at": "2026-08-13T09:27:47.268411434Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Adobe Analytics",
-      "Adobe CQ",
-      "Adobe Experience Manager",
-      "Adobe Marketing Cloud",
-      "Amazon",
-      "Apache",
-      "Aruba",
-      "AudioEye",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Constellation1",
-      "ElementUI",
-      "Express",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Reseller",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Maps",
-      "Google My Business",
-      "Google Recommendations AI",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "LiveBy",
-      "Microsoft Azure Blob Storage",
-      "Ntent",
-      "Pico CSS",
-      "SMC",
-      "Salesforce Hosted",
-      "ShareThis",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube",
-      "jQuery",
-      "reCAPTCHA"
     ]
   }
 ]
