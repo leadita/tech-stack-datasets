@@ -1,5 +1,46 @@
 [
   {
+    "domain": "heinstirred.com",
+    "title": "Heinstirred | Recipe Blog by Hein van Tonder",
+    "business_name": "heinstirred",
+    "country": "ESP",
+    "seo_score": 72,
+    "tech_spend": 21712,
+    "crawled_at": "2026-12-23T22:20:19.896113499Z",
+    "technologies": [
+      "AWIN",
+      "Alternate Protocol",
+      "Automattic",
+      "EmbedPress",
+      "Fireblade",
+      "Fontello",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Jetpack",
+      "Kitco",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "PHP",
+      "QuadLayers",
+      "ShareThis",
+      "ShareThis Share Buttons for WordPress",
+      "Site Kit",
+      "Tailwind CSS",
+      "Theme In WP",
+      "UTF-8",
+      "WPForms",
+      "WordPress",
+      "WordPress Multisite",
+      "WordPress Stats",
+      "jQuery",
+      "jQuery Pin It Button for Images"
+    ]
+  },
+  {
     "domain": "themamil.co.uk",
     "title": "The MAMIL",
     "business_name": "",
@@ -34316,26 +34357,6 @@
       "WordPress",
       "WordPress Multisite",
       "eLand"
-    ]
-  },
-  {
-    "domain": "mtbroutes.com",
-    "title": "MtbRoutes.com - UK mountain biking routes, trails and online buying guide",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": "",
-    "crawled_at": "2026-04-27T12:07:20.471371398Z",
-    "technologies": [
-      "AWIN",
-      "Google Adsense",
-      "Google Funding Choices",
-      "Google Matched Content",
-      "Google Reseller",
-      "LiteSpeed",
-      "QUIC",
-      "UTF-8",
-      "jQuery"
     ]
   }
 ]
