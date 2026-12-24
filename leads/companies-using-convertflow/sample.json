@@ -1,12 +1,12 @@
 [
   {
-    "domain": "quizell.org",
+    "domain": "quizell.site",
     "title": "Quizell: AI Product Quiz Maker, Funnels & Forms for Ecommerce",
     "business_name": "Quizell",
     "country": "SGP",
     "seo_score": 77,
     "tech_spend": 48668,
-    "crawled_at": "2026-12-23T13:35:33.816716706Z",
+    "crawled_at": "2026-12-24T12:08:59.041488877Z",
     "technologies": [
       "AWS WAF Challenge",
       "Alternate Protocol",
@@ -37,6 +37,42 @@
       "YouTube",
       "monday.com",
       "shadcn ui"
+    ]
+  },
+  {
+    "domain": "homesforsaleinsc.com",
+    "title": "Columbia Homes for Sale",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 30439,
+    "crawled_at": "2026-12-24T08:55:26.166119996Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon S3 CDN",
+      "Apture Linking Platform",
+      "Cisco/Arrowpoint Content Service Switch",
+      "CloudFront",
+      "Coming Soon Page",
+      "ConvertFlow",
+      "ETranslate",
+      "Express",
+      "GTranslate",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Maps",
+      "Google My Business",
+      "Google Tag Manager",
+      "Material-UI",
+      "Prospective",
+      "QUIC",
+      "SiteW",
+      "Storyblocks",
+      "Thank You",
+      "UTF-8",
+      "Ylopo"
     ]
   },
   {
@@ -13882,38 +13918,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "homesforsaleinsc.com",
-    "title": "Homes for Sale",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 10303,
-    "crawled_at": "2026-04-19T17:56:20.020669874Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon S3 CDN",
-      "Apture Linking Platform",
-      "Cisco/Arrowpoint Content Service Switch",
-      "CloudFront",
-      "Coming Soon Page",
-      "ConvertFlow",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Maps",
-      "Google Tag Manager",
-      "Material-UI",
-      "Prospective",
-      "QUIC",
-      "Storyblocks",
-      "Thank You",
-      "UTF-8",
-      "Ylopo"
     ]
   }
 ]
