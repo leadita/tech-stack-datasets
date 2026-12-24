@@ -1,5 +1,29 @@
 [
   {
+    "domain": "jonmccullough.no",
+    "title": "Jon McCullough",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 63,
+    "crawled_at": "2026-12-24T00:30:48.430241511Z",
+    "technologies": [
+      "Cloudflare",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "PWA",
+      "Todoist",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "westudy.ca",
     "title": "WeStudy Tutoring",
     "business_name": "",
@@ -28,30 +52,6 @@
       "Way",
       "YouTube",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "jonm.cc",
-    "title": "Jon McCullough",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 63,
-    "crawled_at": "2026-12-09T16:09:24.550983999Z",
-    "technologies": [
-      "Cloudflare",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microdata for Google Shopping",
-      "PWA",
-      "Todoist",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   },
   {
