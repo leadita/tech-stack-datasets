@@ -1,5 +1,31 @@
 [
   {
+    "domain": "veryfast.io",
+    "title": "Fast!",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 70,
+    "tech_spend": 4536,
+    "crawled_at": "2026-12-25T17:48:21.018660321Z",
+    "technologies": [
+      "Amazon CloudFront",
+      "CloudFront",
+      "Fastly",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "LogRocket",
+      "Nginx",
+      "PowerPC",
+      "QUIC",
+      "UTF-8",
+      "Unix",
+      "Zendesk Guide",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "takecost.com",
     "title": "Construction Takeoff & Estimating Software | TakeCost",
     "business_name": "TakeCost",
@@ -9920,31 +9946,6 @@
       "UTF-8",
       "Yandex Hosting",
       "Yandex Metrika",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "veryfast.io",
-    "title": "Fast!",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 65,
-    "tech_spend": 3588,
-    "crawled_at": "2026-04-20T07:38:20.008038832Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "CloudFront",
-      "Fastly",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "LogRocket",
-      "Nginx",
-      "PowerPC",
-      "QUIC",
-      "UTF-8",
-      "Unix",
       "jsDelivr"
     ]
   }
