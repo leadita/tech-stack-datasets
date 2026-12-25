@@ -1,5 +1,72 @@
 [
   {
+    "domain": "delafuente.nl",
+    "title": "Ramon de la Fuente. No Play, no gain!",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 990,
+    "crawled_at": "2026-12-25T06:48:57.787438221Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Express",
+      "Ghost",
+      "Microdata for Google Shopping",
+      "No-Q",
+      "Tailwind CSS",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "gersandelafleche.com",
+    "title": "Gersande's Blog",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 62,
+    "tech_spend": 660,
+    "crawled_at": "2026-12-25T05:11:07.620682961Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Bunny Fonts",
+      "Express",
+      "Ghost",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "Stripe",
+      "UTF-8",
+      "Ubuntu",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "boscutti.com",
+    "title": "STEFANO BOSCUTTI",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 5500,
+    "crawled_at": "2026-12-24T18:16:34.766259055Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "Ghost",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Stripe",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "yumyum4u.com",
     "title": "Behi's cooking secrets | Yumyum4u | Classic global dishes with a twist",
     "business_name": "",
@@ -13238,75 +13305,6 @@
       "Twitter Ads",
       "UTF-8",
       "Ubuntu",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "nkshetry.com",
-    "title": "Neelabh's Homepage",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 660,
-    "crawled_at": "2026-05-03T07:11:20.004379446Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Bunny Fonts",
-      "Express",
-      "Ghost",
-      "Microdata for Google Shopping",
-      "Python",
-      "UTF-8",
-      "University or College",
-      "Unix",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "workspacex.us",
-    "title": "BoardX",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 15744,
-    "crawled_at": "2026-05-03T01:22:48.830781137Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Express",
-      "GZIP Module",
-      "Ghost",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "UTF-8",
-      "Ubuntu",
-      "Unsplash",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "greenergleaner.com",
-    "title": "Greener Gleaner",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 3060,
-    "crawled_at": "2026-05-02T22:53:19.979631453Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Content Delivery Network",
-      "Express",
-      "Fastly",
-      "GZIP Module",
-      "Ghost",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Stripe",
-      "UTF-8",
-      "University or College",
       "jsDelivr"
     ]
   }

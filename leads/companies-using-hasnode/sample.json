@@ -11226,35 +11226,5 @@
       "eLand",
       "mlcom"
     ]
-  },
-  {
-    "domain": "pradeeptamang.com.np",
-    "title": "Pradeep Moktan Tamang | Full Stack JavaScript Engineer",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 87,
-    "tech_spend": 13188,
-    "crawled_at": "2026-04-19T22:58:11.343836889Z",
-    "technologies": [
-      "Cisco/Arrowpoint Content Service Switch",
-      "Content Delivery Network",
-      "Express",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Hasnode",
-      "Medium",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Ntent",
-      "PHP",
-      "QUIC",
-      "RM Education",
-      "RawGit",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "Vercel"
-    ]
   }
 ]
