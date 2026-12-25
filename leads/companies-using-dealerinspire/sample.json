@@ -1,5 +1,35 @@
 [
   {
+    "domain": "mathesonchrysler.ca",
+    "title": "Matheson Chrysler Dodge Jeep RAM | Chrysler, Dodge, Jeep, Ram Dealership in Matheson",
+    "business_name": "Matheson Chrysler Dodge Jeep RAM",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 33687,
+    "crawled_at": "2026-12-25T07:36:04.371903406Z",
+    "technologies": [
+      "Alternate Protocol",
+      "DealerInspire",
+      "DealerSites",
+      "Express",
+      "Fastly",
+      "Font Awesome",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "ISO/IEC 8859",
+      "IcoMoon",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "readysetford.ca",
     "title": "Oliver Ford | Ford Dealership in Thamesville",
     "business_name": "Oliver Ford",
@@ -6028,36 +6058,6 @@
     ]
   },
   {
-    "domain": "mathesonchrysler.com",
-    "title": "Matheson Chrysler Dodge Jeep RAM | Chrysler, Dodge, Jeep, Ram Dealership in Matheson",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 33687,
-    "crawled_at": "2026-05-20T21:12:33.090082479Z",
-    "technologies": [
-      "Alternate Protocol",
-      "DealerInspire",
-      "DealerSites",
-      "Express",
-      "Fastly",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "ISO/IEC 8859",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8"
-    ]
-  },
-  {
     "domain": "bouctouchechrysler.ca",
     "title": "Bouctouche Chrysler Dodge | Chrysler, Dodge, Jeep, Ram Dealership in Bouctouche City, near Richibucto, Shediac",
     "business_name": "",
@@ -9655,31 +9655,6 @@
       "UTF-8",
       "Upstart",
       "accessiBe"
-    ]
-  },
-  {
-    "domain": "yabuh.ca",
-    "title": "YabuhAutoMarket - Buy & Sell Cars, Bikes and Auto Parts",
-    "business_name": "",
-    "country": "PHL",
-    "seo_score": 77,
-    "tech_spend": 47484,
-    "crawled_at": "2026-04-20T03:44:20.009531426Z",
-    "technologies": [
-      "Audi AG",
-      "Clearbit",
-      "Content Delivery Network",
-      "DealerInspire",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Next.js",
-      "Nginx",
-      "Pleroma",
-      "Tailwind CSS",
-      "UTF-8",
-      "Unsplash",
-      "shadcn ui"
     ]
   }
 ]
