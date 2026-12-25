@@ -4315,23 +4315,5 @@
       "TradingView",
       "UTF-8"
     ]
-  },
-  {
-    "domain": "lasvegasfireclaim.com",
-    "title": "Spartan Claim Resources LLC- A local Las Vegas / Henderson fire and water claim public adjusting firm",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 62,
-    "tech_spend": 219,
-    "crawled_at": "2026-04-19T23:47:19.996413114Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "CloudFront",
-      "Dynadot",
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
-      "UTF-8"
-    ]
   }
 ]
