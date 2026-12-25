@@ -1,5 +1,29 @@
 [
   {
+    "domain": "n1ed.com",
+    "title": "N1ED — Big Upgrade for TinyMCE & CKEditor",
+    "business_name": "N1ED",
+    "country": "",
+    "seo_score": 82,
+    "tech_spend": 2400,
+    "crawled_at": "2026-12-25T06:28:09.851965261Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Docusaurus",
+      "Express",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Nginx",
+      "PHP",
+      "PWA",
+      "Perl",
+      "QUIC",
+      "Yandex Hosting"
+    ]
+  },
+  {
     "domain": "heromode.app",
     "title": "Gamified To-Do List & Habit Tracker | HeroMode App",
     "business_name": "",
@@ -12565,29 +12589,6 @@
       "Svelte",
       "Tailwind CSS",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "kairos.io",
-    "title": "Kairos - The Cloud Native OS to Operate at Scale | Kairos",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 87,
-    "tech_spend": 15456,
-    "crawled_at": "2026-04-27T10:44:12.861861567Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "GitHub Hosting",
-      "Netlify",
-      "Perl",
-      "Plausible Analytics",
-      "QUIC",
-      "UTF-8",
-      "WordPress",
-      "YouTube"
     ]
   }
 ]
