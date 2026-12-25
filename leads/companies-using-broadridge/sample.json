@@ -1,5 +1,38 @@
 [
   {
+    "domain": "allodium.com",
+    "title": "Allodium Investment Consultants - Fee-Only Fiduciary Advisors | Minneapolis, MN",
+    "business_name": "Allodium Investment Consultants",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 532659,
+    "crawled_at": "2026-12-25T12:31:21.089829715Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Apache",
+      "Broadridge",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "EmbedPress",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Theme In WP",
+      "UTF-8",
+      "Wangsu",
+      "WordPress",
+      "WordPress Multisite",
+      "YooTheme",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "derekcooper.ca",
     "title": "Derek Cooper, Investment Advisor,Kingston, ON | TD Wealth",
     "business_name": "Derek Cooper",
