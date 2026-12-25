@@ -9283,30 +9283,5 @@
       "UTF-8",
       "University or College"
     ]
-  },
-  {
-    "domain": "bilbostack.com",
-    "title": "Conferencia Bilbostack | #Bilbostack26, 31 de Enero de 2026 en Bilbao",
-    "business_name": "",
-    "country": "ESP",
-    "seo_score": 77,
-    "tech_spend": 28635,
-    "crawled_at": "2026-04-20T05:14:20.005443405Z",
-    "technologies": [
-      "Automattic",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Hugo",
-      "INETu",
-      "Netlify",
-      "PWA",
-      "Recruitee",
-      "Telegram",
-      "UTF-8",
-      "jsDelivr"
-    ]
   }
 ]
