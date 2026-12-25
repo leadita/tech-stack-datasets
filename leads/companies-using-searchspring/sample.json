@@ -4878,35 +4878,5 @@
       "hCaptcha",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "fastmetals.com",
-    "title": "FastMetals - Buy Metal Online - Custom Cuts and Fast Quotes",
-    "business_name": "FastMetals",
-    "country": "",
-    "seo_score": 87,
-    "tech_spend": 19150,
-    "crawled_at": "2026-04-20T01:45:57.657660742Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "CallRail",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "MailChimp",
-      "Microdata for Google Shopping",
-      "SearchSpring",
-      "Shopify",
-      "Shopify Collabs",
-      "Twitter Ads",
-      "UTF-8",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
   }
 ]

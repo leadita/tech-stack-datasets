@@ -1,5 +1,33 @@
 [
   {
+    "domain": "samgeer.com",
+    "title": "SAM GEER",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 75,
+    "tech_spend": 3553,
+    "crawled_at": "2026-12-25T13:13:00.611581321Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Squarespace",
+      "Swiftype",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "yolofederal.coop",
     "title": "Yolo Federal Credit Union",
     "business_name": "",
@@ -1932,37 +1960,6 @@
       "iGoDigital",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "samgeer.com",
-    "title": "SAM GEER",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 65,
-    "tech_spend": 5993,
-    "crawled_at": "2026-04-20T05:47:20.009101337Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Squarespace",
-      "Swiftype",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube",
-      "eLand"
     ]
   }
 ]
