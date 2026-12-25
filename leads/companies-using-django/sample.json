@@ -1,5 +1,103 @@
 [
   {
+    "domain": "rustedrootfarm.com",
+    "title": "Home - Rusted Root",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 12611,
+    "crawled_at": "2026-12-25T07:26:35.209050239Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Forms",
+      "Google My Business",
+      "Instagram Follow Button",
+      "RM Education",
+      "Square",
+      "The Fresh",
+      "Twitter Ads",
+      "University or College"
+    ]
+  },
+  {
+    "domain": "therusticrental.com",
+    "title": "The Rustic Rental",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2268,
+    "crawled_at": "2026-12-25T06:59:50.327518856Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "soimarriedacinephile.com",
+    "title": "So I Married a Cinephile | A Hilarious Movie Podcast",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 711,
+    "crawled_at": "2026-12-24T20:52:15.40679327Z",
+    "technologies": [
+      "Apple Auto Link Maker",
+      "B12",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "QUIC",
+      "University or College",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "autocreditquebec.com",
+    "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 17308,
+    "crawled_at": "2026-12-24T20:01:49.653945784Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "Twitter Ads",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "statpsych.com",
     "title": "Stat Psych | Long Island Outpatient Psychiatric Services",
     "business_name": "",
@@ -42,31 +140,6 @@
       "Google My Business",
       "Perl",
       "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "autocarloan.ca",
-    "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 17308,
-    "crawled_at": "2026-12-23T01:51:31.674216529Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "Twitter Ads",
-      "University or College",
       "reCAPTCHA"
     ]
   },
@@ -7603,79 +7676,6 @@
       "QUIC",
       "University or College",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "rustedrootfarm.com",
-    "title": "Home - Rusted Root",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 12611,
-    "crawled_at": "2026-04-20T03:27:58.665297412Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Forms",
-      "Google My Business",
-      "Instagram Follow Button",
-      "RM Education",
-      "Square",
-      "The Fresh",
-      "Twitter Ads",
-      "University or College"
-    ]
-  },
-  {
-    "domain": "therusticrental.com",
-    "title": "The Rustic Rental",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-20T03:17:20.009721168Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "soimarriedacinephile.com",
-    "title": "So I Married a Cinephile | A Hilarious Movie Podcast",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 711,
-    "crawled_at": "2026-04-19T22:51:47.226893298Z",
-    "technologies": [
-      "Apple Auto Link Maker",
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "QUIC",
-      "University or College",
-      "YouTube"
     ]
   }
 ]
