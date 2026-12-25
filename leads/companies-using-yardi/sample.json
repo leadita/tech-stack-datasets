@@ -1,5 +1,32 @@
 [
   {
+    "domain": "islainteractive.com",
+    "title": "Isla Interactive",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 43208,
+    "crawled_at": "2026-12-25T05:29:50.616142073Z",
+    "technologies": [
+      "Create React App",
+      "DAV",
+      "Google Cloud",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Maps",
+      "Google My Business",
+      "IcoMoon",
+      "InMotion Hosting",
+      "Parcel",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "Walmart",
+      "Yardi Systems",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "sealbeachhcc.com",
     "title": "Nursing Home in Seal Beach, CA | Seal Beach Health and Rehabilitation",
     "business_name": "",
@@ -4370,33 +4397,6 @@
       "Yardi Systems",
       "YouTube",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "islainteractive.com",
-    "title": "Isla Interactive",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 43208,
-    "crawled_at": "2026-04-20T02:38:19.994912944Z",
-    "technologies": [
-      "Create React App",
-      "DAV",
-      "Google Cloud",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Maps",
-      "Google My Business",
-      "IcoMoon",
-      "InMotion Hosting",
-      "Parcel",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "Walmart",
-      "Yardi Systems",
-      "jQuery"
     ]
   }
 ]
