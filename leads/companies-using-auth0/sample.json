@@ -1,5 +1,35 @@
 [
   {
+    "domain": "friendly4.ai",
+    "title": "friendly4AI GEO Scanner — AI-Readiness & AI Visibility | AEO",
+    "business_name": "friendly4AI",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 4730,
+    "crawled_at": "2026-12-24T16:22:18.050899035Z",
+    "technologies": [
+      "AI Log",
+      "Auth0",
+      "Bing Cashback",
+      "Bing Conversion Tracking",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Material-UI",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Ntent",
+      "Pleroma",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Tally",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "makeprojects.com",
     "title": "Search Our Project Library - Make: DIY Projects and Ideas for Makers",
     "business_name": "Make: Community",
@@ -3755,36 +3785,6 @@
       "Tailwind CSS",
       "UTF-8",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "friendly4ai.com",
-    "title": "friendly4AI GEO Scanner — AI-Readiness & AI Visibility | AEO",
-    "business_name": "friendly4AI",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 4730,
-    "crawled_at": "2026-11-25T16:46:12.086415628Z",
-    "technologies": [
-      "AI Log",
-      "Auth0",
-      "Bing Cashback",
-      "Bing Conversion Tracking",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Material-UI",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Ntent",
-      "Pleroma",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tally",
-      "UTF-8"
     ]
   },
   {
