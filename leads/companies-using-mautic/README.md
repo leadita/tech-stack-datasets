@@ -1,6 +1,6 @@
 # Companies Using Mautic (Live Dataset 2026)
 
-This folder contains an active list of 717 companies using **Mautic**. 
+This folder contains an active list of 713 companies using **Mautic**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 717
+- **Total Leads:** 713
 - **Verified:** Yes
-- **Last Updated:** 2026-12-25 19:45 UTC
+- **Last Updated:** 2026-12-26 19:45 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **717+** companies using Mautic.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **713+** companies using Mautic.
 
 [**⚡ Unlock the Full Mautic List with Contact Details**](https://leadita.com/leads/companies-using-mautic)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-12-25 19:45 UTC*
+*Last updated: 2026-12-26 19:45 UTC*
 *Data source: Leadita Technographic Intelligence*
