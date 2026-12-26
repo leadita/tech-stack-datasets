@@ -1,5 +1,33 @@
 [
   {
+    "domain": "deemerslanding.net",
+    "title": "Home | The Helm and Deemers Landing",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 19292,
+    "crawled_at": "2026-12-26T08:17:29.215903577Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Cloudflare",
+      "DAV",
+      "Follow Up Boss",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Negate",
+      "Nginx",
+      "Silicon Valley Web Hosting",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "therockfoundation.net",
     "title": "Home | The Rock Foundation - Real Estate",
     "business_name": "",
@@ -13448,34 +13476,6 @@
       "Twitter Ads",
       "UTF-8",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "deemerslanding.net",
-    "title": "Home | The Helm and Deemers Landing",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 37792,
-    "crawled_at": "2026-04-20T13:32:19.991769316Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Cloudflare",
-      "DAV",
-      "Follow Up Boss",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "HMDG",
-      "Heroku",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Negate",
-      "UTF-8"
     ]
   }
 ]
