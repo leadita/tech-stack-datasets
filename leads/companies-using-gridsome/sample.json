@@ -1,5 +1,50 @@
 [
   {
+    "domain": "elitecanines.com.au",
+    "title": "Dog Training Sunshine Coast | Elite Canines",
+    "business_name": "Elite Canine Training & Behaviour",
+    "country": "AUS",
+    "seo_score": 82,
+    "tech_spend": 7264,
+    "crawled_at": "2026-12-26T19:21:16.499543998Z",
+    "technologies": [
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Related Website Sites",
+      "Gridsome",
+      "Idaq",
+      "Netlify",
+      "PWA",
+      "Sanity",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "conwince.de",
+    "title": "- Conwince",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 20000,
+    "crawled_at": "2026-12-26T01:21:35.145492009Z",
+    "technologies": [
+      "Apache",
+      "DAV",
+      "Gridsome",
+      "K2F",
+      "SMC",
+      "Tailwind CSS",
+      "Unix"
+    ]
+  },
+  {
     "domain": "reubenjohn.com",
     "title": "Home - Reuben Koppenheffer - Web Developer",
     "business_name": "",
@@ -11832,44 +11877,6 @@
       "Unsplash",
       "YouTube",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "slevinthheaven.com",
-    "title": "Slevinth Heaven Ltd - Slevinth Heaven Ltd",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": "",
-    "crawled_at": "2026-04-21T21:14:19.983947605Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Gridsome",
-      "Netlify",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "davidbrendel.de",
-    "title": "Home | davidbrendel.de",
-    "business_name": "",
-    "country": "",
-    "seo_score": 45,
-    "tech_spend": 3,
-    "crawled_at": "2026-04-21T17:46:06.580973186Z",
-    "technologies": [
-      "Content Delivery Network",
-      "DAV",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Netlify",
-      "QUIC",
-      "Twitter Ads",
-      "UTF-8",
-      "jQuery"
     ]
   }
 ]
