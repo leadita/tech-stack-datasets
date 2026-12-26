@@ -9614,47 +9614,5 @@
       "Thank You",
       "UTF-8"
     ]
-  },
-  {
-    "domain": "mountaineerhonda.com",
-    "title": "Mountaineer Honda | New & Used Honda Dealer in West Virginia",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 57317,
-    "crawled_at": "2026-04-20T08:08:20.005065715Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Coming Soon Page",
-      "ConvertFlow",
-      "Dealer.com",
-      "DealerCenter",
-      "DealerInspire",
-      "DriveCentric",
-      "ElementUI",
-      "Elfsight",
-      "Express",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "IcoMoon",
-      "InitiativeS",
-      "Microdata for Google Shopping",
-      "Motive",
-      "Next.js",
-      "QUIC",
-      "RM Education",
-      "Share Link",
-      "Sitelinks Search Box",
-      "Subversion",
-      "UTF-8",
-      "Upstart",
-      "accessiBe"
-    ]
   }
 ]

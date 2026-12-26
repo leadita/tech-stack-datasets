@@ -3948,36 +3948,5 @@
       "University or College",
       "YouTube"
     ]
-  },
-  {
-    "domain": "norwoodfireplace.us",
-    "title": "Fireplaces in Natick, Franklin, and , MA | Fireplace installation and service | The Fireplace Shops",
-    "business_name": "The Fireplace Shops",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 32800,
-    "crawled_at": "2026-04-20T09:59:19.989979017Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Content Delivery Network",
-      "DAV",
-      "DealerOn",
-      "Fastly",
-      "Fastly CDN",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Maps",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Perl",
-      "QUIC",
-      "SiteW",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College"
-    ]
   }
 ]

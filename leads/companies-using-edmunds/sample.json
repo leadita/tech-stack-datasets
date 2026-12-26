@@ -1,5 +1,36 @@
 [
   {
+    "domain": "broadwickandberwickhotel.com",
+    "title": "Broadwick Soho",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 72,
+    "tech_spend": 141663,
+    "crawled_at": "2026-12-26T07:59:35.668523539Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Contento",
+      "Edmunds",
+      "Express",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "No-Q",
+      "Onyx Internet",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "The Fresh",
+      "Twitter Ads",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "woainow.com",
     "title": "News Radio 1200 WOAI - San Antonio’s News, Traffic and Weather Station",
     "business_name": "",
@@ -5176,40 +5207,6 @@
       "UTF-8",
       "University or College",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "broadwickandberwickhotel.com",
-    "title": "Broadwick Soho",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 72,
-    "tech_spend": 144103,
-    "crawled_at": "2026-04-20T13:26:19.988513602Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Contento",
-      "Edmunds",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "No-Q",
-      "Onyx Internet",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "The Fresh",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
