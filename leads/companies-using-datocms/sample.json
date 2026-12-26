@@ -1,5 +1,31 @@
 [
   {
+    "domain": "yanktech.net",
+    "title": "We develop long-range, high power wireless charging.",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 62,
+    "tech_spend": 22958,
+    "crawled_at": "2026-12-26T14:00:27.086910849Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Cloudflare Turnstile",
+      "Content Delivery Network",
+      "DatoCMS",
+      "Instagram Follow Button",
+      "Next.js",
+      "No-Q",
+      "Pico CSS",
+      "Pleroma",
+      "QUIC",
+      "Styled Components",
+      "Twitter Ads",
+      "UTF-8",
+      "Vector Internet Services",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "erreplus.pl",
     "title": "Strona Główna Fit&Ride | Blog pasowanie siodeł",
     "business_name": "",
@@ -24,32 +50,6 @@
       "ON24",
       "Paessler",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "yanktechnology.com",
-    "title": "We develop long-range, high power wireless charging.",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 22958,
-    "crawled_at": "2026-12-25T10:03:19.821495751Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Cloudflare Turnstile",
-      "Content Delivery Network",
-      "DatoCMS",
-      "Instagram Follow Button",
-      "Next.js",
-      "No-Q",
-      "Pico CSS",
-      "Pleroma",
-      "QUIC",
-      "Styled Components",
-      "Twitter Ads",
-      "UTF-8",
-      "Vector Internet Services",
-      "Vercel"
     ]
   },
   {
