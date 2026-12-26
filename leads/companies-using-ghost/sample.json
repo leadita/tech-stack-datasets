@@ -1,5 +1,77 @@
 [
   {
+    "domain": "thomaschittenden.org",
+    "title": "Thomas Chittenden | Vermont State Senate in Chittenden County",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 15000,
+    "crawled_at": "2026-12-25T22:13:58.10211516Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Express",
+      "GZIP Module",
+      "Ghost",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "Twitter Ads",
+      "UTF-8",
+      "Ubuntu",
+      "University or College",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "kassof.net",
+    "title": "Ben Kassof GIS",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 132,
+    "crawled_at": "2026-12-25T16:57:25.670505726Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Bunny Fonts",
+      "Express",
+      "Ghost",
+      "Microdata for Google Shopping",
+      "UTF-8",
+      "eLand",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "feibustech.com",
+    "title": "FeibusTech",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 13060,
+    "crawled_at": "2026-12-25T13:31:02.578676963Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "Ghost",
+      "Microdata for Google Shopping",
+      "Onyx Internet",
+      "OpenResty",
+      "Parcel",
+      "UTF-8",
+      "YouTube",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "delafuente.nl",
     "title": "Ramon de la Fuente. No Play, no gain!",
     "business_name": "",
@@ -3156,31 +3228,6 @@
       "Python",
       "UTF-8",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "thomaschittenden.us",
-    "title": "Thomas Chittenden | Vermont State Senate in Chittenden County",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 15000,
-    "crawled_at": "2026-11-26T22:58:39.976866527Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Express",
-      "GZIP Module",
-      "Ghost",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Twitter Ads",
-      "UTF-8",
-      "Ubuntu",
-      "University or College",
-      "YouTube"
     ]
   },
   {
@@ -13258,53 +13305,6 @@
       "Microdata for Google Shopping",
       "OpenResty",
       "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "csi-tech.com.sg",
-    "title": "CSI Tech Pte Ltd",
-    "business_name": "",
-    "country": "SGP",
-    "seo_score": 72,
-    "tech_spend": 3100,
-    "crawled_at": "2026-05-03T12:47:20.014119095Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Ghost",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Microdata for Google Shopping",
-      "Perl",
-      "Pico CSS",
-      "Tailwind CSS",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "sehaislam.com",
-    "title": "Carbon Copy",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 660,
-    "crawled_at": "2026-05-03T10:50:20.004458928Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Express",
-      "GZIP Module",
-      "Ghost",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Twitter Ads",
-      "UTF-8",
-      "Ubuntu",
       "jsDelivr"
     ]
   }
