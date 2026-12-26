@@ -1,12 +1,12 @@
 [
   {
-    "domain": "dynamiccatholic.net",
+    "domain": "yourdecisionpoint.com",
     "title": "Dynamic Catholic Homepage | Be Bold. Be Catholic.",
     "business_name": "Dynamic Catholic",
     "country": "",
-    "seo_score": 67,
+    "seo_score": 72,
     "tech_spend": 643423,
-    "crawled_at": "2026-12-25T13:01:46.522978067Z",
+    "crawled_at": "2026-12-26T09:49:23.082617997Z",
     "technologies": [
       "501c3 Status Nonprofit",
       "AWS WAF Challenge",
@@ -25,7 +25,6 @@
       "Microsoft Clarity",
       "Quotient",
       "Salesforce Commerce Cloud",
-      "Subversion",
       "Swell Rewards",
       "Twitter Ads",
       "UTF-8",
@@ -15597,49 +15596,6 @@
       "UTF-8",
       "UserWay",
       "iGoDigital"
-    ]
-  },
-  {
-    "domain": "bowflexinternational.com",
-    "title": "Support | BowFlex",
-    "business_name": "",
-    "country": "KEN",
-    "seo_score": 67,
-    "tech_spend": 787998,
-    "crawled_at": "2026-04-20T16:45:44.537480726Z",
-    "technologies": [
-      "AdEmails",
-      "Adobe Analytics",
-      "Adobe Creative Cloud WebFonts",
-      "Adobe Marketing Cloud",
-      "Adult Content",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "AutoComplete",
-      "CDN JS",
-      "CQuotient",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Fireblade",
-      "Font Awesome",
-      "Fonts.com",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "KVH",
-      "Microdata for Google Shopping",
-      "Perl",
-      "QUIC",
-      "Quotient",
-      "Salesforce Commerce Cloud",
-      "Schema Plugin",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube",
-      "reCAPTCHA"
     ]
   }
 ]
