@@ -1,5 +1,37 @@
 [
   {
+    "domain": "motosynthetic.com",
+    "title": "AMSOIL Synthetic Oil in Oakley, CA | Motosynthetic",
+    "business_name": "AMSOIL INC.",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 32340,
+    "crawled_at": "2026-12-25T23:42:44.358579618Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "ByteDance",
+      "ClickUp",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "DAV",
+      "Facebook Reseller",
+      "Fireblade",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "LinkedIn Pixel",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Next.js",
+      "Ntent",
+      "QUIC",
+      "Stripe",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "edgeimm.com",
     "title": "Edge Immigration - Saskatchewan Immigration Consultants | Saskatoon",
     "business_name": "",
@@ -18773,24 +18805,6 @@
       "WordPress Multisite",
       "WordPress Stats",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "wandleparkcafe.co.uk",
-    "title": "Wandle Park Arts Cafe - Croydon",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": "",
-    "crawled_at": "2026-05-08T18:29:19.978035187Z",
-    "technologies": [
-      "Bunny Fonts",
-      "ClickUp",
-      "Content Delivery Network",
-      "GZIP Module",
-      "Nginx",
-      "UTF-8",
-      "jsDelivr"
     ]
   }
 ]
