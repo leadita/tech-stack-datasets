@@ -1,5 +1,57 @@
 [
   {
+    "domain": "tryapril.com",
+    "title": "AI accounting agents for construction and manufacturing",
+    "business_name": "ProcIndex",
+    "country": "VEN",
+    "seo_score": 77,
+    "tech_spend": 50080,
+    "crawled_at": "2026-12-27T09:50:11.005999759Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon CloudFront",
+      "Apture Linking Platform",
+      "Cisco/Arrowpoint Content Service Switch",
+      "CloudFront",
+      "Content Delivery Network",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "Oracle Cloud",
+      "QUIC",
+      "Sage Intacct",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "nominalhub.com",
+    "title": "Nominal • Nominal | Agentic AI Platform That Runs Your Accounting",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 71366,
+    "crawled_at": "2026-12-27T02:18:47.429966325Z",
+    "technologies": [
+      "Content Delivery Network",
+      "DAV",
+      "Google Related Website Sites",
+      "Instagram Follow Button",
+      "K2F",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Netlify",
+      "No-Q",
+      "Oracle Cloud",
+      "Sage Intacct",
+      "Sanity",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "gravitysolutions.net",
     "title": "Gravity Solutions Limited",
     "business_name": "",
@@ -1096,33 +1148,6 @@
       "UTF-8",
       "Xero",
       "arsys.es"
-    ]
-  },
-  {
-    "domain": "scalenominal.com",
-    "title": "Nominal • Nominal | Agentic AI Platform That Runs Your Accounting",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 71366,
-    "crawled_at": "2026-12-14T17:12:37.24682464Z",
-    "technologies": [
-      "Content Delivery Network",
-      "DAV",
-      "Google Related Website Sites",
-      "Instagram Follow Button",
-      "K2F",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Netlify",
-      "No-Q",
-      "Oracle Cloud",
-      "QUIC",
-      "Sage Intacct",
-      "Sanity",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube"
     ]
   },
   {
@@ -15162,45 +15187,6 @@
       "YouTube",
       "jQuery",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "fpces.com",
-    "title": "FPC Solutions – Empowering Your Business with Innovative IT Solutions",
-    "business_name": "",
-    "country": "ZAF",
-    "seo_score": 70,
-    "tech_spend": 74948,
-    "crawled_at": "2026-04-20T22:50:19.984742407Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Astra Theme",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Elementor",
-      "ElementsKit Elementor",
-      "EmbedPress",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Header, Footer and Blocks for Elementor",
-      "NFOrce Internet",
-      "PHP",
-      "QUIC",
-      "Sage Intacct",
-      "Theme In WP",
-      "Twitter Ads",
-      "UTF-8",
-      "Wangsu",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Related Posts",
-      "jQuery"
     ]
   }
 ]
