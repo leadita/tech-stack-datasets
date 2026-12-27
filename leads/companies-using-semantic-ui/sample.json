@@ -1,5 +1,46 @@
 [
   {
+    "domain": "miprestadito.us",
+    "title": "Prestadito Cash",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 57,
+    "tech_spend": 162,
+    "crawled_at": "2026-12-27T06:30:05.726099861Z",
+    "technologies": [
+      "Express",
+      "Font Awesome",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Maps",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "QUIC",
+      "Semantic UI",
+      "Visual Studio",
+      "WhatsApp Sharing"
+    ]
+  },
+  {
+    "domain": "kiosque-lextenso.fr",
+    "title": "Lextenso",
+    "business_name": "",
+    "country": "",
+    "seo_score": 30,
+    "tech_spend": "",
+    "crawled_at": "2026-12-27T00:55:06.279596467Z",
+    "technologies": [
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Express",
+      "Semantic UI",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "vcfmw.org",
     "title": "Home | Vintage Computer Festival Midwest",
     "business_name": "",
@@ -6797,22 +6838,6 @@
       "UTF-8",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "kiosquelextenso.fr",
-    "title": "Lextenso",
-    "business_name": "",
-    "country": "",
-    "seo_score": 30,
-    "tech_spend": "",
-    "crawled_at": "2026-10-12T01:10:45.029786794Z",
-    "technologies": [
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Express",
-      "Semantic UI",
-      "UTF-8"
     ]
   },
   {
@@ -15040,34 +15065,6 @@
       "Ubuntu",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "allnewfoundlandlabrador.com",
-    "title": "allNewfoundlandLabrador",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 70,
-    "tech_spend": 21692,
-    "crawled_at": "2026-05-18T23:05:19.980806191Z",
-    "technologies": [
-      "Amazon WAF Blocked",
-      "Angular",
-      "Apture Linking Platform",
-      "Cookies and You",
-      "DC74",
-      "Fireblade",
-      "GZIP Module",
-      "Google My Business",
-      "Line2",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Next.js",
-      "Perl",
-      "Pleroma",
-      "Semantic UI",
-      "Smart App Banner",
-      "UTF-8"
     ]
   }
 ]
