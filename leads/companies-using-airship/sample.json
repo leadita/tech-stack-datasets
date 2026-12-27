@@ -1,5 +1,26 @@
 [
   {
+    "domain": "royceashlandgroup.com",
+    "title": "Royce Ashland Group, Inc",
+    "business_name": "",
+    "country": "MYS",
+    "seo_score": 70,
+    "tech_spend": 93120,
+    "crawled_at": "2026-12-27T13:36:00.909520416Z",
+    "technologies": [
+      "Airship CRM",
+      "GoDaddy",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "PWA",
+      "UTF-8",
+      "Wangsu",
+      "Website Tonight"
+    ]
+  },
+  {
     "domain": "redairship.com",
     "title": "Red Airship | AI and Spatial Computing For Enterprises",
     "business_name": "",
@@ -3864,75 +3885,6 @@
       "jQuery",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "royceashlandgroup.com",
-    "title": "Royce Ashland Group, Inc",
-    "business_name": "",
-    "country": "MYS",
-    "seo_score": 70,
-    "tech_spend": 93120,
-    "crawled_at": "2026-04-21T01:38:19.977236885Z",
-    "technologies": [
-      "Airship CRM",
-      "GoDaddy",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "PWA",
-      "UTF-8",
-      "Wangsu",
-      "Website Tonight"
-    ]
-  },
-  {
-    "domain": "hangglidingspectacular.com",
-    "title": "54th Annual Hang Gliding Spectacular | Kitty Hawk Kites",
-    "business_name": "Kitty Hawk Kites",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 131396,
-    "crawled_at": "2026-04-20T21:08:19.979420538Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Airship CRM",
-      "Angular",
-      "CCSI",
-      "Cloudflare",
-      "Content Delivery Network",
-      "Countdown Timer Ultimate",
-      "DAV",
-      "EmbedPress",
-      "Etsy",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "Font Awesome",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Gravity Forms",
-      "HubSpot Conversations",
-      "HubSpot WordPress Plugin",
-      "Hubspot",
-      "Instagram Feed for WordPress",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Microsoft Clarity",
-      "PHP",
-      "Tailwind CSS",
-      "Theme In WP",
-      "UTF-8",
-      "UberMenu",
-      "WP Engine",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]
