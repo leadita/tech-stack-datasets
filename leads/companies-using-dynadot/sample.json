@@ -4276,44 +4276,5 @@
       "UTF-8",
       "Way"
     ]
-  },
-  {
-    "domain": "lbhi.org",
-    "title": "Latino Behavioral Health Institute | Non-Profit Website",
-    "business_name": "",
-    "country": "ITA",
-    "seo_score": 60,
-    "tech_spend": 36,
-    "crawled_at": "2026-04-21T01:29:19.994365412Z",
-    "technologies": [
-      "Dynadot",
-      "Google Analytics",
-      "LiteSpeed",
-      "QUIC",
-      "UTF-8",
-      "WordPress"
-    ]
-  },
-  {
-    "domain": "rotaipo.com",
-    "title": "ROTAIPO",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 890,
-    "crawled_at": "2026-04-20T22:14:33.614041455Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "CloudFront",
-      "Dynadot",
-      "ETranslate",
-      "ElementUI",
-      "Font Awesome",
-      "GTranslate",
-      "GZIP Module",
-      "Google My Business",
-      "TradingView",
-      "UTF-8"
-    ]
   }
 ]
