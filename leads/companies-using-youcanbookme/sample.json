@@ -1,5 +1,43 @@
 [
   {
+    "domain": "restorationacademy.org",
+    "title": "Restoration Academy",
+    "business_name": "4600 Carnegie Ave",
+    "country": "GBR",
+    "seo_score": 75,
+    "tech_spend": 32581,
+    "crawled_at": "2026-12-26T15:51:08.628624974Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Aruba",
+      "Express",
+      "FACTS Management",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Squarespace",
+      "Twitter Ads",
+      "UTF-8",
+      "University or College",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouCanBookMe",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "cyrock.ai",
     "title": "cyrock.ai",
     "business_name": "",
@@ -18669,26 +18707,6 @@
       "WordPress Multisite",
       "WordPress Stats",
       "YouCanBookMe"
-    ]
-  },
-  {
-    "domain": "mortgageoptions.info",
-    "title": "mortgage broker jamaica queens",
-    "business_name": "",
-    "country": "NZL",
-    "seo_score": 67,
-    "tech_spend": 8308,
-    "crawled_at": "2026-08-10T23:03:37.419059262Z",
-    "technologies": [
-      "Alternate Protocol",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "RM Education",
-      "UTF-8",
-      "YouCanBookMe",
-      "Zoho Sites"
     ]
   }
 ]
