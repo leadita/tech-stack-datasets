@@ -1,5 +1,24 @@
 [
   {
+    "domain": "untenlinks.net",
+    "title": "nathan (@zeitschlag@untenlinks.net)",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 120,
+    "crawled_at": "2026-12-27T11:58:30.726162311Z",
+    "technologies": [
+      "Alternate Protocol",
+      "GZIP Module",
+      "Mastodon",
+      "Micro.blog",
+      "Python",
+      "Tailwind CSS",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "davewood.ca",
     "title": "Dave Wood",
     "business_name": "",

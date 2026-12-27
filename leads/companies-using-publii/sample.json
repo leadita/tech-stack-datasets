@@ -1,5 +1,30 @@
 [
   {
+    "domain": "magneticfidelity.com",
+    "title": "Agnew Analog",
+    "business_name": "Agnew Analog",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2589,
+    "crawled_at": "2026-12-26T18:58:39.409668962Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Publii",
+      "Scully",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "polinaumova.com",
     "title": "polina naumova | painting",
     "business_name": "polina naumova",
@@ -274,31 +299,6 @@
       "Wangsu",
       "Zope",
       "eLand"
-    ]
-  },
-  {
-    "domain": "agnewanalog.com",
-    "title": "Agnew Analog",
-    "business_name": "Agnew Analog",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 2589,
-    "crawled_at": "2026-12-20T10:54:20.897476682Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Publii",
-      "Scully",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube",
-      "jsDelivr"
     ]
   },
   {
@@ -7889,23 +7889,6 @@
       "Publii",
       "UTF-8",
       "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "cursy.site",
-    "title": "Cursy Sites - The PUBLII Killer | Drag & Drop Static Site Generator",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 63,
-    "crawled_at": "2026-04-20T21:29:20.011129547Z",
-    "technologies": [
-      "Apache",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Publii"
     ]
   }
 ]
