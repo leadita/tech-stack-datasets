@@ -5353,40 +5353,5 @@
       "WordPress",
       "WordPress Multisite"
     ]
-  },
-  {
-    "domain": "socialcarrotreviews.com.au",
-    "title": "Social Carrot AI-Reviews - The Growth Engine for Local Businesses",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 4478,
-    "crawled_at": "2026-04-21T01:03:24.124203275Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Alternate Protocol",
-      "Authorize.net",
-      "Better Lead Generation Services",
-      "Content Delivery Network",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Customer Reviews",
-      "Google Font API",
-      "Google Maps",
-      "No-Q",
-      "Nuxt.js",
-      "Pabbly",
-      "Thank You",
-      "UTF-8"
-    ]
   }
 ]
