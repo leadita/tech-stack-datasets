@@ -1,5 +1,74 @@
 [
   {
+    "domain": "alexaung.tech",
+    "title": "Tech Consultant for SaaS, Cloud & Automation | AMO.Consulting",
+    "business_name": "",
+    "country": "SGP",
+    "seo_score": 77,
+    "tech_spend": 16040,
+    "crawled_at": "2026-12-27T20:28:03.625231624Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "DAV",
+      "Docusaurus",
+      "Express",
+      "GitHub Hosting",
+      "GoDaddy",
+      "Perl",
+      "Python",
+      "QUIC",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "University or College",
+      "Visual Studio"
+    ]
+  },
+  {
+    "domain": "mxrap.com",
+    "title": "mXrap",
+    "business_name": "",
+    "country": "AUS",
+    "seo_score": 57,
+    "tech_spend": "",
+    "crawled_at": "2026-12-27T17:24:55.436091775Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Docusaurus",
+      "KaTeX",
+      "LiteSpeed",
+      "Perl",
+      "Tailwind CSS",
+      "jsDelivr",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "felipezorzo.com",
+    "title": "Felipe Zorzo · Senior software developer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 2400,
+    "crawled_at": "2026-12-27T09:31:22.747532923Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Docusaurus",
+      "GitHub Hosting",
+      "Oracle Cloud",
+      "Perl",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "brocodelab.live",
     "title": "Software Development Company Guwahati, Kolkata, Assam & Singapore | Bro Code Lab",
     "business_name": "Bro Code Lab",
@@ -2040,27 +2109,6 @@
       "GZIP Module",
       "Perl",
       "monday.com"
-    ]
-  },
-  {
-    "domain": "felipezorzo.com.br",
-    "title": "Felipe Zorzo",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 2400,
-    "crawled_at": "2026-11-21T17:38:45.879450776Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Docusaurus",
-      "GitHub Hosting",
-      "Oracle Cloud",
-      "Perl",
-      "UTF-8"
     ]
   },
   {
@@ -12600,55 +12648,6 @@
       "UTF-8",
       "University or College",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "openwa.dev",
-    "title": "Hello from @open-wa/wa-automate-nodejs | @open-wa/wa-automate-nodejs",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 600,
-    "crawled_at": "2026-04-27T20:20:20.014843294Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Ntent",
-      "Perl",
-      "QUIC",
-      "RawGit",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "lottietovideo.com",
-    "title": "Convert Lottie to mp4 | Lottie to Video",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 600,
-    "crawled_at": "2026-04-27T15:05:20.012740301Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Perl",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "shadcn ui"
     ]
   }
 ]

@@ -1,5 +1,60 @@
 [
   {
+    "domain": "noblebeastwines.com",
+    "title": "noble beast",
+    "business_name": "",
+    "country": "",
+    "seo_score": 35,
+    "tech_spend": "",
+    "crawled_at": "2026-12-27T14:06:09.183834711Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Gridsome",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "vinomahendran.com",
+    "title": "Home - Vino Mahendran",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 721,
+    "crawled_at": "2026-12-27T08:03:56.101862305Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Fastly",
+      "Freepik",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Medium",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "muzych.uk",
+    "title": "Andrei Muzychuk — Software Engineer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 60,
+    "crawled_at": "2026-12-27T06:58:14.106936786Z",
+    "technologies": [
+      "GZIP Module",
+      "Gridsome",
+      "Nginx",
+      "Oracle Cloud",
+      "PHP",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College"
+    ]
+  },
+  {
     "domain": "elitecanines.com.au",
     "title": "Dog Training Sunshine Coast | Elite Canines",
     "business_name": "Elite Canine Training & Behaviour",
@@ -11810,73 +11865,6 @@
       "LiteSpeed",
       "QUIC",
       "Tailwind CSS"
-    ]
-  },
-  {
-    "domain": "gozo-taxi.com",
-    "title": "Gozo Taxi Service | Official Website - Gozo Taxi",
-    "business_name": "",
-    "country": "MLT",
-    "seo_score": 67,
-    "tech_spend": 71278,
-    "crawled_at": "2026-04-22T05:38:19.998102517Z",
-    "technologies": [
-      "Content Delivery Network",
-      "DAV",
-      "Financial Services Guide",
-      "Google Related Website Sites",
-      "Gridsome",
-      "KVH",
-      "Netlify",
-      "No-Q",
-      "SMC",
-      "Subversion",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "ibnabubakre.xyz",
-    "title": "Abdulqudus Abubakre | Frontend Developer | ibn-abubakre.xyz",
-    "business_name": "",
-    "country": "NGA",
-    "seo_score": 62,
-    "tech_spend": 377,
-    "crawled_at": "2026-04-22T03:44:19.99951795Z",
-    "technologies": [
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Gridsome",
-      "Netlify",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "rayh.io",
-    "title": "Ray Yamamoto Hilton | Space, Engineering, Science, Music | Ray Yamamoto Hilton",
-    "business_name": "",
-    "country": "AUS",
-    "seo_score": 77,
-    "tech_spend": 352,
-    "crawled_at": "2026-04-22T00:42:20.001705183Z",
-    "technologies": [
-      "Content Delivery Network",
-      "DAV",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Netlify",
-      "Python",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Unsplash",
-      "YouTube",
-      "shadcn ui"
     ]
   }
 ]
