@@ -1,5 +1,27 @@
 [
   {
+    "domain": "hoppsyrobot.com",
+    "title": "Hoppsy Robot Bunny Rabbit™ | Official Site Interactive AI Bunny Toy for Kids & Families",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 23988,
+    "crawled_at": "2026-12-27T03:08:11.942458971Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cloudflare",
+      "Cloudflare Stream",
+      "Everflow",
+      "Express",
+      "NFOrce Internet",
+      "Oddle",
+      "QUIC",
+      "TrackingMore",
+      "UTF-8",
+      "WordPress"
+    ]
+  },
+  {
     "domain": "fincenadvisors.com",
     "title": "BOI Filing, Beneficial Ownership Reporting | FinCEN Advisors",
     "business_name": "FinCen Advisors",
@@ -7408,29 +7430,6 @@
       "UTF-8",
       "UserWay",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "hoppsyrobot.com",
-    "title": "Hoppsy Robot Bunny Rabbit™ | Official Site Interactive AI Bunny Toy for Kids & Families",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 23988,
-    "crawled_at": "2026-04-20T21:08:20.014376323Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cloudflare",
-      "Cloudflare Stream",
-      "Everflow",
-      "Express",
-      "LiteSpeed",
-      "NFOrce Internet",
-      "Oddle",
-      "QUIC",
-      "TrackingMore",
-      "UTF-8",
-      "WordPress"
     ]
   }
 ]
