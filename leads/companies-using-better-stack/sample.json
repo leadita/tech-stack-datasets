@@ -1,5 +1,50 @@
 [
   {
+    "domain": "xserv.pp.ua",
+    "title": "xxanqw status",
+    "business_name": "",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 600,
+    "crawled_at": "2026-12-27T06:51:54.062505968Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon CloudFront",
+      "Better Stack",
+      "CloudFront",
+      "Cloudflare",
+      "Content Delivery Network",
+      "DoubleClick Bid Manager",
+      "Fastly",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Pagekit",
+      "Tailwind CSS",
+      "UTF-8",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "dummy.cafe",
+    "title": "dummy.cafe",
+    "business_name": "dummy.cafe",
+    "country": "",
+    "seo_score": 47,
+    "tech_spend": 60,
+    "crawled_at": "2026-12-27T03:37:35.336406416Z",
+    "technologies": [
+      "Astro",
+      "Better Stack",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Microdata for Google Shopping",
+      "PWA",
+      "Yandex Hosting"
+    ]
+  },
+  {
     "domain": "youtubetranscript.dev",
     "title": "YouTube Transcript | YouTubeTranscript.dev",
     "business_name": "YouTubeTranscript.dev",
@@ -3149,27 +3194,6 @@
     ]
   },
   {
-    "domain": "dummy.to",
-    "title": "dummy.cafe",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 60,
-    "crawled_at": "2026-05-10T22:05:20.003051017Z",
-    "technologies": [
-      "Astro",
-      "Better Stack",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "Microdata for Google Shopping",
-      "PWA",
-      "Tailwind CSS",
-      "Yandex Hosting"
-    ]
-  },
-  {
     "domain": "status.oo.nl",
     "title": "oo.nl status",
     "business_name": "",
@@ -4720,44 +4744,6 @@
       "UTF-8",
       "YouTube",
       "itch.io"
-    ]
-  },
-  {
-    "domain": "xserv.pp.ua",
-    "title": "xxanqw status",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 9516,
-    "crawled_at": "2026-04-20T22:41:20.016194395Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Barchart",
-      "Better Stack",
-      "Bing Cashback",
-      "Bing Conversion Tracking",
-      "CloudFront",
-      "Cloudflare",
-      "Content Delivery Network",
-      "DoubleClick Bid Manager",
-      "Facebook Reseller",
-      "Fastly",
-      "Fireblade",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Heroku",
-      "Nginx",
-      "Pagekit",
-      "Plausible Analytics",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "Twitter Analytics",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
