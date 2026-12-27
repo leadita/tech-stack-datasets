@@ -1,5 +1,28 @@
 [
   {
+    "domain": "evergreenlegalstrategies.com",
+    "title": "Evergreen Legal Strategies",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 9036,
+    "crawled_at": "2026-12-27T00:34:18.607543404Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Amazon",
+      "Amazon CloudFront",
+      "CloudFront",
+      "Cloudflare",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Lever",
+      "Tailwind CSS",
+      "UTF-8",
+      "WF Cookie Consent",
+      "Webflow"
+    ]
+  },
+  {
     "domain": "armyites4s.net",
     "title": "Pingwind",
     "business_name": "",

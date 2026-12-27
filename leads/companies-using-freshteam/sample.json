@@ -1,5 +1,32 @@
 [
   {
+    "domain": "awfullynice.co",
+    "title": "Awfully Nice",
+    "business_name": "",
+    "country": "",
+    "seo_score": 45,
+    "tech_spend": 26249,
+    "crawled_at": "2026-12-27T17:18:26.472110313Z",
+    "technologies": [
+      "Aruba",
+      "Express",
+      "Freshteam",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "Twitter Ads",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "keyprotek.com",
     "title": "Protective Key Fob & Remote Starter Covers / Worldwide Shipping – KeyProtek",
     "business_name": "",
@@ -2446,36 +2473,6 @@
       "YouTube",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "awfullynice.co",
-    "title": "Awfully Nice",
-    "business_name": "",
-    "country": "",
-    "seo_score": 45,
-    "tech_spend": 26312,
-    "crawled_at": "2026-04-21T03:08:20.025965713Z",
-    "technologies": [
-      "Aruba",
-      "Express",
-      "Freshteam",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube",
-      "eLand"
     ]
   }
 ]
