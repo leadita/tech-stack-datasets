@@ -1,5 +1,35 @@
 [
   {
+    "domain": "wholepet-southcharlotte.com",
+    "title": "Veterinarian in Charlotte, NC | Whole Pet Veterinary Hospital South Charlotte – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 65380,
+    "crawled_at": "2026-12-27T08:54:02.192322051Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Express",
+      "GZIP Module",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "InitiativeS",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "Monetate",
+      "QUIC",
+      "Tailwind CSS",
+      "Visual Studio",
+      "YouTube",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "visexp-sms.com",
     "title": "Opticians, Glasses, Sunglasses & Contact Lenses | Vision Express",
     "business_name": "",
@@ -17543,37 +17573,6 @@
       "Wistia",
       "YouTube",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "wholepet-southcharlotte.com",
-    "title": "Veterinarian in Charlotte, NC | Whole Pet Veterinary Hospital South Charlotte – Your Trusted Veterinary Clinic for Pet Wellness, Surgery, Emergency Care & More. Book an Appointment Today!",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 65380,
-    "crawled_at": "2026-04-20T23:35:19.996316832Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "InitiativeS",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Microsoft Azure",
-      "Microsoft IIS",
-      "Monetate",
-      "Tailwind CSS",
-      "Visual Studio",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]
