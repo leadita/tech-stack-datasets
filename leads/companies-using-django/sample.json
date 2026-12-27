@@ -1,5 +1,74 @@
 [
   {
+    "domain": "improvleap.com",
+    "title": "Corporate Workshops & Classes - Improv LEAP",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 16576,
+    "crawled_at": "2026-12-27T09:50:11.002242641Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "IcoMoon",
+      "QUIC"
+    ]
+  },
+  {
+    "domain": "potsdammainstreet.com",
+    "title": "Potsdam Main Street Apartments - Rentals in Potsdam NY",
+    "business_name": "",
+    "country": "DEU",
+    "seo_score": 72,
+    "tech_spend": 1300,
+    "crawled_at": "2026-12-27T03:15:37.13035991Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Line2",
+      "Perl",
+      "QUIC",
+      "University or College",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "watermelonanalytics.com",
+    "title": "Watermelon Analytics | Online Marketing & Analytics New York",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 2268,
+    "crawled_at": "2026-12-27T02:59:50.676032333Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "Twitter Ads",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "badcreditottawa.ca",
     "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
     "business_name": "",
@@ -7487,128 +7556,6 @@
       "Google My Business",
       "QUIC",
       "University or College"
-    ]
-  },
-  {
-    "domain": "improvleap.com",
-    "title": "Corporate Workshops & Classes - Improv LEAP",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 16576,
-    "crawled_at": "2026-04-21T00:02:14.426728162Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "IcoMoon",
-      "QUIC"
-    ]
-  },
-  {
-    "domain": "potsdammainstreet.com",
-    "title": "Potsdam Main Street Apartments - Rentals in Potsdam NY",
-    "business_name": "",
-    "country": "DEU",
-    "seo_score": 72,
-    "tech_spend": 1300,
-    "crawled_at": "2026-04-20T21:11:20.019326455Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Line2",
-      "Perl",
-      "QUIC",
-      "University or College",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "watermelonanalytics.com",
-    "title": "Watermelon Analytics | Online Marketing & Analytics New York",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-20T21:06:53.192803248Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "Twitter Ads",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "thewolfcg.com",
-    "title": "Homes Buy the Ocean - Serving Sellers & Buyers",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 67,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-20T17:56:19.985869711Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "communitypay.us",
-    "title": "HOA Accounting & Governance Software | CommunityPay",
-    "business_name": "CommunityPay",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 7200,
-    "crawled_at": "2026-04-20T17:26:20.034703471Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon",
-      "Bulma",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "D3 JS",
-      "Django",
-      "ElementUI",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Heroku",
-      "NFOrce Internet",
-      "PWA",
-      "Pleroma",
-      "QUIC",
-      "Storyblocks",
-      "Stripe",
-      "Tailwind CSS",
-      "UTF-8",
-      "jsDelivr"
     ]
   }
 ]
