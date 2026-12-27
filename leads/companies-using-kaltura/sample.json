@@ -1,5 +1,40 @@
 [
   {
+    "domain": "clevelandclinicexpressions.org",
+    "title": "Education Programs | Cleveland Clinic",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 298448,
+    "crawled_at": "2026-12-27T13:12:12.783330351Z",
+    "technologies": [
+      "Adobe Analytics",
+      "Adobe Marketing Cloud",
+      "Alternate Protocol",
+      "Azure Edge",
+      "Cloudflare",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "Express",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Kaltura",
+      "Microsoft Azure",
+      "Microsoft Azure Verified CDN",
+      "Optimizely Recommendations",
+      "To Top",
+      "Twitter Ads",
+      "UTF-8",
+      "Visual Studio",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "play.ju.se",
     "title": "JU play - Jönköping University",
     "business_name": "",
@@ -18372,41 +18407,6 @@
       "UTF-8",
       "Vercel",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "clevelandclinicexpressions.org",
-    "title": "Education Programs | Cleveland Clinic",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 300848,
-    "crawled_at": "2026-04-21T01:29:19.979547432Z",
-    "technologies": [
-      "Adobe Analytics",
-      "Adobe Marketing Cloud",
-      "Alternate Protocol",
-      "Amazon",
-      "Azure Edge",
-      "Cloudflare",
-      "Cloudflare Web Analytics",
-      "Express",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Kaltura",
-      "Microsoft Azure",
-      "Microsoft Azure Verified CDN",
-      "Optimizely Recommendations",
-      "To Top",
-      "Twitter Ads",
-      "UTF-8",
-      "Visual Studio",
-      "YouTube",
-      "eLand"
     ]
   }
 ]
