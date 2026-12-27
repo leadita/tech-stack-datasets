@@ -1,5 +1,35 @@
 [
   {
+    "domain": "livijoyhoops.com",
+    "title": "LiviJoyHoops",
+    "business_name": "LiviJoyHoops",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 76073,
+    "crawled_at": "2026-12-27T08:03:56.102810097Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Customer Reviews",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "USPS",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "trackingi.com",
     "title": "Live Tracker : IPOs, Package, Local Guide",
     "business_name": "",
@@ -19084,45 +19114,6 @@
       "USPS",
       "UTF-8",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "cyberdrill.ai",
-    "title": "Cyber Drill AI - Complete Phishing Detection Training",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 11148,
-    "crawled_at": "2026-06-04T09:23:19.970507166Z",
-    "technologies": [
-      "Adult Content",
-      "Alternate Protocol",
-      "Amazon Link Enchancer",
-      "Amazon Widgets",
-      "Charity Navigator",
-      "Content Delivery Network",
-      "Fastly",
-      "Financial Industry Regulatory Authority",
-      "Fireblade",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "NFOrce Internet",
-      "Python",
-      "QUIC",
-      "RM Education",
-      "Shopify",
-      "Slack",
-      "StatCounter",
-      "Thank You",
-      "UPS",
-      "USPS",
-      "UTF-8",
-      "University or College",
-      "Web3Forms",
-      "YouTube"
     ]
   }
 ]
