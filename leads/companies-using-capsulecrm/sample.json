@@ -1,5 +1,38 @@
 [
   {
+    "domain": "smartertools.app",
+    "title": "SmarterTools - Find Your Perfect SaaS Stack",
+    "business_name": "SmarterTools",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 36688,
+    "crawled_at": "2026-12-27T21:47:49.6421203Z",
+    "technologies": [
+      "Amplemarket",
+      "Amplitude",
+      "Apture Linking Platform",
+      "Astro",
+      "Campaign Monitor Widget",
+      "CapsuleCRM",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "OpenAI",
+      "RM Education",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "okanaganradontesting.ca",
     "title": "Home Inspections Kelowna | Stix Property Inspections, Kelowna, BC",
     "business_name": "",
