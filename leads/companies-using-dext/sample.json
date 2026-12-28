@@ -1,5 +1,35 @@
 [
   {
+    "domain": "homeaidext.com",
+    "title": "Fort Wayne Roofing & Exterior Contractors | HomeAid Exteriors",
+    "business_name": "HomeAid Exteriors",
+    "country": "USA",
+    "seo_score": 87,
+    "tech_spend": 960,
+    "crawled_at": "2026-12-27T16:29:47.397752361Z",
+    "technologies": [
+      "Adult Content",
+      "Content Delivery Network",
+      "Dext",
+      "Facebook Conversion Tracking",
+      "Facebook Login",
+      "Facebook Messenger Platform",
+      "Facebook Pixel",
+      "Facebook Reseller",
+      "Facebook Tag API",
+      "Google Analytics",
+      "Google Customer Reviews",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "yorkshirent.com",
     "title": "stress-free bookkeeping & tax preparation | Yorkshire Enterprises Inc.",
     "business_name": "Yorkshire Enterprises Inc.",
@@ -5250,36 +5280,6 @@
       "YouTube",
       "Zoom Video Conferencing",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "homeaidext.com",
-    "title": "Fort Wayne Roofing & Exterior Contractors | HomeAid Exteriors",
-    "business_name": "HomeAid Exteriors",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 960,
-    "crawled_at": "2026-04-21T02:50:19.978176796Z",
-    "technologies": [
-      "Adult Content",
-      "Content Delivery Network",
-      "Dext",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "Google Analytics",
-      "Google Customer Reviews",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
     ]
   }
 ]
