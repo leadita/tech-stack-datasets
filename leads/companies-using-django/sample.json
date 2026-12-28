@@ -1,5 +1,118 @@
 [
   {
+    "domain": "cabbagerose.com",
+    "title": "Cabbage Rose - Home",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2268,
+    "crawled_at": "2026-12-28T02:32:44.627646306Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Express",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "Yelp Badge",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "mrsfiberglass.com",
+    "title": "MRS Fiberglass and Rubber Products | Memphis & Mocksville",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2268,
+    "crawled_at": "2026-12-27T22:55:49.290787937Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "autocreditottawa.com",
+    "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 17308,
+    "crawled_at": "2026-12-27T22:07:56.909317828Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "Twitter Ads",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "richardcortesarchitects.com",
+    "title": "Richard Cortes PA, Architects & RCPA Builders | Home",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 2268,
+    "crawled_at": "2026-12-27T18:13:29.602071173Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Neighborhoods",
+      "Perl",
+      "QUIC",
+      "Yelp Badge",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "custommetalsperth.com",
+    "title": "Custom Metals",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 711,
+    "crawled_at": "2026-12-27T13:36:00.921765158Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "QUIC",
+      "University or College"
+    ]
+  },
+  {
     "domain": "improvleap.com",
     "title": "Corporate Workshops & Classes - Improv LEAP",
     "business_name": "",
@@ -65,31 +178,6 @@
       "Perl",
       "QUIC",
       "Twitter Ads",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "badcreditottawa.ca",
-    "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 17308,
-    "crawled_at": "2026-12-26T11:12:08.511775768Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "Twitter Ads",
-      "University or College",
       "reCAPTCHA"
     ]
   },
@@ -7468,94 +7556,6 @@
       "Perl",
       "University or College",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "cabbagerose.com",
-    "title": "Cabbage Rose - Home",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-21T07:02:20.013911238Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Express",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "Yelp Badge",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "mrsfiberglass.com",
-    "title": "MRS Fiberglass and Rubber Products | Memphis & Mocksville",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-21T05:32:05.077368045Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "richardcortesarchitects.com",
-    "title": "Richard Cortes PA, Architects & RCPA Builders | Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 2268,
-    "crawled_at": "2026-04-21T03:29:20.00496023Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Neighborhoods",
-      "Perl",
-      "QUIC",
-      "Yelp Badge",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "custommetalsperth.com",
-    "title": "Custom Metals",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 711,
-    "crawled_at": "2026-04-21T01:38:19.992100923Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "QUIC",
-      "University or College"
     ]
   }
 ]
