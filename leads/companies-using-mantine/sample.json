@@ -1,5 +1,53 @@
 [
   {
+    "domain": "pro25ibrahim.link",
+    "title": "Ibrahim's Programming Office",
+    "business_name": "",
+    "country": "IRQ",
+    "seo_score": 50,
+    "tech_spend": 235,
+    "crawled_at": "2026-12-28T11:18:25.270992125Z",
+    "technologies": [
+      "BunnyCDN",
+      "BunnyCDN General",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "ElementUI",
+      "Google Cloud DNS",
+      "Google Cloud Storage",
+      "Google Maps",
+      "Google My Business",
+      "Mantine",
+      "Microdata for Google Shopping",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "wheystreet.com",
+    "title": "WheyStreet",
+    "business_name": "",
+    "country": "PHL",
+    "seo_score": 45,
+    "tech_spend": 235,
+    "crawled_at": "2026-12-27T22:55:49.258899152Z",
+    "technologies": [
+      "BunnyCDN",
+      "BunnyCDN General",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "ElementUI",
+      "Google Cloud DNS",
+      "Google Cloud Storage",
+      "Google Maps",
+      "Google My Business",
+      "Mantine",
+      "Microdata for Google Shopping",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "javierchen.cn",
     "title": "陈佳玮的个人主页",
     "business_name": "",
@@ -13439,46 +13487,6 @@
       "Cloudflare CDN",
       "Mantine",
       "QUIC"
-    ]
-  },
-  {
-    "domain": "jus.works",
-    "title": "jus.works: Home",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": "",
-    "crawled_at": "2026-10-22T07:58:00.801950212Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Mantine",
-      "Vercel"
-    ]
-  },
-  {
-    "domain": "misterpilipili.com",
-    "title": "Mister PiliPili",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 235,
-    "crawled_at": "2026-10-22T01:27:54.812673657Z",
-    "technologies": [
-      "Alternate Protocol",
-      "BunnyCDN",
-      "BunnyCDN General",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "ElementUI",
-      "Envoy",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Maps",
-      "Google My Business",
-      "Mantine",
-      "Next.js",
-      "UTF-8",
-      "Vercel"
     ]
   }
 ]
