@@ -1,5 +1,30 @@
 [
   {
+    "domain": "tinyrocket.dev",
+    "title": "Content Engineering & Automation for Developer Tools",
+    "business_name": "TinyRocket",
+    "country": "USA",
+    "seo_score": 87,
+    "tech_spend": 6500,
+    "crawled_at": "2026-12-28T01:09:51.211779061Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Docusaurus",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Next.js",
+      "Pleroma",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vector Internet Services",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "alexaung.tech",
     "title": "Tech Consultant for SaaS, Cloud & Automation | AMO.Consulting",
     "business_name": "",
@@ -12623,31 +12648,6 @@
       "Thank You",
       "UTF-8",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "shrutjain.cv",
-    "title": "Shrut Jain",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 77,
-    "tech_spend": 600,
-    "crawled_at": "2026-04-28T01:11:20.017811563Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon S3 CDN",
-      "Apache",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Express",
-      "GitHub Hosting",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Storyblocks",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "Vercel"
     ]
   }
 ]

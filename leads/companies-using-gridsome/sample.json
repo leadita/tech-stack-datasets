@@ -1,5 +1,140 @@
 [
   {
+    "domain": "fabritaiservices.com",
+    "title": "Transforming Companies Into Digital Leaders - Fabrit Global",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 87,
+    "tech_spend": 138230,
+    "crawled_at": "2026-12-28T19:02:11.055847522Z",
+    "technologies": [
+      "Apache",
+      "Clutch",
+      "DAV",
+      "Federal Deposit Insurance Corporation",
+      "Financial Services Guide",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Related Website Sites",
+      "Gridsome",
+      "HMDG",
+      "HubSpot Conversations",
+      "Hubspot",
+      "K2F",
+      "KVH",
+      "Medium",
+      "Nationwide Mortgage Licensing System and Registry",
+      "No-Q",
+      "SMC",
+      "Silicon Valley Web Hosting",
+      "Subversion",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "domain": "maes.sh",
+    "title": "Home - Rob Maes",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 6653,
+    "crawled_at": "2026-12-28T13:24:06.810714829Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Fastly",
+      "Financial Services Guide",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Idaq",
+      "K2F",
+      "Python",
+      "Subversion",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "sydneyquantum.org",
+    "title": "Sydney Quantum Academy",
+    "business_name": "",
+    "country": "AUS",
+    "seo_score": 77,
+    "tech_spend": 35636,
+    "crawled_at": "2026-12-28T13:11:37.809707443Z",
+    "technologies": [
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "DAV",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "HMDG",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Netlify",
+      "Phew",
+      "QUIC",
+      "Subversion",
+      "UTF-8",
+      "University or College",
+      "WordPress",
+      "YouTube"
+    ]
+  },
+  {
+    "domain": "barbersoflondon.com",
+    "title": "Barbers of London",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 57,
+    "tech_spend": 2250,
+    "crawled_at": "2026-12-28T09:39:38.802372146Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Gridsome",
+      "Idaq",
+      "Instagram Follow Button",
+      "Netlify",
+      "Phorest",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "sunburydigital.com.au",
+    "title": "Digital Marketing Agency Sunbury | Sunbury Digital",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 49258,
+    "crawled_at": "2026-12-28T01:00:06.208621305Z",
+    "technologies": [
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Gridsome",
+      "Idaq",
+      "Instagram Follow Button",
+      "K2F",
+      "KVH",
+      "Netlify",
+      "No-Q",
+      "QUIC",
+      "UTF-8",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "noblebeastwines.com",
     "title": "noble beast",
     "business_name": "",
@@ -426,39 +561,6 @@
       "Tailwind CSS",
       "UTF-8",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "fabritconsulting.com",
-    "title": "Transforming Companies Into Digital Leaders - Fabrit Global",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 87,
-    "tech_spend": 138230,
-    "crawled_at": "2026-12-19T11:03:22.764166511Z",
-    "technologies": [
-      "Apache",
-      "Clutch",
-      "DAV",
-      "Federal Deposit Insurance Corporation",
-      "Financial Services Guide",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Gridsome",
-      "HMDG",
-      "HubSpot Conversations",
-      "Hubspot",
-      "K2F",
-      "KVH",
-      "Medium",
-      "Nationwide Mortgage Licensing System and Registry",
-      "No-Q",
-      "SMC",
-      "Silicon Valley Web Hosting",
-      "Subversion",
-      "Tailwind CSS"
     ]
   },
   {
@@ -3432,31 +3534,6 @@
     ]
   },
   {
-    "domain": "maes.gg",
-    "title": "Home - Rob Maes",
-    "business_name": "",
-    "country": "",
-    "seo_score": 47,
-    "tech_spend": 6653,
-    "crawled_at": "2026-10-12T04:32:45.430242287Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Fastly",
-      "Financial Services Guide",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Idaq",
-      "K2F",
-      "Python",
-      "Subversion",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
     "domain": "charnelpools.com",
     "title": "Charnel Pools Pool and Hot Tub Needs",
     "business_name": "",
@@ -3695,24 +3772,6 @@
       "Gridsome",
       "Netlify",
       "PWA",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "barbersoflondon.ca",
-    "title": "Barbers of London",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 62,
-    "tech_spend": 6328,
-    "crawled_at": "2026-10-05T09:10:02.787840564Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Gridsome",
-      "Idaq",
-      "Instagram Follow Button",
-      "Netlify",
-      "Phorest",
       "UTF-8"
     ]
   },
@@ -11831,40 +11890,6 @@
       "Pirsch",
       "Twitter Ads",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "dekamerakast.nl",
-    "title": "Home - De Kamerakast",
-    "business_name": "",
-    "country": "NLD",
-    "seo_score": 55,
-    "tech_spend": "",
-    "crawled_at": "2026-04-22T07:47:19.980853111Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Google Analytics",
-      "Google Customer Reviews",
-      "Google Tag Manager",
-      "Gridsome",
-      "Netlify",
-      "Tailwind CSS",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "prowet.eu",
-    "title": "PRO-WET Wałbrzych - deratyzacja, dezynfekcja, dezynsekcja",
-    "business_name": "",
-    "country": "POL",
-    "seo_score": 50,
-    "tech_spend": "",
-    "crawled_at": "2026-04-22T06:20:20.045163425Z",
-    "technologies": [
-      "Gridsome",
-      "LiteSpeed",
-      "QUIC",
-      "Tailwind CSS"
     ]
   }
 ]
