@@ -1,5 +1,39 @@
 [
   {
+    "domain": "rlecwd.com",
+    "title": "Homepage Rio Linda Elverta Community Water District",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 22303,
+    "crawled_at": "2026-12-28T00:10:37.402110863Z",
+    "technologies": [
+      "Algolia",
+      "Amazon CloudFront",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "CivicPlus",
+      "CloudFront",
+      "GZIP Module",
+      "GetResponse",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "IcoMoon",
+      "Imgix",
+      "New Relic",
+      "Nginx",
+      "PHP",
+      "Pendo",
+      "QUIC",
+      "UTF-8",
+      "hCaptcha",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "danddcycles.com",
     "title": "Motorcycle, Scooter, ATV Dealer, Pensacola FL | D&D Cycles",
     "business_name": "",
@@ -21943,43 +21977,6 @@
       "UTF-8",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "desoi.com.br",
-    "title": "DESOI GmbH | www.desoi.co.uk",
-    "business_name": "",
-    "country": "DEU",
-    "seo_score": 75,
-    "tech_spend": 41150,
-    "crawled_at": "2026-10-03T10:27:12.06980481Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Algolia",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Apache",
-      "CloudFront",
-      "DoubleClick Bid Manager",
-      "Facebook Reseller",
-      "Fireblade",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Maps",
-      "Google My Business",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "QUIC",
-      "Trusted Shops",
-      "UTF-8",
-      "YouTube",
-      "jsDelivr",
-      "reCAPTCHA"
     ]
   }
 ]
