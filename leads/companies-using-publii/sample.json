@@ -1,5 +1,54 @@
 [
   {
+    "domain": "cluckin.net",
+    "title": "Welcome to Cluckin.net - Cluckin",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 82,
+    "tech_spend": 75416,
+    "crawled_at": "2026-12-28T03:07:23.276057732Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cart.com",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Mediavine Publisher",
+      "Microdata for Google Shopping",
+      "Microsoft Clarity",
+      "Netlify",
+      "Publii",
+      "QUIC",
+      "UTF-8",
+      "Vine Embed",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
+    "domain": "paytechzone.com",
+    "title": "PaytechZone.com - Payments, Product & AI",
+    "business_name": "PaytechZone.com",
+    "country": "GBR",
+    "seo_score": 92,
+    "tech_spend": 149,
+    "crawled_at": "2026-12-27T15:17:35.320777825Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Perl",
+      "Publii",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
     "domain": "magneticfidelity.com",
     "title": "Agnew Analog",
     "business_name": "Agnew Analog",
@@ -6143,34 +6192,6 @@
     ]
   },
   {
-    "domain": "barnevelders.net",
-    "title": "Cluckin",
-    "business_name": "Cluckin",
-    "country": "GBR",
-    "seo_score": 65,
-    "tech_spend": 75416,
-    "crawled_at": "2026-05-09T23:17:19.985552455Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cart.com",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Mediavine Publisher",
-      "Microdata for Google Shopping",
-      "Microsoft Clarity",
-      "Netlify",
-      "Publii",
-      "QUIC",
-      "Twitter Ads",
-      "UTF-8",
-      "Vine Embed",
-      "WhatsApp Sharing",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
     "domain": "sustainabilityinthemaking.com",
     "title": "Sustainability in the Making",
     "business_name": "Sustainability in the Making",
@@ -7867,28 +7888,6 @@
       "WordPress Multisite",
       "YouTube",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "paytechzone.com",
-    "title": "PaytechZone.com",
-    "business_name": "PaytechZone.com",
-    "country": "GBR",
-    "seo_score": 77,
-    "tech_spend": 149,
-    "crawled_at": "2026-04-21T02:20:19.993654191Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Perl",
-      "Publii",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin"
     ]
   }
 ]
