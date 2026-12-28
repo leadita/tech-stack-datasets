@@ -1,5 +1,36 @@
 [
   {
+    "domain": "cotafinancial.com",
+    "title": "Cota Financial",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 35317,
+    "crawled_at": "2026-12-28T06:05:17.940214051Z",
+    "technologies": [
+      "Amazon",
+      "Amazon CloudFront",
+      "Apache",
+      "CloudFront",
+      "Font Awesome",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "Matomo",
+      "Matomo Tag Manager",
+      "Nationwide Mortgage Licensing System and Registry",
+      "Optimal Blue",
+      "QUIC",
+      "Tailwind CSS",
+      "Thank You",
+      "Twitter Ads",
+      "UTF-8",
+      "UserWay",
+      "YouTube",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "kristycormier.com",
     "title": "Cornerstone Mortgage Providers, LLC | Kristy Cormier | Cornerstone Mortgage Providers, LLC",
     "business_name": "",
@@ -7113,38 +7144,6 @@
       "jsDelivr",
       "localendar",
       "monday.com"
-    ]
-  },
-  {
-    "domain": "cotafinancial.com",
-    "title": "Cota Financial",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 50317,
-    "crawled_at": "2026-04-21T08:29:20.024549441Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Apache",
-      "CloudFront",
-      "Drata",
-      "Font Awesome",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "Matomo",
-      "Matomo Tag Manager",
-      "Nationwide Mortgage Licensing System and Registry",
-      "Optimal Blue",
-      "QUIC",
-      "Tailwind CSS",
-      "Thank You",
-      "Twitter Ads",
-      "UTF-8",
-      "UserWay",
-      "YouTube",
-      "jsDelivr"
     ]
   }
 ]
