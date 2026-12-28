@@ -21902,44 +21902,5 @@
       "Wordfence",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "mdustore.com",
-    "title": "Mducloth – Luxury Style For Every Season",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 5614,
-    "crawled_at": "2026-04-21T10:11:19.98019188Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Contact Form Plugin",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Ethy",
-      "Express",
-      "Flatsome",
-      "GZIP Module",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "IcoMoon",
-      "LiteSpeed",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "Theme In WP",
-      "UTF-8",
-      "Woo Themes",
-      "WooCommerce",
-      "WooCommerce Checkout",
-      "WordPress",
-      "WordPress Multisite",
-      "Wordfence",
-      "jQuery",
-      "reCAPTCHA"
-    ]
   }
 ]
