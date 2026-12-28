@@ -15340,43 +15340,5 @@
       "hCaptcha",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "drinkrivr.com",
-    "title": "RIVR ~ Functional Teas Infused With Mushrooms And Cannabis",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 13348,
-    "crawled_at": "2026-04-21T09:36:54.59044513Z",
-    "technologies": [
-      "Adult Content",
-      "Amazon CloudFront",
-      "Apture Linking Platform",
-      "CDN JS",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "DAV",
-      "ElementUI",
-      "Facebook Reseller",
-      "Google Cloud DNS",
-      "Google Related Website Sites",
-      "Hotjar",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Klaviyo",
-      "QUIC",
-      "Rebuy",
-      "Setmore",
-      "Shopify",
-      "Shopify Collabs",
-      "Superfiliate",
-      "Tagembed",
-      "UTF-8",
-      "YouTube",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
   }
 ]
