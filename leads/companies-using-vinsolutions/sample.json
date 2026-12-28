@@ -3839,38 +3839,5 @@
       "jsDelivr",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "callbillclayton.com",
-    "title": "Bill Clayton - Sr Mortgage Advisor - Benchmark Mortgage | Popl",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 21395,
-    "crawled_at": "2026-04-21T02:14:20.011698172Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "Calendly",
-      "Cloudflare",
-      "DAV",
-      "Fireblade",
-      "Floify",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Font API",
-      "Google My Business",
-      "Material-UI",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pleroma",
-      "Salesforce Hosted",
-      "Twitter Ads",
-      "UTF-8",
-      "VinSolutions",
-      "WhatsApp Sharing",
-      "jsDelivr",
-      "reCAPTCHA"
-    ]
   }
 ]
