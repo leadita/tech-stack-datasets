@@ -2329,41 +2329,5 @@
       "WordPress Multisite",
       "jQuery"
     ]
-  },
-  {
-    "domain": "alinea.health",
-    "title": "Postura, Scoliosis y alivio de dolor de espalda – Alinea Health & Posture",
-    "business_name": "Alinea Health & Posture",
-    "country": "PRI",
-    "seo_score": 82,
-    "tech_spend": 4541,
-    "crawled_at": "2026-04-21T10:11:27.661762421Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Aruba",
-      "Express",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "LeadPages",
-      "Line2",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube",
-      "eLand"
-    ]
   }
 ]
