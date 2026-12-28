@@ -1,5 +1,24 @@
 [
   {
+    "domain": "kochian.dev",
+    "title": "Jacob Kochian",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 62,
+    "tech_spend": 9240,
+    "crawled_at": "2026-12-28T00:49:47.162848927Z",
+    "technologies": [
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Merge",
+      "Next.js",
+      "Pleroma",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
     "domain": "ziellab.com",
     "title": "Ziel Lab | RevOps Agency & HubSpot Consultant",
     "business_name": "Ziel Lab",
@@ -1080,25 +1099,6 @@
       "YouTube",
       "Zendesk Embeddables",
       "eLand"
-    ]
-  },
-  {
-    "domain": "kochian.dev",
-    "title": "Jacob Kochian",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 47,
-    "tech_spend": "",
-    "crawled_at": "2026-04-21T06:17:20.009386217Z",
-    "technologies": [
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Merge",
-      "Next.js",
-      "Pleroma",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel"
     ]
   }
 ]
