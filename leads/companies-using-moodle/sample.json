@@ -1,5 +1,27 @@
 [
   {
+    "domain": "educamet.com.mx",
+    "title": "Home | Educamet",
+    "business_name": "",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 10500,
+    "crawled_at": "2026-12-29T02:40:01.238700956Z",
+    "technologies": [
+      "Apache",
+      "GZIP Module",
+      "Google My Business",
+      "Moodle",
+      "NFOrce Internet",
+      "PHP",
+      "Totara",
+      "Twitter Ads",
+      "UTF-8",
+      "Ubuntu",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "colegiofrayvirtual.com.ar",
     "title": "Colegio Fray Virtual Plataforma Educativa",
     "business_name": "",
@@ -1005,28 +1027,6 @@
       "UTF-8",
       "WhatsApp Sharing",
       "YouTube",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "educamet.com.mx",
-    "title": "Home | Educamet",
-    "business_name": "",
-    "country": "",
-    "seo_score": 50,
-    "tech_spend": 10500,
-    "crawled_at": "2026-04-21T16:59:19.978668422Z",
-    "technologies": [
-      "Apache",
-      "GZIP Module",
-      "Google My Business",
-      "Moodle",
-      "NFOrce Internet",
-      "PHP",
-      "Totara",
-      "Twitter Ads",
-      "UTF-8",
-      "Ubuntu",
       "jsDelivr"
     ]
   }
