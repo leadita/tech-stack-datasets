@@ -9084,26 +9084,5 @@
       "YouTube",
       "eLand"
     ]
-  },
-  {
-    "domain": "marisaroque.com",
-    "title": "Marisa Roque",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 20000,
-    "crawled_at": "2026-04-21T17:26:19.989514208Z",
-    "technologies": [
-      "Apture Linking Platform",
-      "Content Delivery Network",
-      "Dynamic Yield",
-      "GitHub Hosting",
-      "Instagram Follow Button",
-      "Medium",
-      "Next.js",
-      "Pleroma",
-      "UTF-8",
-      "Vercel"
-    ]
   }
 ]
