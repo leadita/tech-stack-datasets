@@ -290,36 +290,5 @@
       "UTF-8",
       "Unsplash"
     ]
-  },
-  {
-    "domain": "kardkache.com",
-    "title": "KardKache - Your Collection, Beautifully",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 2483,
-    "crawled_at": "2026-04-21T16:05:19.993887513Z",
-    "technologies": [
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Retail Product Discovery",
-      "Namecheap",
-      "Netlify",
-      "Ntent",
-      "Pico CSS",
-      "Python",
-      "QUIC",
-      "UTF-8",
-      "jsDelivr"
-    ]
   }
 ]
