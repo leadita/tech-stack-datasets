@@ -1,5 +1,60 @@
 [
   {
+    "domain": "stackunderflo.com",
+    "title": "Florian — Infrastructure Engineer",
+    "business_name": "",
+    "country": "",
+    "seo_score": 70,
+    "tech_spend": 2445,
+    "crawled_at": "2026-12-29T12:45:08.122139043Z",
+    "technologies": [
+      "Apache",
+      "Bitwarden Passwordless",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Nginx",
+      "Python"
+    ]
+  },
+  {
+    "domain": "jetto.ai",
+    "title": "Jetto",
+    "business_name": "Jetto",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 65588,
+    "crawled_at": "2026-12-29T12:21:14.194007771Z",
+    "technologies": [
+      "1Password",
+      "Agoda",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "Bitwarden Passwordless",
+      "Cloudflare",
+      "Cloudflare Web Analytics",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Express",
+      "Fireblade",
+      "GitHub Hosting",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SMC",
+      "Say what",
+      "Share Link",
+      "UTF-8",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "hmlendea.go.ro",
     "title": "Horațiu Mlendea",
     "business_name": "",
@@ -18902,58 +18957,6 @@
       "Vector Internet Services",
       "Wiki.js",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "strongpassgen.app",
-    "title": "Free Password Generator - Create Strong, Secure Passwords Instantly",
-    "business_name": "",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 15345,
-    "crawled_at": "2026-04-22T13:17:19.998848098Z",
-    "technologies": [
-      "1Password",
-      "Bitwarden Passwordless",
-      "Content Delivery Network",
-      "Fireblade",
-      "Google Adsense",
-      "Google Funding Choices",
-      "Google Matched Content",
-      "Google Reseller",
-      "Microdata for Google Shopping",
-      "Netlify",
-      "QUIC",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "starthaven.com",
-    "title": "Haven | Protected and Verified",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 20005,
-    "crawled_at": "2026-04-22T12:56:20.003888189Z",
-    "technologies": [
-      "1Password",
-      "Bitwarden Passwordless",
-      "Content Delivery Network",
-      "Fireblade",
-      "GZIP Module",
-      "Google",
-      "Google Analytics",
-      "Google Cloud",
-      "Google Cloud DNS",
-      "Google Conversion Tracking",
-      "Google Font API",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Next.js",
-      "NordPass",
-      "Pleroma",
-      "UTF-8",
-      "YouTube"
     ]
   }
 ]
