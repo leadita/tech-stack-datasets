@@ -1,5 +1,42 @@
 [
   {
+    "domain": "heritageacademybenefits.com",
+    "title": "Open Enrollment Resource Center",
+    "business_name": "",
+    "country": "",
+    "seo_score": 60,
+    "tech_spend": 58996,
+    "crawled_at": "2026-12-29T09:30:38.065095729Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Amazon WAF Blocked",
+      "Apture Linking Platform",
+      "Brainshark",
+      "Cloudflare",
+      "Content Delivery Network",
+      "DC74",
+      "Express",
+      "Fireblade",
+      "GZIP Module",
+      "Highspot",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "PWA",
+      "QUIC",
+      "SMC",
+      "Seflow Italy",
+      "Sentry",
+      "SiteW",
+      "UTF-8",
+      "Vector Internet Services",
+      "Wix",
+      "Wix Media",
+      "YouTube",
+      "mlcom"
+    ]
+  },
+  {
     "domain": "claregould.com",
     "title": "Clare Gould Portfolio – Strategic Programs | Cross-Functional Execution | Global Operations & AI | Transformation",
     "business_name": "Clare Gould Portfolio",
@@ -1479,35 +1516,6 @@
       "University or College",
       "Wufoo",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "heritageacademybenefits.com",
-    "title": "Open Enrollment Resource Center",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 35196,
-    "crawled_at": "2026-04-21T19:45:43.404841941Z",
-    "technologies": [
-      "Amazon WAF Blocked",
-      "Apture Linking Platform",
-      "Brainshark",
-      "Content Delivery Network",
-      "Express",
-      "Fastly",
-      "Fastly CDN",
-      "Highspot",
-      "Microdata for Google Shopping",
-      "PWA",
-      "QUIC",
-      "Sentry",
-      "UTF-8",
-      "Vector Internet Services",
-      "Wix",
-      "Wix Media",
-      "YouTube",
-      "mlcom"
     ]
   }
 ]
