@@ -1,5 +1,31 @@
 [
   {
+    "domain": "stlaurentagency.com",
+    "title": "stlaurentagency",
+    "business_name": "St. Laurent Agency",
+    "country": "USA",
+    "seo_score": 60,
+    "tech_spend": 27329,
+    "crawled_at": "2026-12-29T14:32:54.318454585Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "Newsletter for Wordpress",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "Tipalti",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "adshare.tv",
     "title": "AdShare.tv – identify, track & monetize your content",
     "business_name": "AdShare",
@@ -1086,36 +1112,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "stlaurentagency.com",
-    "title": "stlaurentagency",
-    "business_name": "St. Laurent Agency",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 86968,
-    "crawled_at": "2026-04-21T21:53:18.364995691Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Express",
-      "FormSubmit",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "Newsletter for Wordpress",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "Tipalti",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
