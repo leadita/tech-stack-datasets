@@ -1,5 +1,26 @@
 [
   {
+    "domain": "davidbrendel.de",
+    "title": "Home | davidbrendel.de",
+    "business_name": "",
+    "country": "",
+    "seo_score": 45,
+    "tech_spend": 3,
+    "crawled_at": "2026-12-29T04:38:23.915885409Z",
+    "technologies": [
+      "Content Delivery Network",
+      "DAV",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Gridsome",
+      "Netlify",
+      "QUIC",
+      "Twitter Ads",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "fabritaiservices.com",
     "title": "Transforming Companies Into Digital Leaders - Fabrit Global",
     "business_name": "",
@@ -11869,27 +11890,6 @@
       "UTF-8",
       "Vimeo",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "madbit.co",
-    "title": "Product Design Consultancy • MADBIT Co.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 63,
-    "crawled_at": "2026-04-22T18:44:20.027271658Z",
-    "technologies": [
-      "AdBit",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gridsome",
-      "Netlify",
-      "Pirsch",
-      "Twitter Ads",
-      "UTF-8"
     ]
   }
 ]
