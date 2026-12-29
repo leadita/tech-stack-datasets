@@ -1,5 +1,120 @@
 [
   {
+    "domain": "juvedermcosmedics.com",
+    "title": "Juvederm Cosmedics",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 30774,
+    "crawled_at": "2026-12-29T12:21:14.144363844Z",
+    "technologies": [
+      "Aruba",
+      "Cart.com",
+      "CookieConsent",
+      "Fastly",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "LiteSpeed",
+      "OpenCart",
+      "PHP",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "eLand"
+    ]
+  },
+  {
+    "domain": "extrapizza.lv",
+    "title": "ExtraPizza",
+    "business_name": "",
+    "country": "ITA",
+    "seo_score": 67,
+    "tech_spend": 75139,
+    "crawled_at": "2026-12-29T05:55:55.891710721Z",
+    "technologies": [
+      "Apache",
+      "Cart.com",
+      "Font Awesome",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Material Design Icons",
+      "OpenCart",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "bigelfgames.com",
+    "title": "Maintenance",
+    "business_name": "",
+    "country": "",
+    "seo_score": 30,
+    "tech_spend": 30000,
+    "crawled_at": "2026-12-29T05:15:46.16016211Z",
+    "technologies": [
+      "Apache",
+      "Cart.com",
+      "GZIP Module",
+      "Google Analytics",
+      "OpenCart",
+      "Po.st",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "stavrscoop.com",
+    "title": "STAVRscoop",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 30003,
+    "crawled_at": "2026-12-29T03:24:42.880509769Z",
+    "technologies": [
+      "Cart.com",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "LiteSpeed",
+      "OpenCart",
+      "PHP",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "bastelgarage.ch",
+    "title": "Bastelgarage Electronics Online Store",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 30549,
+    "crawled_at": "2026-12-29T03:10:55.863052271Z",
+    "technologies": [
+      "Arastta",
+      "Cart.com",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Gravity",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "OpenCart",
+      "QUIC",
+      "Tailwind CSS",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "safewear.biz",
     "title": "Manufacturers of Sports Wear, Safety Wear, Bee keeping suites",
     "business_name": "",
@@ -4992,30 +5107,6 @@
       "UTF-8",
       "Yandex Hosting",
       "Yandex Metrika"
-    ]
-  },
-  {
-    "domain": "extrapica.lv",
-    "title": "ExtraPizza",
-    "business_name": "",
-    "country": "ITA",
-    "seo_score": 67,
-    "tech_spend": 75139,
-    "crawled_at": "2026-11-17T11:08:50.708297997Z",
-    "technologies": [
-      "Apache",
-      "Cart.com",
-      "Font Awesome",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Material Design Icons",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "jQuery"
     ]
   },
   {
@@ -12277,104 +12368,6 @@
       "QUIC",
       "Tailwind CSS",
       "UTF-8",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "eu-tweakio.com",
-    "title": "TWEAKIO",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 30156,
-    "crawled_at": "2026-09-27T08:54:22.520470692Z",
-    "technologies": [
-      "AutoComplete",
-      "Cart.com",
-      "GZIP Module",
-      "IcoMoon",
-      "Nginx",
-      "OpenCart",
-      "PHP",
-      "QUIC",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "lapainternational.com",
-    "title": "Lapa International",
-    "business_name": "",
-    "country": "PAK",
-    "seo_score": 67,
-    "tech_spend": 78368,
-    "crawled_at": "2026-09-27T06:20:37.022518408Z",
-    "technologies": [
-      "3 Products",
-      "Apache",
-      "Cart.com",
-      "ETranslate",
-      "Flag Counter",
-      "GTranslate",
-      "GZIP Module",
-      "Google My Business",
-      "IcoMoon",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "WhatsApp Sharing",
-      "eLand"
-    ]
-  },
-  {
-    "domain": "littlewishes.gr",
-    "title": "Little Wishes",
-    "business_name": "",
-    "country": "GRC",
-    "seo_score": 77,
-    "tech_spend": 76190,
-    "crawled_at": "2026-09-27T04:56:51.119504247Z",
-    "technologies": [
-      "Apache",
-      "Cart.com",
-      "Elfsight",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "OpenCart",
-      "PHP",
-      "Parallels Plesk Panel",
-      "Tailwind CSS",
-      "UTF-8",
-      "UserWay",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "korulash.com",
-    "title": "Интернет магазин Opencart",
-    "business_name": "",
-    "country": "UKR",
-    "seo_score": 82,
-    "tech_spend": 102440,
-    "crawled_at": "2026-09-27T04:30:04.263191671Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Bitrix",
-      "Cart.com",
-      "Express",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Nginx",
-      "O2MC Dimml",
-      "OpenCart",
-      "QUIC",
-      "UTF-8",
-      "Yandex Hosting",
       "jQuery"
     ]
   }
