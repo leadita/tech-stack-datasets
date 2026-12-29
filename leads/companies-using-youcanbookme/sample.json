@@ -1,5 +1,34 @@
 [
   {
+    "domain": "andersonsalonacademy.com",
+    "title": "Summit Salon Academy",
+    "business_name": "Summit Salon Academy",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 1861,
+    "crawled_at": "2026-12-29T02:10:13.305433096Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Squarespace",
+      "UTF-8",
+      "University or College",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouCanBookMe",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "beatcancerfoundation.org",
     "title": "The Beat Cancer Foundation - United States",
     "business_name": "ㅤ",
@@ -18712,28 +18741,6 @@
       "jQuery",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "xn--hippiemillionr-iib.de",
-    "title": "Wählen Sie eine Uhrzeit",
-    "business_name": "",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 21998,
-    "crawled_at": "2026-08-11T12:38:29.033494996Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "CloudFront",
-      "Content Delivery Network",
-      "Fastly",
-      "Fireblade",
-      "NFOrce Internet",
-      "PWA",
-      "UTF-8",
-      "YouCanBookMe"
     ]
   }
 ]
