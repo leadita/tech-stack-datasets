@@ -13670,35 +13670,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "orionmex.com",
-    "title": "Orion Registrar Mexico",
-    "business_name": "",
-    "country": "PHL",
-    "seo_score": 70,
-    "tech_spend": 22099,
-    "crawled_at": "2026-04-21T13:11:20.049072218Z",
-    "technologies": [
-      "CDN JS",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Corporate Governance and Regulatory Compliance",
-      "ElementUI",
-      "Fireblade",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google My Business",
-      "Google Tag Manager",
-      "LandBot",
-      "Nginx",
-      "UTF-8",
-      "WhatsApp Sharing",
-      "YouTube"
-    ]
   }
 ]
