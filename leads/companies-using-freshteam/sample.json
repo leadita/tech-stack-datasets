@@ -2434,45 +2434,5 @@
       "eLand",
       "jQuery"
     ]
-  },
-  {
-    "domain": "infliteexperiences.co.nz",
-    "title": "Home - Welcome to INFLITE",
-    "business_name": "Inflite Experiences",
-    "country": "NZL",
-    "seo_score": 77,
-    "tech_spend": 127987,
-    "crawled_at": "2026-04-21T22:41:11.359609552Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Column Shortcodes",
-      "Complianz",
-      "Contento",
-      "EmbedPress",
-      "Flite",
-      "Freshdesk Support",
-      "Freshteam",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Maps",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Lazy Load for WordPress",
-      "Microdata for Google Shopping",
-      "Microsoft Clarity",
-      "Nginx",
-      "PHP",
-      "SMC",
-      "Theme In WP",
-      "UTF-8",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube",
-      "jQuery",
-      "jsDelivr"
-    ]
   }
 ]
