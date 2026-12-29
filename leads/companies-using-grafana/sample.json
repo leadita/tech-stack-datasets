@@ -1,5 +1,25 @@
 [
   {
+    "domain": "gsx.ro",
+    "title": "Grafana",
+    "business_name": "",
+    "country": "",
+    "seo_score": 40,
+    "tech_spend": 1800,
+    "crawled_at": "2026-12-28T20:41:37.320526706Z",
+    "technologies": [
+      "Apache",
+      "Barchart",
+      "Camp",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Express",
+      "GitHub Hosting",
+      "Grafana",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "vikshep.com",
     "title": "Arya Shakti",
     "business_name": "",

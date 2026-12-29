@@ -1,5 +1,33 @@
 [
   {
+    "domain": "b2bseven.com",
+    "title": "B2BSEVEN | Professional Website For Your Business",
+    "business_name": "Segev Digital",
+    "country": "",
+    "seo_score": 82,
+    "tech_spend": 6496,
+    "crawled_at": "2026-12-29T12:45:08.057648837Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Amazon",
+      "Amazon CloudFront",
+      "Calendly",
+      "CloudFront",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "LogRocket",
+      "Microdata for Google Shopping",
+      "Tailwind CSS",
+      "UTF-8",
+      "WF Cookie Consent",
+      "Webflow"
+    ]
+  },
+  {
     "domain": "amdm.com.au",
     "title": "AMDM Australia | Furniture, Home, Garden, Tools & Appliances",
     "business_name": "",
@@ -9637,34 +9665,6 @@
       "Vercel",
       "reCAPTCHA",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "b2bseven.com",
-    "title": "B2BSEVEN | Professional Website For Your Business",
-    "business_name": "Segev Digital",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 6496,
-    "crawled_at": "2026-04-21T21:05:19.999389773Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "Amazon",
-      "Amazon CloudFront",
-      "Calendly",
-      "CloudFront",
-      "Content Delivery Network",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Instagram Follow Button",
-      "LogRocket",
-      "Microdata for Google Shopping",
-      "Tailwind CSS",
-      "UTF-8",
-      "WF Cookie Consent",
-      "Webflow"
     ]
   }
 ]
