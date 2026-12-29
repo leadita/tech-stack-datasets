@@ -1,5 +1,36 @@
 [
   {
+    "domain": "risereliefproject.com",
+    "title": "California Fire Insurance Recovery | LawLogic | Email Agency Inc.",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 53517,
+    "crawled_at": "2026-12-28T22:37:55.53261969Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Anura",
+      "Elementor",
+      "EmbedPress",
+      "Essential Addons for Elementor",
+      "Everflow",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Header, Footer and Blocks for Elementor",
+      "Kadence WP",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "PHP",
+      "Theme In WP",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "hoppsyrobot.com",
     "title": "Hoppsy Robot Bunny Rabbit™ | Official Site Interactive AI Bunny Toy for Kids & Families",
     "business_name": "",
@@ -5083,37 +5114,6 @@
     ]
   },
   {
-    "domain": "californiawildfireclaim.org",
-    "title": "California Fire Insurance Recovery | LawLogic | Email Agency Inc.",
-    "business_name": "",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 53517,
-    "crawled_at": "2026-05-19T18:32:19.991008532Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Anura",
-      "Elementor",
-      "EmbedPress",
-      "Essential Addons for Elementor",
-      "Everflow",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Header, Footer and Blocks for Elementor",
-      "Kadence WP",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "PHP",
-      "Theme In WP",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
-    ]
-  },
-  {
     "domain": "easydebtrelief.com",
     "title": "Easy Debt Relief",
     "business_name": "",
@@ -7396,40 +7396,6 @@
       "hCaptcha",
       "reCAPTCHA",
       "route"
-    ]
-  },
-  {
-    "domain": "mypillowgold.com",
-    "title": "Free 2025 IRS Loophole Guide | Endorsed by Mike Lindell",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 31877,
-    "crawled_at": "2026-04-21T11:49:50.469089412Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Duda",
-      "Everflow",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "HubSpot Conversations",
-      "Hubspot",
-      "Instagram Follow Button",
-      "Nginx",
-      "Paperform",
-      "Pico CSS",
-      "Subversion",
-      "Tailwind CSS",
-      "Thank You",
-      "TradingView",
-      "Twitter Ads",
-      "UTF-8",
-      "UserWay",
-      "YouTube"
     ]
   }
 ]

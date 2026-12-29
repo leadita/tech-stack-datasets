@@ -1,5 +1,58 @@
 [
   {
+    "domain": "mrk1consulting.com",
+    "title": "Home - MRK1",
+    "business_name": "",
+    "country": "CHN",
+    "seo_score": 57,
+    "tech_spend": 15356,
+    "crawled_at": "2026-12-29T06:08:48.659893816Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Apache",
+      "Commission Junction",
+      "DAV",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "Gravity",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "QUIC",
+      "SMC",
+      "Start Bootstrap",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "eLand",
+      "jQuery",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "catalogoscj.com",
+    "title": "Johnson | Catálogo",
+    "business_name": "",
+    "country": "",
+    "seo_score": 35,
+    "tech_spend": 1003,
+    "crawled_at": "2026-12-28T15:16:15.81591862Z",
+    "technologies": [
+      "Commission Junction",
+      "Fastly",
+      "GZIP Module",
+      "Google Cloud",
+      "Google Cloud DNS",
+      "Google Cloud Storage",
+      "Google Font API",
+      "PHP",
+      "StackPath",
+      "Tailwind CSS",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "pile.org",
     "title": "My 2025 reading list — pile.org",
     "business_name": "",
@@ -10919,59 +10972,6 @@
       "Google Tag Manager",
       "IcoMoon",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "mrk1consulting.com",
-    "title": "Home - MRK1",
-    "business_name": "",
-    "country": "CHN",
-    "seo_score": 67,
-    "tech_spend": 66707,
-    "crawled_at": "2026-04-21T18:26:20.000295799Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Apache",
-      "Commission Junction",
-      "DAV",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "Gravity",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "QUIC",
-      "SMC",
-      "Start Bootstrap",
-      "Tailwind CSS",
-      "UTF-8",
-      "University or College",
-      "eLand",
-      "jQuery",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "catalogoscj.com",
-    "title": "Johnson | Catálogo",
-    "business_name": "",
-    "country": "",
-    "seo_score": 35,
-    "tech_spend": 1003,
-    "crawled_at": "2026-04-21T12:20:20.025235267Z",
-    "technologies": [
-      "Commission Junction",
-      "Fastly",
-      "GZIP Module",
-      "Google Cloud",
-      "Google Cloud DNS",
-      "Google Cloud Storage",
-      "Google Font API",
-      "PHP",
-      "StackPath",
-      "Tailwind CSS",
-      "UTF-8",
-      "jsDelivr"
     ]
   }
 ]
