@@ -1,5 +1,30 @@
 [
   {
+    "domain": "serralq.dev",
+    "title": "Project Norn",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 3039,
+    "crawled_at": "2026-12-29T17:43:23.042816492Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "ElementUI",
+      "Express",
+      "Fastly",
+      "Font Awesome",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Squid",
+      "Todoist",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "jonmccullough.no",
     "title": "Jon McCullough",
     "business_name": "",
@@ -1807,71 +1832,6 @@
       "Vector Internet Services",
       "Visual Studio",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "serralq.dev",
-    "title": "Project Norn",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 67,
-    "tech_spend": 3039,
-    "crawled_at": "2026-04-21T23:11:19.9895615Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Content Delivery Network",
-      "ElementUI",
-      "Express",
-      "Fastly",
-      "Font Awesome",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Squid",
-      "Todoist",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "illustration.tools",
-    "title": "Directory | Illustration Tools",
-    "business_name": "illustration.tools",
-    "country": "GBR",
-    "seo_score": 70,
-    "tech_spend": 11141,
-    "crawled_at": "2026-04-21T19:05:19.992226779Z",
-    "technologies": [
-      "Airtable",
-      "Alternate Protocol",
-      "Apache",
-      "Asana",
-      "EmbedPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Grammarly",
-      "Notion",
-      "PHP",
-      "Sitelinks Search Box",
-      "Slack",
-      "Stripe",
-      "Tailwind CSS",
-      "Theme In WP",
-      "TinyPNG",
-      "Todoist",
-      "Trello",
-      "UTF-8",
-      "Ubuntu",
-      "Vector Internet Services",
-      "WP Ulike",
-      "WordPress",
-      "WordPress Multisite",
-      "itch.io",
-      "jQuery"
     ]
   }
 ]
