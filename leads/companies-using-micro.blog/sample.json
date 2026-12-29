@@ -7285,38 +7285,5 @@
       "jQuery",
       "shadcn ui"
     ]
-  },
-  {
-    "domain": "rebels.guide",
-    "title": "Rebels' Guide to Planning a Wedding and Getting Married",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 530,
-    "crawled_at": "2026-04-21T13:59:20.005456544Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Angular",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Facebook Reseller",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Heroku",
-      "Instagram Follow Button",
-      "Micro.blog",
-      "PWA",
-      "Perl",
-      "Plausible Analytics",
-      "Stripe",
-      "Twitter Ads",
-      "UTF-8"
-    ]
   }
 ]

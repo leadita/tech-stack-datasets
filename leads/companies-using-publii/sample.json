@@ -1,5 +1,81 @@
 [
   {
+    "domain": "galaxy-posters.net",
+    "title": "GALAXY-POSTERS",
+    "business_name": "GALAXY-POSTERS",
+    "country": "DEU",
+    "seo_score": 40,
+    "tech_spend": 61,
+    "crawled_at": "2026-12-29T06:48:15.156324724Z",
+    "technologies": [
+      "BunnyCDN Header",
+      "Content Delivery Network",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "Microsoft Authentication Library for JavaScript",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin",
+      "jQuery"
+    ]
+  },
+  {
+    "domain": "infinitepurplegreen.ch",
+    "title": "Infinite Purple Green",
+    "business_name": "Infinite Purple Green",
+    "country": "",
+    "seo_score": 45,
+    "tech_spend": 49,
+    "crawled_at": "2026-12-28T22:46:14.56154557Z",
+    "technologies": [
+      "Apache",
+      "GZIP Module",
+      "Microdata for Google Shopping",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
+    "domain": "counsellingformind.com",
+    "title": "Counselling for Minds- Psychological Centre",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 82,
+    "tech_spend": 15968,
+    "crawled_at": "2026-12-28T14:01:38.458735005Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Elementor",
+      "EmbedPress",
+      "Express",
+      "FormSubmit",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Hello Elementor",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "Jeg Elementor Kit",
+      "LiteSpeed",
+      "Metform Elemento",
+      "Microdata for Google Shopping",
+      "PHP",
+      "Publii",
+      "QUIC",
+      "Schema Plugin",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Theme In WP",
+      "UTF-8",
+      "University or College",
+      "WordPress",
+      "WordPress Multisite",
+      "YouTube",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "cluckin.net",
     "title": "Welcome to Cluckin.net - Cluckin",
     "business_name": "",
@@ -1930,25 +2006,6 @@
       "eLand",
       "financeAds",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "galaxyposter.net",
-    "title": "GALAXY-POSTERS",
-    "business_name": "GALAXY-POSTERS",
-    "country": "DEU",
-    "seo_score": 40,
-    "tech_spend": 61,
-    "crawled_at": "2026-11-11T11:58:01.56462227Z",
-    "technologies": [
-      "BunnyCDN Header",
-      "Content Delivery Network",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Microsoft Authentication Library for JavaScript",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin",
-      "jQuery"
     ]
   },
   {
@@ -7829,65 +7886,6 @@
       "Wix Media",
       "WordPress",
       "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "infinitepurplegreen.ch",
-    "title": "Infinite Purple Green",
-    "business_name": "Infinite Purple Green",
-    "country": "",
-    "seo_score": 30,
-    "tech_spend": 49,
-    "crawled_at": "2026-04-21T15:23:19.992633213Z",
-    "technologies": [
-      "Apache",
-      "Debian",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "counsellingformind.com",
-    "title": "Counselling for Minds- Psychological Centre",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 82,
-    "tech_spend": 17468,
-    "crawled_at": "2026-04-21T11:49:50.470699557Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Elementor",
-      "EmbedPress",
-      "Express",
-      "FormSubmit",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Hello Elementor",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Jeg Elementor Kit",
-      "LiteSpeed",
-      "Metform Elemento",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "PHP",
-      "Publii",
-      "QUIC",
-      "Schema Plugin",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "Theme In WP",
-      "UTF-8",
-      "University or College",
-      "WordPress",
-      "WordPress Multisite",
-      "YouTube",
-      "jQuery"
     ]
   }
 ]
