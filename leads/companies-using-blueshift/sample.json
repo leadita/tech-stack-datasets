@@ -1006,43 +1006,5 @@
       "reCAPTCHA",
       "route"
     ]
-  },
-  {
-    "domain": "fireballwhiskystore.com",
-    "title": "Fireball Swag - The Official Fireball Online Merchandise Store",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 765836,
-    "crawled_at": "2026-04-22T06:11:20.020489049Z",
-    "technologies": [
-      "Adobe Analytics",
-      "Adobe CQ",
-      "Adobe Creative Cloud WebFonts",
-      "Adobe Experience Manager",
-      "Adobe Marketing Cloud",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Authorize.net",
-      "Blueshift",
-      "CM Commerce",
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Maps",
-      "Google Related Website Sites",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "OneTrust Domain Verification",
-      "PWA",
-      "Schema Plugin",
-      "ShareThis",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "jQuery"
-    ]
   }
 ]
