@@ -2293,41 +2293,5 @@
       "YouTube",
       "jQuery"
     ]
-  },
-  {
-    "domain": "archermoon.com",
-    "title": "Liturgy.life – Helping you bring liturgy to life",
-    "business_name": "",
-    "country": "",
-    "seo_score": 60,
-    "tech_spend": 10628,
-    "crawled_at": "2026-04-22T04:35:19.987301589Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Better Click To Tweet",
-      "Contact Form Plugin",
-      "Contento",
-      "EmbedPress",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "LeadPages",
-      "Microdata for Google Shopping",
-      "Ntent",
-      "PHP",
-      "Schema Plugin",
-      "Theme In WP",
-      "UTF-8",
-      "WP PageNavi",
-      "Woo Themes",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
-    ]
   }
 ]
