@@ -1,5 +1,40 @@
 [
   {
+    "domain": "marinascrafts.com",
+    "title": "Furniture Refinishing & Reupholstery, San Francisco Bay Area",
+    "business_name": "Marina's Crafts",
+    "country": "VEN",
+    "seo_score": 77,
+    "tech_spend": 6996,
+    "crawled_at": "2026-12-30T11:13:53.560781815Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Alternate Protocol",
+      "Aruba",
+      "Better Lead Generation Services",
+      "Cisco/Arrowpoint Content Service Switch",
+      "DAV",
+      "Express",
+      "Font Awesome",
+      "FormSubmit",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Conversion Tracking",
+      "Google Maps",
+      "Google My Business",
+      "Google Tag Manager",
+      "Line2",
+      "Microdata for Google Shopping",
+      "Outfunnel",
+      "QUIC",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "Yelp Badge",
+      "eLand"
+    ]
+  },
+  {
     "domain": "revonia.pl",
     "title": "Modular home, cellar or sauna from Revonia - crafted for generations",
     "business_name": "Revonia",
@@ -6653,38 +6688,6 @@
       "WordPress",
       "WordPress Multisite",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "marinascrafts.com",
-    "title": "Marina's Crafts",
-    "business_name": "Marinas Crafts ",
-    "country": "VEN",
-    "seo_score": 72,
-    "tech_spend": 9928,
-    "crawled_at": "2026-04-22T05:56:19.995296523Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Alternate Protocol",
-      "Aruba",
-      "Better Lead Generation Services",
-      "Cisco/Arrowpoint Content Service Switch",
-      "Express",
-      "Font Awesome",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Line2",
-      "Microdata for Google Shopping",
-      "Outfunnel",
-      "QUIC",
-      "Squarespace",
-      "Trustmary",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "Yelp Badge",
-      "eLand"
     ]
   }
 ]
