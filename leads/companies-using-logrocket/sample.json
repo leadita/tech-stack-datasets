@@ -1,5 +1,32 @@
 [
   {
+    "domain": "amayabynum.com",
+    "title": "Amaya Bynum's Volleyball Recruiting Profile",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 43728,
+    "crawled_at": "2026-12-30T08:20:16.867580268Z",
+    "technologies": [
+      "Amazon",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "GZIP Module",
+      "Google Analytics",
+      "Google My Business",
+      "Google Tag Manager",
+      "HubSpot Conversations",
+      "Hubspot",
+      "LogRocket",
+      "Microdata for Google Shopping",
+      "Pendo",
+      "Pico CSS",
+      "UTF-8",
+      "University or College",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "b2bseven.com",
     "title": "B2BSEVEN | Professional Website For Your Business",
     "business_name": "Segev Digital",
@@ -1863,33 +1890,6 @@
       "YouTube",
       "eLand",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "antoniacattanach.com",
-    "title": "Antonia Cattanach's Soccer Recruiting Profile",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 43728,
-    "crawled_at": "2026-11-15T23:56:03.464375394Z",
-    "technologies": [
-      "Amazon",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "HubSpot Conversations",
-      "Hubspot",
-      "LogRocket",
-      "Microdata for Google Shopping",
-      "Pendo",
-      "Pico CSS",
-      "UTF-8",
-      "University or College",
-      "shadcn ui"
     ]
   },
   {
