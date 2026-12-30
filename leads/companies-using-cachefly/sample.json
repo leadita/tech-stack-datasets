@@ -2140,30 +2140,5 @@
       "Visual Studio",
       "jQuery"
     ]
-  },
-  {
-    "domain": "pickrelay.com",
-    "title": "Relay | 20,000+ movies and shows. Just $4.99/month.",
-    "business_name": "Relay",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 5880,
-    "crawled_at": "2026-04-22T00:59:19.983650963Z",
-    "technologies": [
-      "Adult Content",
-      "Amazon Associates",
-      "Amazon Widgets",
-      "App Store",
-      "CacheFly",
-      "CacheFly CDN",
-      "Content Delivery Network",
-      "Google My Business",
-      "Google Play",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "UTF-8",
-      "Vercel",
-      "shadcn ui"
-    ]
   }
 ]
