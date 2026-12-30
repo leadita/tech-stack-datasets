@@ -955,30 +955,5 @@
       "eLand",
       "jQuery"
     ]
-  },
-  {
-    "domain": "pirminamai.lt",
-    "title": "Nauji butai ir komercinės patalpos Vilniuje. Naujas butas gali būti prieinamas kiekvienam. | Pirmi namai",
-    "business_name": "",
-    "country": "LTU",
-    "seo_score": 72,
-    "tech_spend": 2604,
-    "crawled_at": "2026-04-22T03:20:20.019823981Z",
-    "technologies": [
-      "AI Log",
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Express",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Pexels",
-      "Unsplash",
-      "Zonomi",
-      "Zyro"
-    ]
   }
 ]
