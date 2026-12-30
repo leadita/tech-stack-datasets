@@ -1,12 +1,35 @@
 [
   {
-    "domain": "catholicsthrive.org",
+    "domain": "navus-consult.dk",
+    "title": "Navus Consult",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 155723,
+    "crawled_at": "2026-12-30T06:50:07.764352326Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Content Delivery Network",
+      "Cybot",
+      "Fastly",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Related Website Sites",
+      "PWA",
+      "Salesforce Commerce Cloud",
+      "Salesforce Hosted",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "rebuildhischurch.com",
     "title": "Dynamic Catholic Homepage | Be Bold. Be Catholic.",
     "business_name": "Dynamic Catholic",
     "country": "",
-    "seo_score": 67,
+    "seo_score": 72,
     "tech_spend": 643423,
-    "crawled_at": "2026-12-29T12:30:52.598112881Z",
+    "crawled_at": "2026-12-29T17:14:27.344941541Z",
     "technologies": [
       "501c3 Status Nonprofit",
       "AWS WAF Challenge",
@@ -15435,62 +15458,6 @@
       "WordPress SEO Structured Data Schema Plugin",
       "YouTube",
       "eLand"
-    ]
-  },
-  {
-    "domain": "navus-consult.dk",
-    "title": "Navus Consult",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 155723,
-    "crawled_at": "2026-04-22T04:17:20.004391933Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Content Delivery Network",
-      "Cybot",
-      "Fastly",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "PWA",
-      "Salesforce Commerce Cloud",
-      "Salesforce Hosted",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "anywears.com",
-    "title": "Product Inventory Updates | Careismatic Brands",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 618368,
-    "crawled_at": "2026-04-22T00:47:19.999306977Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Apture Linking Platform",
-      "CQuotient",
-      "Cloudflare",
-      "Cloudflare Web Analytics",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Klaviyo",
-      "Narvar",
-      "Quotient",
-      "Salesforce Commerce Cloud",
-      "Swell Rewards",
-      "Twitter Ads",
-      "UTF-8",
-      "jsDelivr",
-      "reCAPTCHA"
     ]
   }
 ]
