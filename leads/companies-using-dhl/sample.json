@@ -1,5 +1,67 @@
 [
   {
+    "domain": "ieeg.cn",
+    "title": "Wholesale B2B laptop pc parts, Precise Parts Database, Factory-Direct Wholesale | B2B Bulk Laptop Parts Supplier",
+    "business_name": "",
+    "country": "CHN",
+    "seo_score": 77,
+    "tech_spend": 1540,
+    "crawled_at": "2026-12-30T10:30:53.176792658Z",
+    "technologies": [
+      "17TRACK",
+      "4PX",
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "DHL Parcel",
+      "Express",
+      "FedEx",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "LiteSpeed",
+      "TNT",
+      "Tailwind CSS",
+      "UPS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "skymovecourier.com",
+    "title": "Karachi to Global Shipping Services | Sky Move Courier",
+    "business_name": "",
+    "country": "PAK",
+    "seo_score": 77,
+    "tech_spend": 3061,
+    "crawled_at": "2026-12-29T23:51:40.638685591Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Astra Theme",
+      "Content Delivery Network",
+      "DHL Parcel",
+      "Elementor",
+      "EmbedPress",
+      "FedEx",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Instagram Follow Button",
+      "LiteSpeed",
+      "Microdata for Google Shopping",
+      "PHP",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Theme In WP",
+      "UTF-8",
+      "Woo Themes",
+      "WordPress",
+      "WordPress Multisite",
+      "WordPress Related Posts",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "swiss-export-compliance.com",
     "title": "Simplify your exports and ensure compliance with Secom | Secom",
     "business_name": "Secom",
@@ -90,33 +152,6 @@
       "UTF-8",
       "Ubuntu",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "lcdseek.com",
-    "title": "Wholesale B2B laptop pc parts, Precise Parts Database, Factory-Direct Wholesale | B2B Bulk Laptop Parts Supplier",
-    "business_name": "",
-    "country": "CHN",
-    "seo_score": 72,
-    "tech_spend": 1540,
-    "crawled_at": "2026-12-28T01:21:58.384507183Z",
-    "technologies": [
-      "17TRACK",
-      "4PX",
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "DHL Parcel",
-      "Express",
-      "FedEx",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "LiteSpeed",
-      "TNT",
-      "Tailwind CSS",
-      "UPS",
-      "UTF-8"
     ]
   },
   {
@@ -19214,28 +19249,6 @@
       "Google My Business",
       "UPS",
       "USPS",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "clubdeideas.com.ar",
-    "title": "Club de Ideas",
-    "business_name": "",
-    "country": "ARG",
-    "seo_score": 72,
-    "tech_spend": 15848,
-    "crawled_at": "2026-05-01T19:26:19.992341198Z",
-    "technologies": [
-      "Cloudflare",
-      "Cloudflare CDN",
-      "DHL Parcel",
-      "Drata",
-      "ElementUI",
-      "Express",
-      "Google Cloud DNS",
-      "Google Maps",
-      "IcoMoon",
-      "Vimeo",
       "jQuery"
     ]
   }
