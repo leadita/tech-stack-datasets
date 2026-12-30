@@ -1,5 +1,31 @@
 [
   {
+    "domain": "alexwmorrow.com",
+    "title": "ALEX MORROW",
+    "business_name": "",
+    "country": "",
+    "seo_score": 55,
+    "tech_spend": 37541,
+    "crawled_at": "2026-12-30T13:37:55.395023326Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Google My Business",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "Seismic",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "rockkauffmandesign.com",
     "title": "Rock Kauffman Design | Grand Rapids, MI Interior Design Firm",
     "business_name": "Rock Kauffman Design",
@@ -2534,32 +2560,6 @@
       "Tailwind CSS",
       "UTF-8",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "alexwmorrow.com",
-    "title": "ALEX MORROW",
-    "business_name": "",
-    "country": "",
-    "seo_score": 65,
-    "tech_spend": 116333,
-    "crawled_at": "2026-04-22T06:45:39.465843343Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Google My Business",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Seismic",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
