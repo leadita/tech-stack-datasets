@@ -1,5 +1,35 @@
 [
   {
+    "domain": "tjwwealth.com",
+    "title": "Home | TJW Wealth",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 35121,
+    "crawled_at": "2026-12-30T03:17:56.007629688Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Alternate Protocol",
+      "Calendly",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "Express",
+      "Financial Industry Regulatory Authority",
+      "Fireblade",
+      "GZIP Module",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "No-Q",
+      "QUIC",
+      "Schema Plugin",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Vimeo",
+      "eMoney"
+    ]
+  },
+  {
     "domain": "protectioinvestments.com",
     "title": "Let's Achieve Operational Excellence for Your Business! | Protectio Investments",
     "business_name": "Protectio Investments",
@@ -670,35 +700,6 @@
       "eLand",
       "eMoney",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "fiveringscolorado.com",
-    "title": "Home | TJW Wealth",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 10298,
-    "crawled_at": "2026-08-03T00:29:14.155406028Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Calendly",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "Express",
-      "Financial Industry Regulatory Authority",
-      "Fireblade",
-      "GZIP Module",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "No-Q",
-      "QUIC",
-      "Schema Plugin",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vimeo",
-      "eMoney"
     ]
   },
   {
