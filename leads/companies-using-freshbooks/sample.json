@@ -1,5 +1,29 @@
 [
   {
+    "domain": "starwulf.com",
+    "title": "IT Consulting and Support for Small Business | Starwulf Enterprises",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 33868,
+    "crawled_at": "2026-12-29T13:19:12.336829739Z",
+    "technologies": [
+      "Apache",
+      "Fancybox for WordPress",
+      "FreshBooks",
+      "GZIP Module",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "QUIC",
+      "Tailwind CSS",
+      "The Fresh",
+      "Twitter Ads",
+      "YouTube",
+      "Zendesk Embeddables"
+    ]
+  },
+  {
     "domain": "earthsavers.org",
     "title": "Nashville Recycling Service — True Recycling for Homes & Businesses | EarthSavers",
     "business_name": "Earth Savers",

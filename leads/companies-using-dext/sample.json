@@ -5252,34 +5252,5 @@
       "Xero",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "watkinscpa.com",
-    "title": "Home | Watkins & Associates, P.A.",
-    "business_name": "",
-    "country": "ARG",
-    "seo_score": 77,
-    "tech_spend": 34060,
-    "crawled_at": "2026-04-22T01:11:19.978098437Z",
-    "technologies": [
-      "Adobe Creative Cloud WebFonts",
-      "Cloudinary",
-      "Dext",
-      "Fastly CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google My Business",
-      "Google Tag Manager",
-      "M247",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "QUIC",
-      "QuickBooks Online",
-      "Tailwind CSS",
-      "UTF-8",
-      "YouTube",
-      "Zoom Video Conferencing",
-      "reCAPTCHA"
-    ]
   }
 ]
