@@ -1,5 +1,31 @@
 [
   {
+    "domain": "hydr828.com",
+    "title": "Hydr828",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 60,
+    "tech_spend": 25541,
+    "crawled_at": "2026-12-30T02:12:28.725337991Z",
+    "technologies": [
+      "Adobe Creative Cloud WebFonts",
+      "Afterpay",
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Instagram Follow Button",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "shellringaleworks.com",
     "title": "Home - Shellring Ale Works",
     "business_name": "Shellring Ale Works",
@@ -21678,37 +21704,6 @@
       "Thank You",
       "UTF-8",
       "Yandex Hosting",
-      "hCaptcha",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "colagirlcollective.com.au",
-    "title": "Adelaide Australia Hand Dyed Yarn Project Bags Stitch Markers – Colagirl Collective",
-    "business_name": "Colagirl Collective",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 10596,
-    "crawled_at": "2026-12-02T12:47:01.419200302Z",
-    "technologies": [
-      "Afterpay",
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Baidu Cloud",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Google My Business",
-      "Google Related Website Sites",
-      "Instagram Follow Button",
-      "MailChimp",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "QUIC",
-      "Shopify",
-      "Shopify Collabs",
-      "UTF-8",
-      "Yandex Hosting",
-      "YouTube",
       "hCaptcha",
       "reCAPTCHA"
     ]
