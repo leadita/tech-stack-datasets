@@ -1,5 +1,27 @@
 [
   {
+    "domain": "solucionesdcj.com.mx",
+    "title": "Soluciones DCJ-Especialistas en CCTV",
+    "business_name": "",
+    "country": "PHL",
+    "seo_score": 72,
+    "tech_spend": 468,
+    "crawled_at": "2026-12-29T17:08:10.538162847Z",
+    "technologies": [
+      "Commission Junction",
+      "DAV",
+      "Google Adsense",
+      "Google Analytics",
+      "Google Funding Choices",
+      "Google Matched Content",
+      "Google My Business",
+      "Google Reseller",
+      "Google Tag Manager",
+      "IcoMoon",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "mrk1consulting.com",
     "title": "Home - MRK1",
     "business_name": "",
@@ -10950,28 +10972,6 @@
       "Twitter Ads",
       "UTF-8",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "solucionesdcj.com.mx",
-    "title": "Soluciones DCJ-Especialistas en CCTV",
-    "business_name": "",
-    "country": "PHL",
-    "seo_score": 72,
-    "tech_spend": 468,
-    "crawled_at": "2026-04-21T22:56:19.986556356Z",
-    "technologies": [
-      "Commission Junction",
-      "DAV",
-      "Google Adsense",
-      "Google Analytics",
-      "Google Funding Choices",
-      "Google Matched Content",
-      "Google My Business",
-      "Google Reseller",
-      "Google Tag Manager",
-      "IcoMoon",
-      "jQuery"
     ]
   }
 ]
