@@ -1,5 +1,29 @@
 [
   {
+    "domain": "mutemusemutiny.com",
+    "title": "mute, muse, mutiny | Explore, Share, Inspire Today",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 49421,
+    "crawled_at": "2026-12-30T00:01:14.985639532Z",
+    "technologies": [
+      "Aruba",
+      "Express",
+      "GZIP Module",
+      "Line2",
+      "Magento Enterprise",
+      "Microdata for Google Shopping",
+      "Mutiny",
+      "QUIC",
+      "SiteW",
+      "Squarespace",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "eLand"
+    ]
+  },
+  {
     "domain": "mycomutiny.com",
     "title": "Myco-Mutiny | Free app to guide your mushroom grow kit",
     "business_name": "",
@@ -323,33 +347,6 @@
       "Unix",
       "hCaptcha",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "mutemusemutiny.com",
-    "title": "mute, muse, mutiny | Explore, Share, Inspire Today",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 49484,
-    "crawled_at": "2026-04-22T01:44:19.981578852Z",
-    "technologies": [
-      "Aruba",
-      "Express",
-      "GZIP Module",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Line2",
-      "Magento Enterprise",
-      "Microdata for Google Shopping",
-      "Mutiny",
-      "QUIC",
-      "SiteW",
-      "Squarespace",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "eLand"
     ]
   }
 ]
