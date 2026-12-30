@@ -1,5 +1,28 @@
 [
   {
+    "domain": "scalefaster.ai",
+    "title": "Scalefaster.ai — AI Agents That Book, Reschedule, Cancel, Chase & Qualify",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 183256,
+    "crawled_at": "2026-12-30T01:23:12.886974884Z",
+    "technologies": [
+      "Calendly",
+      "Content Delivery Network",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "IcoMoon",
+      "Netlify",
+      "Practice Fusion",
+      "Salesforce Hosted",
+      "UTF-8",
+      "eClinicalWorks",
+      "monday.com"
+    ]
+  },
+  {
     "domain": "aarogram.co",
     "title": "Veribrance | CPT-Level Benefits Verification & Patient Estimates by AI",
     "business_name": "Veribrance",

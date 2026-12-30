@@ -5497,38 +5497,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "vitalbridgesolution.com",
-    "title": "Medical Billing Company – Vital Bridge Solution",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 70,
-    "tech_spend": 24241,
-    "crawled_at": "2026-04-22T02:08:19.998628047Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "EmbedPress",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Gravity",
-      "Gravity Forms",
-      "IcoMoon",
-      "Line2",
-      "LiteSpeed",
-      "Nectar Slide Plugin",
-      "PHP",
-      "QUIC",
-      "Salient",
-      "Theme In WP",
-      "TherapyNotes",
-      "UTF-8",
-      "WPBakery",
-      "WordPress",
-      "WordPress Multisite",
-      "eClinicalWorks",
-      "jQuery"
-    ]
   }
 ]
