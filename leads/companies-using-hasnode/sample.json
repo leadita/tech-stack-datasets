@@ -1,5 +1,62 @@
 [
   {
+    "domain": "sakibmiyahn.com",
+    "title": "Sakib Miyahn | Software Engineer",
+    "business_name": "",
+    "country": "AUS",
+    "seo_score": 72,
+    "tech_spend": 4488,
+    "crawled_at": "2026-12-29T15:53:19.013220286Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Google",
+      "Google My Business",
+      "Hasnode",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Next.js",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "fygs.dev",
+    "title": "Fernand Soualo | Backend & cloud engineer, AI-augmented developer",
+    "business_name": "FYGS",
+    "country": "FRA",
+    "seo_score": 82,
+    "tech_spend": 17520,
+    "crawled_at": "2026-12-29T15:39:24.965552165Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Calendly",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "Fireblade",
+      "GitHub Hosting",
+      "Hasnode",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Next.js",
+      "Pleroma",
+      "QUIC",
+      "Sitelinks Search Box",
+      "Stripe",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "Vimeo",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "detti-december.com",
     "title": "Detty December Blog | Home",
     "business_name": "",
@@ -11007,80 +11064,6 @@
       "Twitter Ads",
       "UTF-8",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "thelearningmachine.dev",
-    "title": "The Learning Machine",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 588,
-    "crawled_at": "2026-04-21T22:59:20.020618223Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "Astro",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Hasnode",
-      "Microdata for Google Shopping",
-      "Tailwind CSS",
-      "Vercel",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "sakibmiyahn.com",
-    "title": "Sakib Miyahn | Software Engineer",
-    "business_name": "",
-    "country": "AUS",
-    "seo_score": 72,
-    "tech_spend": 4488,
-    "crawled_at": "2026-04-21T22:23:19.999365039Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "GitHub Hosting",
-      "Google",
-      "Google My Business",
-      "Hasnode",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Next.js",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel",
-      "YouTube",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "fygs.dev",
-    "title": "React Query",
-    "business_name": "FYGS",
-    "country": "FRA",
-    "seo_score": 72,
-    "tech_spend": 2832,
-    "crawled_at": "2026-04-21T22:20:19.994042557Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Express",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Hasnode",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Ntent",
-      "PWA",
-      "Pleroma",
-      "QUIC",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "UTF-8",
-      "Unsplash",
-      "shadcn ui"
     ]
   }
 ]

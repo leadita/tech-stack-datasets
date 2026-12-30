@@ -1,5 +1,78 @@
 [
   {
+    "domain": "spinme.ca",
+    "title": "Panoramic Photography by Robert Schwartz - Google Street View Trusted",
+    "business_name": "spinme.ca",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 5039,
+    "crawled_at": "2026-12-30T09:58:38.19366248Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon",
+      "Amazon CloudFront",
+      "Amazon Route 53",
+      "Amazon S3 CDN",
+      "Amazon WAF Blocked",
+      "CloudFront",
+      "Content Delivery Network",
+      "Google",
+      "Google Analytics",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
+    "domain": "brandenburger.ch",
+    "title": "brandenburgerch",
+    "business_name": "brandenburger.ch",
+    "country": "",
+    "seo_score": 35,
+    "tech_spend": 325,
+    "crawled_at": "2026-12-30T05:30:35.993224255Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "GZIP Module",
+      "GetYourGuide",
+      "Imgix",
+      "Microdata for Google Shopping",
+      "Publii",
+      "Wix Media",
+      "WordPress",
+      "WordPress SEO Structured Data Schema Plugin"
+    ]
+  },
+  {
+    "domain": "kollatech.com",
+    "title": "Your Central Saskatchewan IT Professional - Kolla Tech",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 11047,
+    "crawled_at": "2026-12-29T13:54:17.101202142Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Idaq",
+      "Instagram Follow Button",
+      "JotForm",
+      "Microdata for Google Shopping",
+      "No-Q",
+      "Publii",
+      "RM Education",
+      "Thank You",
+      "UTF-8",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "galaxy-posters.net",
     "title": "GALAXY-POSTERS",
     "business_name": "GALAXY-POSTERS",
@@ -1642,29 +1715,6 @@
       "Tailwind CSS",
       "UTF-8",
       "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "kolla.tech",
-    "title": "Your Central Saskatchewan IT Pro - Kolla Tech",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 11047,
-    "crawled_at": "2026-11-16T14:56:07.730133328Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Idaq",
-      "Instagram Follow Button",
-      "JotForm",
-      "Microdata for Google Shopping",
-      "No-Q",
-      "Publii",
-      "RM Education",
-      "Thank You",
-      "UTF-8",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube"
     ]
   },
   {
@@ -7836,55 +7886,6 @@
       "Tailwind CSS",
       "UTF-8",
       "University or College",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "spinme.ca",
-    "title": "Panoramic Photography by Robert Schwartz - Google Street View Trusted",
-    "business_name": "spinme.ca",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 5039,
-    "crawled_at": "2026-04-22T05:26:20.006998736Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Amazon S3 CDN",
-      "Amazon WAF Blocked",
-      "CloudFront",
-      "Content Delivery Network",
-      "Google",
-      "Google Analytics",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "brandenburger.ch",
-    "title": "brandenburgerch",
-    "business_name": "brandenburger.ch",
-    "country": "",
-    "seo_score": 30,
-    "tech_spend": 325,
-    "crawled_at": "2026-04-22T03:47:19.992565623Z",
-    "technologies": [
-      "Alternate Protocol",
-      "GZIP Module",
-      "GetYourGuide",
-      "Imgix",
-      "Microdata for Google Shopping",
-      "Publii",
-      "Wix Media",
-      "WordPress",
       "WordPress SEO Structured Data Schema Plugin"
     ]
   }
