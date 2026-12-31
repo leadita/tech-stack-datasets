@@ -1,5 +1,47 @@
 [
   {
+    "domain": "29design.in",
+    "title": "Interior Designer in Ahmedabad, Interior Designer Company - 29Design Studio",
+    "business_name": "29Design Studio",
+    "country": "IND",
+    "seo_score": 82,
+    "tech_spend": 3488,
+    "crawled_at": "2026-12-30T21:02:02.618215785Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Bridge",
+      "Content Delivery Network",
+      "Elementor",
+      "EmbedPress",
+      "Google",
+      "Google Analytics",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Forms",
+      "Google My Business",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Line2",
+      "LiteSpeed",
+      "Mautic",
+      "Microdata for Google Shopping",
+      "PHP",
+      "QUIC",
+      "QUIC.cloud",
+      "Qi Addons For Elementor",
+      "Schema Plugin",
+      "Sitelinks Search Box",
+      "Slider Revolution",
+      "Twitter Ads",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "YouTube",
+      "eLand"
+    ]
+  },
+  {
     "domain": "simpliassess.in",
     "title": "Headless Assessment Software. Fastest Way to Scale your Tests. - Headless Assessment Software",
     "business_name": "SimpliAssess",
@@ -21886,32 +21928,6 @@
       "UTF-8",
       "Vector Internet Services",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "7skillsproject.org",
-    "title": "Home",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 16599,
-    "crawled_at": "2026-05-04T15:47:20.001644892Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Font Awesome",
-      "GZIP Module",
-      "Investor Relations",
-      "Mautic",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "QUIC",
-      "UTF-8",
-      "jsDelivr",
-      "shadcn ui"
     ]
   }
 ]
