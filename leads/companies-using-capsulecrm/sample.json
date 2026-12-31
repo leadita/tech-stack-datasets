@@ -1,45 +1,12 @@
 [
   {
-    "domain": "smartertools.app",
-    "title": "SmarterTools - Find Your Perfect SaaS Stack",
-    "business_name": "SmarterTools",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 36688,
-    "crawled_at": "2026-12-27T21:47:49.6421203Z",
-    "technologies": [
-      "Amplemarket",
-      "Amplitude",
-      "Apture Linking Platform",
-      "Astro",
-      "Campaign Monitor Widget",
-      "CapsuleCRM",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "DAV",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Microdata for Google Shopping",
-      "OpenAI",
-      "RM Education",
-      "Sitelinks Search Box",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "okanaganradontesting.ca",
+    "domain": "vernonhomeinspectors.ca",
     "title": "Home Inspections Kelowna | Stix Property Inspections, Kelowna, BC",
     "business_name": "",
     "country": "CAN",
     "seo_score": 77,
     "tech_spend": 26437,
-    "crawled_at": "2026-12-26T06:53:22.131388396Z",
+    "crawled_at": "2026-12-30T19:05:07.538370845Z",
     "technologies": [
       "AWS WAF Challenge",
       "Akismet",
@@ -74,6 +41,39 @@
       "YouTube",
       "jQuery",
       "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "smartertools.app",
+    "title": "SmarterTools - Find Your Perfect SaaS Stack",
+    "business_name": "SmarterTools",
+    "country": "",
+    "seo_score": 72,
+    "tech_spend": 36688,
+    "crawled_at": "2026-12-27T21:47:49.6421203Z",
+    "technologies": [
+      "Amplemarket",
+      "Amplitude",
+      "Apture Linking Platform",
+      "Astro",
+      "Campaign Monitor Widget",
+      "CapsuleCRM",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "DAV",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Microdata for Google Shopping",
+      "OpenAI",
+      "RM Education",
+      "Sitelinks Search Box",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8"
     ]
   },
   {
@@ -1451,38 +1451,6 @@
       "YouTube",
       "eLand",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "amityonsite.com",
-    "title": "Amity On-Site - Amity On-Site",
-    "business_name": "Amity On-Site",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 25698,
-    "crawled_at": "2026-04-22T10:14:54.926766824Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "CapsuleCRM",
-      "Cloudflare",
-      "Content Delivery Network",
-      "DuracellTomi Google Tag Manager for WordPress",
-      "EmbedPress",
-      "Font Awesome",
-      "Genesis Blocks",
-      "Google Analytics",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Microdata for Google Shopping",
-      "PHP",
-      "RM Education",
-      "ThemeFusion",
-      "UTF-8",
-      "WP Engine",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery"
     ]
   }
 ]
