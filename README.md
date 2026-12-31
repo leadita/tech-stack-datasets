@@ -37,26 +37,26 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Dext](./leads/companies-using-dext) (186 companies)
 
 ### Payments
-- [Companies using Stripe](./leads/companies-using-stripe) (58,895 companies)
-- [Companies using PayPal](./leads/companies-using-paypal) (59,489 companies)
+- [Companies using Stripe](./leads/companies-using-stripe) (58,894 companies)
+- [Companies using PayPal](./leads/companies-using-paypal) (59,486 companies)
 - [Companies using Adyen](./leads/companies-using-adyen) (219 companies)
 - [Companies using Braintree](./leads/companies-using-braintree) (2,292 companies)
-- [Companies using Authorize.net](./leads/companies-using-authorize.net) (91,376 companies)
+- [Companies using Authorize.net](./leads/companies-using-authorize.net) (91,375 companies)
 - [Companies using Klarna](./leads/companies-using-klarna) (4,451 companies)
 - [Companies using Affirm](./leads/companies-using-affirm) (2,380 companies)
-- [Companies using Afterpay](./leads/companies-using-afterpay) (4,894 companies)
+- [Companies using Afterpay](./leads/companies-using-afterpay) (4,895 companies)
 - [Companies using Apple Pay JS](./leads/companies-using-apple-pay-js) (422 companies)
 - [Companies using Google Pay](./leads/companies-using-google-pay) (2,915 companies)
 
 ### Advertising
-- [Companies using Google Adsense](./leads/companies-using-google-adsense) (77,112 companies)
+- [Companies using Google Adsense](./leads/companies-using-google-adsense) (77,109 companies)
 - [Companies using Amazon Advertising](./leads/companies-using-amazon-advertising) (174 companies)
 - [Companies using AppNexus](./leads/companies-using-appnexus) (5,163 companies)
 - [Companies using Taboola](./leads/companies-using-taboola) (11,834 companies)
 - [Companies using Outbrain](./leads/companies-using-outbrain) (2,603 companies)
-- [Companies using Criteo](./leads/companies-using-criteo) (3,482 companies)
+- [Companies using Criteo](./leads/companies-using-criteo) (3,481 companies)
 - [Companies using Media.net](./leads/companies-using-media.net) (8,684 companies)
-- [Companies using AdRoll](./leads/companies-using-adroll) (8,247 companies)
+- [Companies using AdRoll](./leads/companies-using-adroll) (8,246 companies)
 - [Companies using The Trade Desk](./leads/companies-using-the-trade-desk) (142 companies)
 - [Companies using Advertising.com](./leads/companies-using-advertising.com) (3,705 companies)
 
@@ -72,7 +72,7 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Refersion](./leads/companies-using-refersion) (901 companies)
 
 ### Analytics
-- [Companies using Google Analytics](./leads/companies-using-google-analytics) (2,464,346 companies)
+- [Companies using Google Analytics](./leads/companies-using-google-analytics) (2,464,312 companies)
 - [Companies using Mixpanel](./leads/companies-using-mixpanel) (6,299 companies)
 - [Companies using Amplitude](./leads/companies-using-amplitude) (6,945 companies)
 - [Companies using Heap](./leads/companies-using-heap) (2,195 companies)
@@ -83,7 +83,7 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using CrazyEgg](./leads/companies-using-crazyegg) (7,611 companies)
 
 ### Artificial Intelligence
-- [Companies using OpenAI](./leads/companies-using-openai) (12,038 companies)
+- [Companies using OpenAI](./leads/companies-using-openai) (12,039 companies)
 - [Companies using Intercom](./leads/companies-using-intercom) (11,046 companies)
 - [Companies using Algolia](./leads/companies-using-algolia) (2,097 companies)
 - [Companies using Ada Support](./leads/companies-using-ada-support) (114 companies)
@@ -105,31 +105,31 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using AutoLeadStar](./leads/companies-using-autoleadstar) (60 companies)
 
 ### Backend & API Development
-- [Companies using PHP](./leads/companies-using-php) (2,416,477 companies)
-- [Companies using Python](./leads/companies-using-python) (125,011 companies)
-- [Companies using Laravel](./leads/companies-using-laravel) (3,715 companies)
+- [Companies using PHP](./leads/companies-using-php) (2,416,442 companies)
+- [Companies using Python](./leads/companies-using-python) (125,008 companies)
+- [Companies using Laravel](./leads/companies-using-laravel) (3,714 companies)
 - [Companies using Django](./leads/companies-using-django) (523 companies)
 - [Companies using Ruby on Rails](./leads/companies-using-ruby-on-rails) (7,999 companies)
-- [Companies using Express](./leads/companies-using-express) (2,929,295 companies)
+- [Companies using Express](./leads/companies-using-express) (2,929,238 companies)
 - [Companies using Firebase](./leads/companies-using-firebase) (7,156 companies)
 - [Companies using ASP.NET Core](./leads/companies-using-asp.net-core) (9,347 companies)
 - [Companies using Amazon API Gateway](./leads/companies-using-amazon-api-gateway) (756 companies)
 
 ### Blog
-- [Companies using Medium](./leads/companies-using-medium) (27,465 companies)
+- [Companies using Medium](./leads/companies-using-medium) (27,464 companies)
 - [Companies using Ghost](./leads/companies-using-ghost) (654 companies)
 - [Companies using Blogger](./leads/companies-using-blogger) (3,818 companies)
-- [Companies using Tumblr](./leads/companies-using-tumblr) (41,484 companies)
+- [Companies using Tumblr](./leads/companies-using-tumblr) (41,483 companies)
 - [Companies using Hasnode](./leads/companies-using-hasnode) (302 companies)
 - [Companies using Hatena Blog](./leads/companies-using-hatena-blog) (5 companies)
-- [Companies using Hexo](./leads/companies-using-hexo) (16,719 companies)
+- [Companies using Hexo](./leads/companies-using-hexo) (16,720 companies)
 - [Companies using Publii](./leads/companies-using-publii) (357 companies)
 - [Companies using Micro.blog](./leads/companies-using-micro.blog) (294 companies)
 
 ### Booking & Calendar
-- [Companies using Calendly](./leads/companies-using-calendly) (119,282 companies)
-- [Companies using OpenTable](./leads/companies-using-opentable) (6,421 companies)
-- [Companies using MindBody](./leads/companies-using-mindbody) (3,777 companies)
+- [Companies using Calendly](./leads/companies-using-calendly) (119,281 companies)
+- [Companies using OpenTable](./leads/companies-using-opentable) (6,422 companies)
+- [Companies using MindBody](./leads/companies-using-mindbody) (3,776 companies)
 - [Companies using Setmore](./leads/companies-using-setmore) (447 companies)
 - [Companies using YouCanBookMe](./leads/companies-using-youcanbookme) (1,149 companies)
 - [Companies using Bookly](./leads/companies-using-bookly) (3,280 companies)
@@ -144,24 +144,24 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using ThoughtMetric](./leads/companies-using-thoughtmetric) (75 companies)
 
 ### Cloud Providers
-- [Companies using Amazon](./leads/companies-using-amazon) (2,081,170 companies)
-- [Companies using Google Cloud](./leads/companies-using-google-cloud) (4,117,984 companies)
-- [Companies using Microsoft Azure](./leads/companies-using-microsoft-azure) (113,795 companies)
-- [Companies using Heroku](./leads/companies-using-heroku) (35,824 companies)
-- [Companies using Netlify](./leads/companies-using-netlify) (123,406 companies)
-- [Companies using Vercel](./leads/companies-using-vercel) (299,072 companies)
+- [Companies using Amazon](./leads/companies-using-amazon) (2,081,143 companies)
+- [Companies using Google Cloud](./leads/companies-using-google-cloud) (4,117,825 companies)
+- [Companies using Microsoft Azure](./leads/companies-using-microsoft-azure) (113,794 companies)
+- [Companies using Heroku](./leads/companies-using-heroku) (35,821 companies)
+- [Companies using Netlify](./leads/companies-using-netlify) (123,407 companies)
+- [Companies using Vercel](./leads/companies-using-vercel) (299,076 companies)
 - [Companies using Cloudflare Workers](./leads/companies-using-cloudflare-workers) (1,363 companies)
 - [Companies using Rackspace](./leads/companies-using-rackspace) (5,885 companies)
 
 ### Content Management System (CMS)
-- [Companies using WordPress](./leads/companies-using-wordpress) (3,656,540 companies)
-- [Companies using Drupal](./leads/companies-using-drupal) (21,409 companies)
+- [Companies using WordPress](./leads/companies-using-wordpress) (3,656,466 companies)
+- [Companies using Drupal](./leads/companies-using-drupal) (21,408 companies)
 - [Companies using Joomla!](./leads/companies-using-joomla!) (28,946 companies)
 - [Companies using Adobe Experience Manager](./leads/companies-using-adobe-experience-manager) (1,445 companies)
 - [Companies using Sitecore CMS](./leads/companies-using-sitecore-cms) (1,448 companies)
 - [Companies using Webflow](./leads/companies-using-webflow) (39,573 companies)
-- [Companies using Squarespace](./leads/companies-using-squarespace) (1,077,478 companies)
-- [Companies using Wix](./leads/companies-using-wix) (1,148,064 companies)
+- [Companies using Squarespace](./leads/companies-using-squarespace) (1,077,448 companies)
+- [Companies using Wix](./leads/companies-using-wix) (1,148,049 companies)
 
 ### Collaboration & Communication
 - [Companies using Slack](./leads/companies-using-slack) (3,673 companies)
@@ -172,11 +172,11 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Microsoft 365](./leads/companies-using-microsoft-365) (23,259 companies)
 - [Companies using Notion](./leads/companies-using-notion) (2,459 companies)
 - [Companies using Figma](./leads/companies-using-figma) (7,088 companies)
-- [Companies using Telegram](./leads/companies-using-telegram) (85,321 companies)
+- [Companies using Telegram](./leads/companies-using-telegram) (85,319 companies)
 - [Companies using Workplace from Meta](./leads/companies-using-workplace-from-meta) (251 companies)
 
 ### Compliance & Governance
-- [Companies using OneTrust](./leads/companies-using-onetrust) (13,605 companies)
+- [Companies using OneTrust](./leads/companies-using-onetrust) (13,604 companies)
 - [Companies using CookieYes](./leads/companies-using-cookieyes) (43,387 companies)
 - [Companies using Didomi](./leads/companies-using-didomi) (748 companies)
 - [Companies using Trustarc Cookie Consent](./leads/companies-using-trustarc-cookie-consent) (1,398 companies)
@@ -186,27 +186,27 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 ### Content Delivery Networks (CDN)
 - [Companies using Cloudflare](./leads/companies-using-cloudflare) (2,369,318 companies)
 - [Companies using Akamai](./leads/companies-using-akamai) (5,931 companies)
-- [Companies using Fastly](./leads/companies-using-fastly) (1,401,171 companies)
-- [Companies using Amazon CloudFront](./leads/companies-using-amazon-cloudfront) (419,640 companies)
-- [Companies using Cloudinary](./leads/companies-using-cloudinary) (32,245 companies)
+- [Companies using Fastly](./leads/companies-using-fastly) (1,401,121 companies)
+- [Companies using Amazon CloudFront](./leads/companies-using-amazon-cloudfront) (419,634 companies)
+- [Companies using Cloudinary](./leads/companies-using-cloudinary) (32,246 companies)
 - [Companies using StackPath](./leads/companies-using-stackpath) (51,707 companies)
-- [Companies using BunnyCDN](./leads/companies-using-bunnycdn) (39,080 companies)
-- [Companies using KeyCDN](./leads/companies-using-keycdn) (14,372 companies)
-- [Companies using jsDelivr](./leads/companies-using-jsdelivr) (516,477 companies)
+- [Companies using BunnyCDN](./leads/companies-using-bunnycdn) (39,079 companies)
+- [Companies using KeyCDN](./leads/companies-using-keycdn) (14,371 companies)
+- [Companies using jsDelivr](./leads/companies-using-jsdelivr) (516,465 companies)
 - [Companies using CacheFly](./leads/companies-using-cachefly) (152 companies)
 
 ### Conversion Tracking & Retargeting
-- [Companies using Facebook Pixel](./leads/companies-using-facebook-pixel) (358,387 companies)
+- [Companies using Facebook Pixel](./leads/companies-using-facebook-pixel) (358,380 companies)
 - [Companies using LinkedIn Insights](./leads/companies-using-linkedin-insights) (37,323 companies)
 - [Companies using TikTok Conversion Tracking Pixel](./leads/companies-using-tiktok-conversion-tracking-pixel) (13,529 companies)
-- [Companies using Pinterest Conversion Tracking](./leads/companies-using-pinterest-conversion-tracking) (9,225 companies)
+- [Companies using Pinterest Conversion Tracking](./leads/companies-using-pinterest-conversion-tracking) (9,224 companies)
 - [Companies using Reddit Conversion Tracking](./leads/companies-using-reddit-conversion-tracking) (7,211 companies)
 - [Companies using Kwai Conversion Tracking](./leads/companies-using-kwai-conversion-tracking) (35 companies)
 - [Companies using PixelYourSite](./leads/companies-using-pixelyoursite) (19,145 companies)
 - [Companies using Zemanta](./leads/companies-using-zemanta) (305 companies)
 
 ### Customer Relationship Management (CRM)
-- [Companies using Salesforce](./leads/companies-using-salesforce) (12,233 companies)
+- [Companies using Salesforce](./leads/companies-using-salesforce) (12,234 companies)
 - [Companies using Hubspot](./leads/companies-using-hubspot) (76,180 companies)
 - [Companies using Pipedrive](./leads/companies-using-pipedrive) (2,056 companies)
 - [Companies using Zoho CRM](./leads/companies-using-zoho-crm) (1,086 companies)
@@ -216,11 +216,11 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using CapsuleCRM](./leads/companies-using-capsulecrm) (64 companies)
 
 ### CSS Frameworks
-- [Companies using Tailwind CSS](./leads/companies-using-tailwind-css) (1,975,336 companies)
+- [Companies using Tailwind CSS](./leads/companies-using-tailwind-css) (1,975,308 companies)
 - [Companies using Bootstrap](./leads/companies-using-bootstrap) (4,676 companies)
-- [Companies using Material-UI](./leads/companies-using-material-ui) (29,479 companies)
+- [Companies using Material-UI](./leads/companies-using-material-ui) (29,477 companies)
 - [Companies using Chakra UI](./leads/companies-using-chakra-ui) (1,683 companies)
-- [Companies using Bulma](./leads/companies-using-bulma) (280,693 companies)
+- [Companies using Bulma](./leads/companies-using-bulma) (280,684 companies)
 - [Companies using Foundation](./leads/companies-using-foundation) (14,417 companies)
 - [Companies using Semantic UI](./leads/companies-using-semantic-ui) (857 companies)
 - [Companies using Styled Components](./leads/companies-using-styled-components) (31,157 companies)
@@ -236,20 +236,20 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 
 ### Customer Support
 - [Companies using Freshdesk Support](./leads/companies-using-freshdesk-support) (2,121 companies)
-- [Companies using Help Scout](./leads/companies-using-help-scout) (1,629 companies)
+- [Companies using Help Scout](./leads/companies-using-help-scout) (1,628 companies)
 - [Companies using Drift](./leads/companies-using-drift) (2,171 companies)
 - [Companies using Gorgias](./leads/companies-using-gorgias) (4,551 companies)
 - [Companies using LiveChat](./leads/companies-using-livechat) (6,459 companies)
-- [Companies using Tidio](./leads/companies-using-tidio) (16,949 companies)
-- [Companies using Crisp](./leads/companies-using-crisp) (5,805 companies)
+- [Companies using Tidio](./leads/companies-using-tidio) (16,947 companies)
+- [Companies using Crisp](./leads/companies-using-crisp) (5,803 companies)
 
 ### Cybersecurity
 - [Companies using Auth0](./leads/companies-using-auth0) (803 companies)
 - [Companies using Okta](./leads/companies-using-okta) (487 companies)
-- [Companies using 1Password](./leads/companies-using-1password) (13,154 companies)
-- [Companies using Cloudflare Turnstile](./leads/companies-using-cloudflare-turnstile) (33,150 companies)
-- [Companies using reCAPTCHA](./leads/companies-using-recaptcha) (896,088 companies)
-- [Companies using hCaptcha](./leads/companies-using-hcaptcha) (278,769 companies)
+- [Companies using 1Password](./leads/companies-using-1password) (13,153 companies)
+- [Companies using Cloudflare Turnstile](./leads/companies-using-cloudflare-turnstile) (33,149 companies)
+- [Companies using reCAPTCHA](./leads/companies-using-recaptcha) (896,059 companies)
+- [Companies using hCaptcha](./leads/companies-using-hcaptcha) (278,753 companies)
 - [Companies using Wordfence](./leads/companies-using-wordfence) (500 companies)
 - [Companies using Ping Identity](./leads/companies-using-ping-identity) (110 companies)
 - [Companies using Bitwarden Passwordless](./leads/companies-using-bitwarden-passwordless) (654 companies)
@@ -269,12 +269,12 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Foxit](./leads/companies-using-foxit) (21 companies)
 
 ### Ecommerce
-- [Companies using Shopify](./leads/companies-using-shopify) (283,365 companies)
-- [Companies using WooCommerce](./leads/companies-using-woocommerce) (367,790 companies)
-- [Companies using Magento](./leads/companies-using-magento) (801,174 companies)
+- [Companies using Shopify](./leads/companies-using-shopify) (283,348 companies)
+- [Companies using WooCommerce](./leads/companies-using-woocommerce) (367,785 companies)
+- [Companies using Magento](./leads/companies-using-magento) (801,148 companies)
 - [Companies using BigCommerce](./leads/companies-using-bigcommerce) (3,388 companies)
 - [Companies using Salesforce Commerce Cloud](./leads/companies-using-salesforce-commerce-cloud) (644 companies)
-- [Companies using Ecwid](./leads/companies-using-ecwid) (29,800 companies)
+- [Companies using Ecwid](./leads/companies-using-ecwid) (29,799 companies)
 - [Companies using PrestaShop](./leads/companies-using-prestashop) (9,368 companies)
 - [Companies using VTEX](./leads/companies-using-vtex) (54 companies)
 - [Companies using Volusion](./leads/companies-using-volusion) (101 companies)
@@ -291,19 +291,19 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 ### Education
 - [Companies using Moodle](./leads/companies-using-moodle) (46 companies)
 - [Companies using Kajabi](./leads/companies-using-kajabi) (2,154 companies)
-- [Companies using LearnDash](./leads/companies-using-learndash) (3,077 companies)
+- [Companies using LearnDash](./leads/companies-using-learndash) (3,076 companies)
 - [Companies using TalentLMS](./leads/companies-using-talentlms) (303 companies)
 - [Companies using Blackboard Open LMS](./leads/companies-using-blackboard-open-lms) (146 companies)
 - [Companies using Docebo](./leads/companies-using-docebo) (11 companies)
 - [Companies using LifterLMS](./leads/companies-using-lifterlms) (426 companies)
 
 ### Email Marketing
-- [Companies using MailChimp](./leads/companies-using-mailchimp) (90,276 companies)
-- [Companies using Klaviyo](./leads/companies-using-klaviyo) (64,460 companies)
+- [Companies using MailChimp](./leads/companies-using-mailchimp) (90,275 companies)
+- [Companies using Klaviyo](./leads/companies-using-klaviyo) (64,458 companies)
 - [Companies using Constant Contact](./leads/companies-using-constant-contact) (40,880 companies)
 - [Companies using ConvertKit](./leads/companies-using-convertkit) (5,615 companies)
 - [Companies using Brevo](./leads/companies-using-brevo) (6,448 companies)
-- [Companies using GetResponse](./leads/companies-using-getresponse) (54,896 companies)
+- [Companies using GetResponse](./leads/companies-using-getresponse) (54,895 companies)
 - [Companies using Campaign Monitor Widget](./leads/companies-using-campaign-monitor-widget) (43 companies)
 - [Companies using Drip](./leads/companies-using-drip) (1,363 companies)
 - [Companies using MailerLite](./leads/companies-using-mailerlite) (3,754 companies)
@@ -320,13 +320,13 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using YCharts](./leads/companies-using-ycharts) (24 companies)
 
 ### Forms & Surveys
-- [Companies using Typeform](./leads/companies-using-typeform) (13,185 companies)
+- [Companies using Typeform](./leads/companies-using-typeform) (13,184 companies)
 - [Companies using JotForm](./leads/companies-using-jotform) (3,850 companies)
 - [Companies using Google Forms](./leads/companies-using-google-forms) (54,340 companies)
-- [Companies using Wufoo](./leads/companies-using-wufoo) (3,611 companies)
+- [Companies using Wufoo](./leads/companies-using-wufoo) (3,610 companies)
 - [Companies using Formstack](./leads/companies-using-formstack) (2,735 companies)
-- [Companies using WPForms](./leads/companies-using-wpforms) (156,725 companies)
-- [Companies using Gravity Forms](./leads/companies-using-gravity-forms) (172,297 companies)
+- [Companies using WPForms](./leads/companies-using-wpforms) (156,721 companies)
+- [Companies using Gravity Forms](./leads/companies-using-gravity-forms) (172,296 companies)
 - [Companies using Paperform](./leads/companies-using-paperform) (1,053 companies)
 - [Companies using Qualtrics](./leads/companies-using-qualtrics) (2,812 companies)
 
@@ -372,12 +372,12 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Pabbly](./leads/companies-using-pabbly) (151 companies)
 
 ### JavaScript Frameworks
-- [Companies using React](./leads/companies-using-react) (11,866 companies)
-- [Companies using Angular](./leads/companies-using-angular) (47,619 companies)
-- [Companies using Next.js](./leads/companies-using-next.js) (396,811 companies)
-- [Companies using Nuxt.js](./leads/companies-using-nuxt.js) (119,033 companies)
-- [Companies using jQuery](./leads/companies-using-jquery) (2,594,925 companies)
-- [Companies using Astro](./leads/companies-using-astro) (45,218 companies)
+- [Companies using React](./leads/companies-using-react) (11,867 companies)
+- [Companies using Angular](./leads/companies-using-angular) (47,618 companies)
+- [Companies using Next.js](./leads/companies-using-next.js) (396,810 companies)
+- [Companies using Nuxt.js](./leads/companies-using-nuxt.js) (119,032 companies)
+- [Companies using jQuery](./leads/companies-using-jquery) (2,594,880 companies)
+- [Companies using Astro](./leads/companies-using-astro) (45,219 companies)
 
 ### Lead Generation
 - [Companies using Unbounce](./leads/companies-using-unbounce) (134 companies)
@@ -395,7 +395,7 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Netcore](./leads/companies-using-netcore) (11 companies)
 
 ### Monitoring & Logging
-- [Companies using New Relic](./leads/companies-using-new-relic) (21,200 companies)
+- [Companies using New Relic](./leads/companies-using-new-relic) (21,199 companies)
 - [Companies using LogRocket](./leads/companies-using-logrocket) (382 companies)
 - [Companies using Grafana](./leads/companies-using-grafana) (75 companies)
 - [Companies using Better Stack](./leads/companies-using-better-stack) (158 companies)
@@ -404,17 +404,17 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Blackbaud](./leads/companies-using-blackbaud) (836 companies)
 - [Companies using Classy](./leads/companies-using-classy) (1,422 companies)
 - [Companies using Givebutter](./leads/companies-using-givebutter) (9,261 companies)
-- [Companies using Donorbox](./leads/companies-using-donorbox) (4,541 companies)
+- [Companies using Donorbox](./leads/companies-using-donorbox) (4,540 companies)
 - [Companies using Kindful](./leads/companies-using-kindful) (943 companies)
 - [Companies using GoFundMe](./leads/companies-using-gofundme) (4,888 companies)
 
 ### Performance Optimization
 - [Companies using EWWW Image Optimizer](./leads/companies-using-ewww-image-optimizer) (14,036 companies)
 - [Companies using Smush Image Optimization](./leads/companies-using-smush-image-optimization) (31,920 companies)
-- [Companies using LiteSpeed](./leads/companies-using-litespeed) (890,375 companies)
+- [Companies using LiteSpeed](./leads/companies-using-litespeed) (890,348 companies)
 
 ### Popups & Modals
-- [Companies using Elfsight](./leads/companies-using-elfsight) (70,480 companies)
+- [Companies using Elfsight](./leads/companies-using-elfsight) (70,478 companies)
 - [Companies using Commoninja](./leads/companies-using-commoninja) (17,592 companies)
 - [Companies using OptiMonk](./leads/companies-using-optimonk) (2,434 companies)
 - [Companies using Sleeknote](./leads/companies-using-sleeknote) (491 companies)
@@ -423,7 +423,7 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using ConvertBox](./leads/companies-using-convertbox) (969 companies)
 - [Companies using ConvertFlow](./leads/companies-using-convertflow) (877 companies)
 - [Companies using Hello Bar](./leads/companies-using-hello-bar) (1,230 companies)
-- [Companies using Privy](./leads/companies-using-privy) (6,049 companies)
+- [Companies using Privy](./leads/companies-using-privy) (6,048 companies)
 - [Companies using Boxzilla](./leads/companies-using-boxzilla) (1,077 companies)
 
 ### Project Management
@@ -470,7 +470,7 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Sajari](./leads/companies-using-sajari) (18 companies)
 
 ### Shipping & Logistics
-- [Companies using UPS](./leads/companies-using-ups) (6,284 companies)
+- [Companies using UPS](./leads/companies-using-ups) (6,283 companies)
 - [Companies using FedEx](./leads/companies-using-fedex) (782 companies)
 - [Companies using USPS](./leads/companies-using-usps) (967 companies)
 - [Companies using DHL](./leads/companies-using-dhl) (617 companies)
@@ -481,7 +481,7 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 
 ### Social Media Management
 - [Companies using Buffer](./leads/companies-using-buffer) (170 companies)
-- [Companies using Hootsuite](./leads/companies-using-hootsuite) (2,534 companies)
+- [Companies using Hootsuite](./leads/companies-using-hootsuite) (2,533 companies)
 - [Companies using Meet Edgar](./leads/companies-using-meet-edgar) (12 companies)
 - [Companies using Sendible](./leads/companies-using-sendible) (5 companies)
 
@@ -493,9 +493,9 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using Scully](./leads/companies-using-scully) (1,312 companies)
 
 ### Video Platforms
-- [Companies using YouTube](./leads/companies-using-youtube) (1,664,759 companies)
-- [Companies using Vimeo](./leads/companies-using-vimeo) (207,469 companies)
-- [Companies using Wistia](./leads/companies-using-wistia) (9,671 companies)
+- [Companies using YouTube](./leads/companies-using-youtube) (1,664,729 companies)
+- [Companies using Vimeo](./leads/companies-using-vimeo) (207,468 companies)
+- [Companies using Wistia](./leads/companies-using-wistia) (9,670 companies)
 - [Companies using Brightcove](./leads/companies-using-brightcove) (1,552 companies)
 - [Companies using Kaltura](./leads/companies-using-kaltura) (464 companies)
 - [Companies using JW Player](./leads/companies-using-jw-player) (864 companies)
@@ -503,20 +503,20 @@ A comprehensive, freely accessible dataset containing real-world company data pa
 - [Companies using DailyMotion Video](./leads/companies-using-dailymotion-video) (3,049 companies)
 
 ### Web Fonts & Icons
-- [Companies using Google Font API](./leads/companies-using-google-font-api) (3,750,908 companies)
-- [Companies using Font Awesome](./leads/companies-using-font-awesome) (677,013 companies)
+- [Companies using Google Font API](./leads/companies-using-google-font-api) (3,750,755 companies)
+- [Companies using Font Awesome](./leads/companies-using-font-awesome) (677,001 companies)
 - [Companies using MyFonts](./leads/companies-using-myfonts) (2,803 companies)
 - [Companies using Fontshare](./leads/companies-using-fontshare) (2,947 companies)
 - [Companies using Bunny Fonts](./leads/companies-using-bunny-fonts) (32,169 companies)
 - [Companies using Fontello](./leads/companies-using-fontello) (36,367 companies)
-- [Companies using IcoMoon](./leads/companies-using-icomoon) (1,091,973 companies)
+- [Companies using IcoMoon](./leads/companies-using-icomoon) (1,091,950 companies)
 - [Companies using Material Design Icons](./leads/companies-using-material-design-icons) (19,949 companies)
 
 ### Web Servers
-- [Companies using NGINX](./leads/companies-using-nginx) (1,192,379 companies)
-- [Companies using Apache](./leads/companies-using-apache) (1,210,820 companies)
-- [Companies using LiteSpeed](./leads/companies-using-litespeed) (890,375 companies)
-- [Companies using OpenResty](./leads/companies-using-openresty) (129,964 companies)
+- [Companies using NGINX](./leads/companies-using-nginx) (1,192,364 companies)
+- [Companies using Apache](./leads/companies-using-apache) (1,210,805 companies)
+- [Companies using LiteSpeed](./leads/companies-using-litespeed) (890,348 companies)
+- [Companies using OpenResty](./leads/companies-using-openresty) (129,955 companies)
 - [Companies using Apache Tomcat](./leads/companies-using-apache-tomcat) (862 companies)
 
 
