@@ -1,6 +1,6 @@
 # Companies Using Intercom (Live Dataset 2026)
 
-This folder contains an active list of 11,075 companies using **Intercom**. 
+This folder contains an active list of 11,055 companies using **Intercom**. 
 The data is verified daily by the Leadita Crawler.
 
 ## 📂 Download Data
@@ -8,14 +8,14 @@ The data is verified daily by the Leadita Crawler.
 - ⚙️ [Download JSON](./sample.json) (Developers)
 
 ## 📊 Dataset Statistics
-- **Total Leads:** 11,075
+- **Total Leads:** 11,055
 - **Verified:** Yes
-- **Last Updated:** 2026-12-30 11:45 UTC
+- **Last Updated:** 2026-12-31 11:45 UTC
 - **Data Freshness:** Updated daily
 
 ## 🔓 How to get the Contact Info?
 This is a sample dataset for analysis and exploration. 
-We hold verified contact information (emails, phone numbers, decision-maker titles) for **11,075+** companies using Intercom.
+We hold verified contact information (emails, phone numbers, decision-maker titles) for **11,055+** companies using Intercom.
 
 [**⚡ Unlock the Full Intercom List with Contact Details**](https://leadita.com/leads/companies-using-intercom)
 
@@ -46,5 +46,5 @@ We hold verified contact information (emails, phone numbers, decision-maker titl
 
 ---
 
-*Last updated: 2026-12-30 11:45 UTC*
+*Last updated: 2026-12-31 11:45 UTC*
 *Data source: Leadita Technographic Intelligence*
