@@ -1,5 +1,48 @@
 [
   {
+    "domain": "aimibo.tv",
+    "title": "AIMIBO - Make Life Easier",
+    "business_name": "",
+    "country": "CHN",
+    "seo_score": 72,
+    "tech_spend": 75040,
+    "crawled_at": "2026-12-31T11:08:41.019705827Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Amazon Widgets",
+      "Apache",
+      "AutoComplete",
+      "Cart.com",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "egyptischewebwinkel.nl",
+    "title": "Egyptische webwinkel",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 75040,
+    "crawled_at": "2026-12-30T21:37:57.527566504Z",
+    "technologies": [
+      "Apache",
+      "Cart.com",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "OpenCart",
+      "PHP",
+      "Tailwind CSS",
+      "UTF-8",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "ejimports.net",
     "title": "EJ Imports Inc.",
     "business_name": "",
@@ -12329,55 +12372,6 @@
       "UTF-8",
       "Yandex Hosting",
       "Yandex Metrika",
-      "jQuery"
-    ]
-  },
-  {
-    "domain": "muzikashop.eu",
-    "title": "Trgovina Muzika",
-    "business_name": "",
-    "country": "CHL",
-    "seo_score": 67,
-    "tech_spend": 75578,
-    "crawled_at": "2026-09-28T12:48:59.199685398Z",
-    "technologies": [
-      "Cart.com",
-      "CookieConsent",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "IcoMoon",
-      "LiteSpeed",
-      "OpenCart",
-      "PHP",
-      "Tailwind CSS",
-      "TemplateMela",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "posterkart.in",
-    "title": "Posterkart - Enhancing Workplace Safety",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 77,
-    "tech_spend": 91207,
-    "crawled_at": "2026-09-28T09:06:17.620463713Z",
-    "technologies": [
-      "Bulma",
-      "Cart.com",
-      "Fireblade",
-      "Font Awesome",
-      "Google Cloud DNS",
-      "Google Font API",
-      "HoverSignal",
-      "IcoMoon",
-      "LiteSpeed",
-      "OpenCart",
-      "QUIC",
-      "Tailwind CSS",
-      "UTF-8",
       "jQuery"
     ]
   }
