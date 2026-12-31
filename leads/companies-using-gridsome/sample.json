@@ -1,5 +1,32 @@
 [
   {
+    "domain": "hbsl.ch",
+    "title": "Martin Giger - humanoids bePage",
+    "business_name": "",
+    "country": "GBR",
+    "seo_score": 77,
+    "tech_spend": 27979,
+    "crawled_at": "2026-12-31T06:27:27.692737754Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apture Linking Platform",
+      "DAV",
+      "GitHub Hosting",
+      "Gridsome",
+      "Idaq",
+      "KVH",
+      "Mastodon",
+      "Microdata for Google Shopping",
+      "No-Q",
+      "PWA",
+      "Schema Plugin",
+      "Subversion",
+      "Vector Internet Services",
+      "WordPress SEO Structured Data Schema Plugin",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "dekamerakast.nl",
     "title": "Home - De Kamerakast",
     "business_name": "",
@@ -3652,34 +3679,6 @@
     ]
   },
   {
-    "domain": "humanoids.be",
-    "title": "Martin Giger - humanoids bePage",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 77,
-    "tech_spend": 97979,
-    "crawled_at": "2026-10-11T17:10:08.090616225Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "DAV",
-      "GitHub Hosting",
-      "Gridsome",
-      "HMDG",
-      "Idaq",
-      "KVH",
-      "Microdata for Google Shopping",
-      "No-Q",
-      "PWA",
-      "SMC",
-      "Schema Plugin",
-      "Subversion",
-      "Vector Internet Services",
-      "WordPress SEO Structured Data Schema Plugin",
-      "shadcn ui"
-    ]
-  },
-  {
     "domain": "justlisted.io",
     "title": "Home - JUSTLISTED.IO",
     "business_name": "",
@@ -5844,33 +5843,6 @@
       "Netlify",
       "No-Q",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "martingiger.ch",
-    "title": "Martin Giger - humanoids bePage",
-    "business_name": "",
-    "country": "GBR",
-    "seo_score": 92,
-    "tech_spend": 77979,
-    "crawled_at": "2026-07-31T19:19:01.146968132Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apture Linking Platform",
-      "DAV",
-      "GitHub Hosting",
-      "Gridsome",
-      "Idaq",
-      "KVH",
-      "Microdata for Google Shopping",
-      "No-Q",
-      "PWA",
-      "QUIC",
-      "SMC",
-      "Schema Plugin",
-      "Subversion",
-      "Vector Internet Services",
-      "WordPress SEO Structured Data Schema Plugin"
     ]
   },
   {
@@ -11870,6 +11842,32 @@
       "Tailwind CSS",
       "UTF-8",
       "YouTube"
+    ]
+  },
+  {
+    "domain": "synergylabs.org",
+    "title": "Home - Synergy Labs",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 65,
+    "tech_spend": 15578,
+    "crawled_at": "2026-04-23T03:57:52.306672492Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Apache",
+      "Flat Icon",
+      "Freepik",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Gridsome",
+      "No-Q",
+      "Subversion",
+      "Tailwind CSS",
+      "Ubuntu",
+      "University or College"
     ]
   }
 ]

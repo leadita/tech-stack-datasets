@@ -1,5 +1,27 @@
 [
   {
+    "domain": "wesngu28.com",
+    "title": "Wesley Nguyen",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 588,
+    "crawled_at": "2026-12-31T22:19:16.264536413Z",
+    "technologies": [
+      "Astro",
+      "CM Commerce",
+      "Content Delivery Network",
+      "Docusaurus",
+      "GitHub Hosting",
+      "Python",
+      "Svelte",
+      "Tailwind CSS",
+      "University or College",
+      "Vercel",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "anofox.de",
     "title": "AnoFox | Enterprise Forecasting",
     "business_name": "DataZoo GmbH",
@@ -12596,29 +12618,6 @@
       "PHP",
       "Perl",
       "QUIC",
-      "UTF-8",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "lipripr.space",
-    "title": "Hello from Star Citizen Tools | Star Citizen Tools",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 600,
-    "crawled_at": "2026-04-28T11:18:57.756735438Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "DAV",
-      "Docusaurus",
-      "Fastly",
-      "Financial Services Guide",
-      "GitHub Hosting",
-      "Perl",
-      "Tailwind CSS",
-      "Twitter Ads",
       "UTF-8",
       "YouTube"
     ]
