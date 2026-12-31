@@ -1,5 +1,39 @@
 [
   {
+    "domain": "onstech.com",
+    "title": "Ogan Networking Solutions",
+    "business_name": "",
+    "country": "HUN",
+    "seo_score": 60,
+    "tech_spend": 29309,
+    "crawled_at": "2026-12-30T12:34:01.699791036Z",
+    "technologies": [
+      "Apache",
+      "Apture Linking Platform",
+      "ClickOn",
+      "Express",
+      "Fireblade",
+      "FreshBooks",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud CDN",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Recommendations AI",
+      "Google Related Website Sites",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Ntent",
+      "Plausible Analytics",
+      "SMC",
+      "Sapper",
+      "Schema Plugin",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "starwulf.com",
     "title": "IT Consulting and Support for Small Business | Starwulf Enterprises",
     "business_name": "",
@@ -3260,43 +3294,6 @@
       "Vector Internet Services",
       "Waveform Technology",
       "WhatsApp Sharing"
-    ]
-  },
-  {
-    "domain": "onstech.com",
-    "title": "Ogan Networking Solutions",
-    "business_name": "",
-    "country": "HUN",
-    "seo_score": 60,
-    "tech_spend": 29369,
-    "crawled_at": "2026-04-22T06:23:20.017832232Z",
-    "technologies": [
-      "Amazon",
-      "Apache",
-      "Apture Linking Platform",
-      "ClickOn",
-      "DAV",
-      "Express",
-      "Fireblade",
-      "FreshBooks",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google",
-      "Google Cloud CDN",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Google Recommendations AI",
-      "Google Related Website Sites",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Ntent",
-      "Plausible Analytics",
-      "SMC",
-      "Sapper",
-      "Schema Plugin",
-      "Subversion",
-      "UTF-8"
     ]
   }
 ]
