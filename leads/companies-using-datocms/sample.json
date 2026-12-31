@@ -1,5 +1,47 @@
 [
   {
+    "domain": "platinum-agency.com",
+    "title": "Platinum Agency — Platinum Agency – The Source For Hard Dance Music Platinum Agency — world's premiere acts",
+    "business_name": "",
+    "country": "NLD",
+    "seo_score": 72,
+    "tech_spend": 6004,
+    "crawled_at": "2026-12-31T14:31:38.967276143Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "DatoCMS",
+      "Formstack",
+      "GZIP Module",
+      "Idaq",
+      "Nuxt.js",
+      "SiteW",
+      "Tailwind CSS",
+      "UTF-8"
+    ]
+  },
+  {
+    "domain": "downtownbaltimorerise.com",
+    "title": "Downtown Baltimore Rise | We Are Downtown",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 72,
+    "tech_spend": 2628,
+    "crawled_at": "2026-12-31T14:00:26.754283589Z",
+    "technologies": [
+      "Content Delivery Network",
+      "DatoCMS",
+      "Harbor",
+      "Next.js",
+      "Pleroma",
+      "Tailwind CSS",
+      "UTF-8",
+      "Vercel",
+      "YouTube",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "first-assist.com",
     "title": "Wisdom Wellbeing | formerly Health Assured – EAP Support",
     "business_name": "",
@@ -14722,54 +14764,6 @@
       "The Fresh",
       "UTF-8",
       "Vimeo",
-      "shadcn ui"
-    ]
-  },
-  {
-    "domain": "swagger.london",
-    "title": "Swagger — We Are Different Because You Are",
-    "business_name": "Swagger",
-    "country": "GBR",
-    "seo_score": 92,
-    "tech_spend": 2616,
-    "crawled_at": "2026-06-06T13:16:41.991830566Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amazon CloudFront",
-      "CloudFront",
-      "Content Delivery Network",
-      "DatoCMS",
-      "Express",
-      "GitHub Hosting",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Netlify",
-      "Twitter Ads",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "atit2026.it",
-    "title": "ATIt 2026",
-    "business_name": "",
-    "country": "ITA",
-    "seo_score": 77,
-    "tech_spend": 9776,
-    "crawled_at": "2026-06-06T06:21:27.804426164Z",
-    "technologies": [
-      "Azion",
-      "Content Delivery Network",
-      "DatoCMS",
-      "Google Related Website Sites",
-      "Next.js",
-      "Plausible Analytics",
-      "Pleroma",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "University or College",
-      "Vector Internet Services",
-      "Vercel",
       "shadcn ui"
     ]
   }
