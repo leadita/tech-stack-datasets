@@ -1,5 +1,33 @@
 [
   {
+    "domain": "mischiefmedia.ca",
+    "title": "Mischief Media",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 65,
+    "tech_spend": 33808,
+    "crawled_at": "2026-12-31T03:04:48.241548076Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "AWS WAF Challenge",
+      "Adobe Creative Cloud WebFonts",
+      "Adult Content",
+      "Bulma",
+      "CacheFly",
+      "CacheFly CDN",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "IcoMoon",
+      "InitiativeS",
+      "Microsoft Azure",
+      "Microsoft IIS",
+      "QUIC",
+      "Visual Studio",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "windsorencoreapts.com",
     "title": "Windsor Encore | Apartments in Atlanta, GA",
     "business_name": "",
@@ -2111,34 +2139,6 @@
       "jQuery",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "mischiefmedia.ca",
-    "title": "Mischief Media",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 65,
-    "tech_spend": 33808,
-    "crawled_at": "2026-04-22T11:48:46.543433471Z",
-    "technologies": [
-      "AJAX Libraries API",
-      "AWS WAF Challenge",
-      "Adobe Creative Cloud WebFonts",
-      "Adult Content",
-      "Bulma",
-      "CacheFly",
-      "CacheFly CDN",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "IcoMoon",
-      "InitiativeS",
-      "Microsoft Azure",
-      "Microsoft IIS",
-      "QUIC",
-      "Visual Studio",
-      "jQuery"
     ]
   }
 ]
