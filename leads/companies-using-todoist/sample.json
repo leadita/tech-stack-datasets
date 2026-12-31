@@ -1,5 +1,29 @@
 [
   {
+    "domain": "b-v.co",
+    "title": "BV · Applied AI · Brennan Vargas",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 809,
+    "crawled_at": "2026-12-31T20:08:26.798487745Z",
+    "technologies": [
+      "1Password",
+      "Alternate Protocol",
+      "Astro",
+      "Bitwarden Passwordless",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Content Delivery Network",
+      "GitHub Hosting",
+      "Google My Business",
+      "Line2",
+      "Microdata for Google Shopping",
+      "Tailwind CSS",
+      "Todoist"
+    ]
+  },
+  {
     "domain": "serralq.dev",
     "title": "Project Norn",
     "business_name": "",
