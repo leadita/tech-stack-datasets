@@ -1,5 +1,32 @@
 [
   {
+    "domain": "akshathdentalclinic.com",
+    "title": "Comprehensive Dental Services by Akshath Dental Clinic",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 72,
+    "tech_spend": 1416,
+    "crawled_at": "2026-12-31T09:53:58.765070595Z",
+    "technologies": [
+      "Bulma",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "IcoMoon",
+      "Nginx",
+      "Pabbly",
+      "QUIC",
+      "Tailwind CSS",
+      "Triggered Messaging",
+      "Ubuntu",
+      "jQuery"
+    ]
+  },
+  {
     "domain": "bredtolead.com",
     "title": "Bred To Lead",
     "business_name": "",
@@ -5298,33 +5325,6 @@
       "Twitter Ads",
       "UTF-8",
       "WhatsApp Sharing"
-    ]
-  },
-  {
-    "domain": "akshathdentalclinic.com",
-    "title": "Comprehensive Dental Services by Akshath Dental Clinic",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 72,
-    "tech_spend": 1416,
-    "crawled_at": "2026-04-22T14:20:19.984898199Z",
-    "technologies": [
-      "Bulma",
-      "CDN JS",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "IcoMoon",
-      "Nginx",
-      "Pabbly",
-      "QUIC",
-      "Tailwind CSS",
-      "Triggered Messaging",
-      "Ubuntu",
-      "jQuery"
     ]
   }
 ]
