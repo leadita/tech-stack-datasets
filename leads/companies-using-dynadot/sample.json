@@ -1,12 +1,36 @@
 [
   {
-    "domain": "nuvali.org",
+    "domain": "kornerstone.co.uk",
+    "title": "Kornerstone",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 368,
+    "crawled_at": "2026-12-31T14:00:26.719141831Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "Amazon CloudFront",
+      "ArvanCloud",
+      "CloudFront",
+      "Content Delivery Network",
+      "Dynadot",
+      "ElementUI",
+      "GZIP Module",
+      "Google Related Website Sites",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
+    "domain": "legaspivillage.com",
     "title": "Welcome to PhilippineProperties.com",
     "business_name": "",
     "country": "",
     "seo_score": 67,
     "tech_spend": 7780,
-    "crawled_at": "2026-12-30T10:51:31.027014902Z",
+    "crawled_at": "2026-12-31T04:59:58.112976836Z",
     "technologies": [
       "Amazon CloudFront",
       "ArvanCloud",
@@ -4115,25 +4139,6 @@
       "ElementUI",
       "Font Awesome",
       "GZIP Module",
-      "UTF-8"
-    ]
-  },
-  {
-    "domain": "kornerstone.co.uk",
-    "title": "Kornerstone",
-    "business_name": "",
-    "country": "",
-    "seo_score": 42,
-    "tech_spend": 135,
-    "crawled_at": "2026-04-22T15:52:20.528870856Z",
-    "technologies": [
-      "Amazon CloudFront",
-      "CloudFront",
-      "Dynadot",
-      "ElementUI",
-      "Font Awesome",
-      "GZIP Module",
-      "Google Related Website Sites",
       "UTF-8"
     ]
   }

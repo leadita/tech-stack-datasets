@@ -1,5 +1,37 @@
 [
   {
+    "domain": "elsonwp.com",
+    "title": "ElsonWP – WordPress Websites for Small Business",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 20236,
+    "crawled_at": "2026-12-30T20:10:47.292791016Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Better Lead Generation Services",
+      "Calendly",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "DAV",
+      "Fireblade",
+      "Formilla",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Kinsta",
+      "Microdata for Google Shopping",
+      "Microsoft Clarity",
+      "Namecheap",
+      "QUIC",
+      "StatCounter",
+      "UTF-8",
+      "Unsplash"
+    ]
+  },
+  {
     "domain": "allinclusivewebsitedesigners.com",
     "title": "All-Inclusive Web Design Agency – Elevating Start-Ups, Authors, and Small Businesses with Stellar Websites",
     "business_name": "",
@@ -259,36 +291,6 @@
       "Vector Internet Services",
       "Website Tonight",
       "monday.com"
-    ]
-  },
-  {
-    "domain": "elsonwp.com",
-    "title": "ElsonWP – WordPress Websites for Small Business",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 20236,
-    "crawled_at": "2026-04-22T09:11:20.024474273Z",
-    "technologies": [
-      "Better Lead Generation Services",
-      "Calendly",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Cloudflare Web Analytics",
-      "Fireblade",
-      "Formilla",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Kinsta",
-      "Microsoft Clarity",
-      "Namecheap",
-      "QUIC",
-      "StatCounter",
-      "UTF-8",
-      "Unsplash"
     ]
   }
 ]
