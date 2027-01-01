@@ -1,5 +1,30 @@
 [
   {
+    "domain": "debarko.de",
+    "title": "Debarko De | Head of Engineering",
+    "business_name": "",
+    "country": "IND",
+    "seo_score": 77,
+    "tech_spend": 60300,
+    "crawled_at": "2027-01-01T07:31:21.365622237Z",
+    "technologies": [
+      "Content Delivery Network",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Medium",
+      "Narvar",
+      "Next.js",
+      "Nginx",
+      "Perl",
+      "Practo",
+      "QUIC",
+      "Tailwind CSS",
+      "Twitter Ads",
+      "UTF-8",
+      "Ubuntu"
+    ]
+  },
+  {
     "domain": "cobbleweb.co.uk",
     "title": "Custom Online Marketplace Development",
     "business_name": "CobbleWeb",
