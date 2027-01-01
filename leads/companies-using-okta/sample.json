@@ -18404,25 +18404,5 @@
       "jQuery",
       "jsDelivr"
     ]
-  },
-  {
-    "domain": "fenerteknoloji.com",
-    "title": "Fener Teknoloji",
-    "business_name": "",
-    "country": "IND",
-    "seo_score": 52,
-    "tech_spend": 12116,
-    "crawled_at": "2026-04-22T17:32:19.985531521Z",
-    "technologies": [
-      "Angular",
-      "Apache",
-      "FormSubmit",
-      "Google My Business",
-      "IcoMoon",
-      "Okta",
-      "RM Education",
-      "SAS",
-      "Tailwind CSS"
-    ]
   }
 ]
