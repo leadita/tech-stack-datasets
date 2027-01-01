@@ -17621,37 +17621,5 @@
       "jsDelivr",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "us-rains.com",
-    "title": "Rains® Official Site | Free shipping over $50 | 2-year warranty",
-    "business_name": "",
-    "country": "SGP",
-    "seo_score": 70,
-    "tech_spend": 15925,
-    "crawled_at": "2026-04-22T22:44:19.990658336Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Amped",
-      "Apture Linking Platform",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Express",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Rebuy",
-      "Shopify",
-      "Shopify Collabs",
-      "Sleeknote",
-      "Stamped",
-      "Tailwind CSS",
-      "UK Cookie Consent",
-      "UTF-8",
-      "Umbler",
-      "hCaptcha",
-      "reCAPTCHA",
-      "shadcn ui"
-    ]
   }
 ]
