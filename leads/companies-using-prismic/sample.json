@@ -1,5 +1,59 @@
 [
   {
+    "domain": "hightidenyc.com",
+    "title": "High Tide",
+    "business_name": "",
+    "country": "",
+    "seo_score": 37,
+    "tech_spend": 7548,
+    "crawled_at": "2027-01-01T08:37:18.026652568Z",
+    "technologies": [
+      "AAPT",
+      "AWS WAF Challenge",
+      "Adult Content",
+      "Alternate Protocol",
+      "BLR",
+      "Content Delivery Network",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Instagram Follow Button",
+      "Medium",
+      "Next.js",
+      "Prismic",
+      "Shopify",
+      "Styled Components",
+      "Tumblr",
+      "Twitter Ads",
+      "UTF-8",
+      "Vercel"
+    ]
+  },
+  {
+    "domain": "beam3d.co",
+    "title": "Beam",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": 1428,
+    "crawled_at": "2027-01-01T04:41:16.438906397Z",
+    "technologies": [
+      "Amazon WAF Blocked",
+      "Content Delivery Network",
+      "Gatsby JS",
+      "GitHub Hosting",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Tag Manager",
+      "Line2",
+      "Netlify",
+      "Prismic",
+      "UTF-8",
+      "Vector Internet Services"
+    ]
+  },
+  {
     "domain": "restudios.co",
     "title": "Re Studios | Regenerative Dermatology & Aesthetics Studio",
     "business_name": "",
@@ -271,31 +325,6 @@
       "Vimeo CDN",
       "YouTube",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "beam3d.app",
-    "title": "Beam",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 1428,
-    "crawled_at": "2026-12-29T05:55:55.888843608Z",
-    "technologies": [
-      "Amazon WAF Blocked",
-      "Content Delivery Network",
-      "Gatsby JS",
-      "GitHub Hosting",
-      "Google",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Tag Manager",
-      "Line2",
-      "Netlify",
-      "Prismic",
-      "UTF-8",
-      "Vector Internet Services"
     ]
   },
   {
@@ -14146,33 +14175,6 @@
       "Nginx",
       "Nuxt.js",
       "Prismic"
-    ]
-  },
-  {
-    "domain": "thefemalecareer.com",
-    "title": "Leadership Coaching for Women | The Female Career",
-    "business_name": "",
-    "country": "NZL",
-    "seo_score": 67,
-    "tech_spend": 408,
-    "crawled_at": "2026-05-28T12:57:28.611441158Z",
-    "technologies": [
-      "Content Delivery Network",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "Gatsby JS",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Instagram Follow Button",
-      "Netlify",
-      "Prismic",
-      "Tailwind CSS",
-      "UTF-8",
-      "shadcn ui"
     ]
   }
 ]
