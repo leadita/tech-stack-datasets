@@ -1,5 +1,37 @@
 [
   {
+    "domain": "drehelp.ca",
+    "title": "Steven Maxwell Drug • Recognition Expert Consulting |",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 67,
+    "tech_spend": 3987,
+    "crawled_at": "2026-12-31T18:22:32.373979369Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Apache",
+      "Contact Form Plugin",
+      "EmbedPress",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Looker Studio",
+      "Google Maps",
+      "Google My Business",
+      "Jetpack",
+      "LiteSpeed",
+      "MaxCDN",
+      "PHP",
+      "Perl",
+      "Theme In WP",
+      "UTF-8",
+      "WordPress",
+      "WordPress Multisite",
+      "WordPress Stats",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "elevatu.ca",
     "title": "Elevatu Solutions",
     "business_name": "",
@@ -6506,35 +6538,6 @@
       "Schema Plugin",
       "Subversion",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "aideerd.ca",
-    "title": "Steven Maxwell Drug • Recognition Expert Consulting |",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 67,
-    "tech_spend": 2489,
-    "crawled_at": "2026-04-23T15:32:20.006413331Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Contact Form Plugin",
-      "EmbedPress",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Looker Studio",
-      "Google Maps",
-      "Google My Business",
-      "LiteSpeed",
-      "MaxCDN",
-      "PHP",
-      "Perl",
-      "Theme In WP",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite"
     ]
   }
 ]
