@@ -1,5 +1,38 @@
 [
   {
+    "domain": "nhassan.me",
+    "title": "Md. Nazmul Hasan Sarkar — Lead Software Engineer · Node.js, Go & AI SaaS",
+    "business_name": "",
+    "country": "",
+    "seo_score": 82,
+    "tech_spend": 21160,
+    "crawled_at": "2027-01-01T10:43:19.914626234Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon API Gateway",
+      "Astro",
+      "Calendly",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "Cloudflare Web Analytics",
+      "Content Delivery Network",
+      "DAV",
+      "Express",
+      "Fireblade",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "Python",
+      "Sanity",
+      "Tailwind CSS",
+      "University or College",
+      "Visual Studio"
+    ]
+  },
+  {
     "domain": "ghaimdevopsaws.com",
     "title": "Ghaim | AWS Saudi Arabia Region Launch Partner | AI & Cloud Excellence",
     "business_name": "Ghaim",
@@ -18199,39 +18232,6 @@
       "The Fresh",
       "UTF-8",
       "Umbler",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "fishjunkiesfishingchartersportcanaveral.com",
-    "title": "Port Canaveral Fishing Charters | Deep Sea & Inshore Trips",
-    "business_name": "Fish Junkies Fishing Charters",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 35042,
-    "crawled_at": "2026-05-17T05:55:44.314315082Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Amazon",
-      "Amazon API Gateway",
-      "Amazon CloudFront",
-      "Amazon Route 53",
-      "Apture Linking Platform",
-      "CloudFront",
-      "Content Delivery Network",
-      "DoubleClick Bid Manager",
-      "Fastly",
-      "GZIP Module",
-      "Heap",
-      "Hubspot",
-      "Line2",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Pleroma",
-      "QUIC",
-      "Stripe",
-      "Tailwind CSS",
-      "UTF-8",
       "YouTube"
     ]
   }

@@ -1,5 +1,116 @@
 [
   {
+    "domain": "talentcookbook.io",
+    "title": "talent cookbook - Home",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 60,
+    "tech_spend": 711,
+    "crawled_at": "2027-01-01T11:11:11.447141102Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "Twitter Ads",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "ardmoreglass.com",
+    "title": "Ardmore Glass Company - Residential & Commercial Glass Services",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 708,
+    "crawled_at": "2027-01-01T05:00:33.079402635Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "QUIC"
+    ]
+  },
+  {
+    "domain": "pjgrandview.com",
+    "title": "P.J. Grandview | Financial Advisor Ladysmith, BC",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 17268,
+    "crawled_at": "2027-01-01T04:12:21.748724777Z",
+    "technologies": [
+      "B12",
+      "Corporate Governance and Regulatory Compliance",
+      "DAV",
+      "Django",
+      "Fireblade",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "claimsroom.org",
+    "title": "Construction Management - ClaimsRoom - Home",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 77,
+    "tech_spend": 1108,
+    "crawled_at": "2026-12-31T18:37:15.89398693Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "Fancybox for WordPress",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "QUIC"
+    ]
+  },
+  {
+    "domain": "pretautofacile.ca",
+    "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
+    "business_name": "",
+    "country": "CAN",
+    "seo_score": 77,
+    "tech_spend": 17308,
+    "crawled_at": "2026-12-31T17:10:42.226087949Z",
+    "technologies": [
+      "AWS WAF Challenge",
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Instagram Follow Button",
+      "Perl",
+      "Twitter Ads",
+      "University or College",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "amyandnitesh.com",
     "title": "Amy & Nitesh - Home",
     "business_name": "",
@@ -298,31 +409,6 @@
       "Twitter Ads",
       "University or College",
       "YouTube"
-    ]
-  },
-  {
-    "domain": "ez-carloan.ca",
-    "title": "Car Loan Brokers Ottawa & Gatineau - Easy Car Loan",
-    "business_name": "",
-    "country": "CAN",
-    "seo_score": 77,
-    "tech_spend": 17308,
-    "crawled_at": "2026-12-29T15:28:15.400743738Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "Twitter Ads",
-      "University or College",
-      "reCAPTCHA"
     ]
   },
   {
@@ -7383,92 +7469,6 @@
       "Perl",
       "QUIC",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "talentcookbook.io",
-    "title": "talent cookbook - Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 60,
-    "tech_spend": 711,
-    "crawled_at": "2026-04-22T23:47:19.988737513Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google My Business",
-      "Instagram Follow Button",
-      "Perl",
-      "Twitter Ads",
-      "University or College",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "ardmoreglass.com",
-    "title": "Ardmore Glass Company - Residential & Commercial Glass Services",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 708,
-    "crawled_at": "2026-04-22T21:27:03.113241882Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "QUIC"
-    ]
-  },
-  {
-    "domain": "pjgrandview.com",
-    "title": "P.J. Grandview | Financial Advisor Ladysmith, BC",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 17268,
-    "crawled_at": "2026-04-22T21:11:20.021188584Z",
-    "technologies": [
-      "B12",
-      "Corporate Governance and Regulatory Compliance",
-      "DAV",
-      "Django",
-      "Fireblade",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google My Business",
-      "Perl",
-      "QUIC",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "claimsroom.org",
-    "title": "Construction Management - ClaimsRoom - Home",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 77,
-    "tech_spend": 1108,
-    "crawled_at": "2026-04-22T17:32:20.027384938Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "Fancybox for WordPress",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Analytics",
-      "Google Cloud DNS",
-      "Google Font API",
-      "QUIC"
     ]
   }
 ]
