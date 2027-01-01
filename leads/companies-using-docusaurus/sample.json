@@ -1,5 +1,54 @@
 [
   {
+    "domain": "gamerank.io",
+    "title": "GameRank",
+    "business_name": "",
+    "country": "",
+    "seo_score": 57,
+    "tech_spend": "",
+    "crawled_at": "2027-01-01T07:19:13.37788609Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Docusaurus",
+      "GZIP Module",
+      "Perl",
+      "Tailwind CSS",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
+    "domain": "teimurjan.dev",
+    "title": "Teimur Gasanov — Product-minded AI Engineer | Building 0→1",
+    "business_name": "",
+    "country": "KGZ",
+    "seo_score": 67,
+    "tech_spend": 3840,
+    "crawled_at": "2027-01-01T01:57:54.876192005Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Docusaurus",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Gravity",
+      "Imgix",
+      "InitiativeS",
+      "Microdata for Google Shopping",
+      "Next.js",
+      "Ntent",
+      "Python",
+      "Storyblocks",
+      "Svelte",
+      "Tailwind CSS",
+      "UTF-8",
+      "University or College",
+      "Vercel",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "wesngu28.com",
     "title": "Wesley Nguyen",
     "business_name": "",
@@ -12577,48 +12626,6 @@
       "Nginx",
       "Perl",
       "Telegram",
-      "YouTube"
-    ]
-  },
-  {
-    "domain": "eventinel.com",
-    "title": "Eventinel",
-    "business_name": "",
-    "country": "",
-    "seo_score": 35,
-    "tech_spend": "",
-    "crawled_at": "2026-04-28T13:32:20.010683576Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Docusaurus",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Nginx",
-      "Perl"
-    ]
-  },
-  {
-    "domain": "scaleinfinite.fr",
-    "title": "Scale Infinite | AI Managed, Self-Driving Cloud Applications with Kubernets and Docker Services",
-    "business_name": "Scale Infinite Private Limited",
-    "country": "",
-    "seo_score": 72,
-    "tech_spend": 3120,
-    "crawled_at": "2026-04-28T13:20:19.993475818Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Docusaurus",
-      "Fastly",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Related Website Sites",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "PHP",
-      "Perl",
-      "QUIC",
-      "UTF-8",
       "YouTube"
     ]
   }
