@@ -1,5 +1,26 @@
 [
   {
+    "domain": "realisat.com",
+    "title": "Realisat | Dancemusic from the heart of Europe",
+    "business_name": "realisat",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 1648,
+    "crawled_at": "2026-12-31T19:48:39.236194874Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Band Camp",
+      "Camp",
+      "CoreUI",
+      "Instagram Follow Button",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "Publii",
+      "WordPress SEO Structured Data Schema Plugin",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "spinme.ca",
     "title": "Panoramic Photography by Robert Schwartz - Google Street View Trusted",
     "business_name": "spinme.ca",
@@ -7822,45 +7843,6 @@
       "UTF-8",
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
-    ]
-  },
-  {
-    "domain": "greengasweekly.eu",
-    "title": "Green Gas Weekly - Regulatory Updates on Biomethane and Hydrogen",
-    "business_name": "Green Gas Weekly - Regulatory Updates on Biomethane and Hydrogen",
-    "country": "DEU",
-    "seo_score": 50,
-    "tech_spend": 7549,
-    "crawled_at": "2026-04-23T00:14:19.978309016Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "Fireblade",
-      "GZIP Module",
-      "Microdata for Google Shopping",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin"
-    ]
-  },
-  {
-    "domain": "realisat.com",
-    "title": "Realisat | Underground dancemusic from the heart of Europe",
-    "business_name": "realisat",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 1648,
-    "crawled_at": "2026-04-22T18:01:43.106754836Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Band Camp",
-      "Camp",
-      "CoreUI",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "Publii",
-      "WordPress SEO Structured Data Schema Plugin",
-      "YouTube"
     ]
   }
 ]

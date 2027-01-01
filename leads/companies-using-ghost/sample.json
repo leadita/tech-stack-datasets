@@ -1,5 +1,69 @@
 [
   {
+    "domain": "glowingbud.com",
+    "title": "eSIM Applications |eSIM Solutions Provider | B2C & B2B| Glowing Bud",
+    "business_name": "",
+    "country": "USA",
+    "seo_score": 82,
+    "tech_spend": 3088,
+    "crawled_at": "2027-01-01T04:00:16.561290425Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Amazon S3 CDN",
+      "ArvanCloud",
+      "Bulma",
+      "CDN JS",
+      "Cloudflare",
+      "Cloudflare CDN",
+      "ElementUI",
+      "Express",
+      "Ghost",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google My Business",
+      "Google Tag Manager",
+      "IcoMoon",
+      "Instagram Follow Button",
+      "LottieFiles",
+      "Microdata for Google Shopping",
+      "Nginx",
+      "PyjamaHR",
+      "QUIC",
+      "Storyblocks",
+      "Subversion",
+      "Twitter Ads",
+      "UTF-8",
+      "jQuery",
+      "jsDelivr",
+      "reCAPTCHA"
+    ]
+  },
+  {
+    "domain": "idrett.tv",
+    "title": "Knockout.no - Live Stream Boxing",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 3060,
+    "crawled_at": "2027-01-01T00:11:06.000872032Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "Ghost",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Stripe",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "soundhealingarts.net",
     "title": "Sound Healing Arts",
     "business_name": "",
@@ -311,30 +375,6 @@
       "Instagram Follow Button",
       "Microdata for Google Shopping",
       "Python",
-      "UTF-8",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "newsroom.no",
-    "title": "Knockout.no - Live Stream Boxing",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 3060,
-    "crawled_at": "2026-12-29T07:05:01.10765042Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "Ghost",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Stripe",
       "UTF-8",
       "jsDelivr"
     ]
@@ -13315,28 +13355,6 @@
       "UTF-8",
       "YouTube",
       "jQuery",
-      "jsDelivr"
-    ]
-  },
-  {
-    "domain": "miloszfalinski.com",
-    "title": "Milosz Falinski • Designer, entrepreneur, builder",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 660,
-    "crawled_at": "2026-05-07T02:11:19.991961942Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Apache",
-      "ArvanCloud",
-      "Express",
-      "Fontshare",
-      "Ghost",
-      "Microdata for Google Shopping",
-      "Twitter Ads",
-      "UTF-8",
-      "Ubuntu",
       "jsDelivr"
     ]
   }

@@ -1,5 +1,27 @@
 [
   {
+    "domain": "hardscrabble.net",
+    "title": "Hardscrabble",
+    "business_name": "",
+    "country": "",
+    "seo_score": 50,
+    "tech_spend": 759,
+    "crawled_at": "2027-01-01T11:21:11.789408624Z",
+    "technologies": [
+      "Alternate Protocol",
+      "Content Delivery Network",
+      "Fastly",
+      "Font Awesome",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google Related Website Sites",
+      "Jekyll",
+      "Mastodon",
+      "Micro.blog",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "roub.net",
     "title": "roub dot net | Paul Roub, mostly rarely blogging",
     "business_name": "",
@@ -7221,28 +7243,6 @@
       "Microdata for Google Shopping",
       "UTF-8",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "hardscrabble.net",
-    "title": "Hardscrabble",
-    "business_name": "",
-    "country": "",
-    "seo_score": 40,
-    "tech_spend": 759,
-    "crawled_at": "2026-04-22T23:50:20.003382753Z",
-    "technologies": [
-      "Alternate Protocol",
-      "Content Delivery Network",
-      "Fastly",
-      "Font Awesome",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google Related Website Sites",
-      "Jekyll",
-      "Mastodon",
-      "Micro.blog",
-      "UTF-8"
     ]
   }
 ]
