@@ -1,5 +1,38 @@
 [
   {
+    "domain": "snow.biz.id",
+    "title": "Yuki honey. ❄️🐝🍯 - WhatsApp channel",
+    "business_name": "",
+    "country": "",
+    "seo_score": 52,
+    "tech_spend": 116508,
+    "crawled_at": "2027-01-01T02:38:38.937310377Z",
+    "technologies": [
+      "Adyen",
+      "Amazon Advertising Sizmek Ad Suite",
+      "AppNexus Direct",
+      "Apture Linking Platform",
+      "Booking Affiliate",
+      "Cloudflare",
+      "Coming Soon Page",
+      "Content Delivery Network",
+      "DoubleClick Bid Manager",
+      "Facebook CDN",
+      "Fastly CDN",
+      "FormSubmit",
+      "Instagram Follow Button",
+      "Jetpack Site Accelerator",
+      "NFOrce Internet",
+      "PHP",
+      "PWA",
+      "Pantheon",
+      "QUIC",
+      "Salesforce Hosted",
+      "Workday",
+      "YouTube"
+    ]
+  },
+  {
     "domain": "auc.care",
     "title": "American University of the Caribbean School of Medicine | AUC",
     "business_name": "",
@@ -7992,40 +8025,6 @@
       "YouTube",
       "eLand",
       "jQuery"
-    ]
-  },
-  {
-    "domain": "snow.biz.id",
-    "title": "Yuki honey. ❄️🐝🍯 - WhatsApp channel",
-    "business_name": "",
-    "country": "",
-    "seo_score": 52,
-    "tech_spend": 123568,
-    "crawled_at": "2026-04-22T20:38:19.990475928Z",
-    "technologies": [
-      "Adyen",
-      "Amazon",
-      "Amazon Advertising Sizmek Ad Suite",
-      "AppNexus Direct",
-      "Apture Linking Platform",
-      "Booking Affiliate",
-      "Cloudflare",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "DoubleClick Bid Manager",
-      "Facebook CDN",
-      "Fastly CDN",
-      "Fireblade",
-      "FormSubmit",
-      "Instagram Follow Button",
-      "Jetpack Site Accelerator",
-      "PHP",
-      "PWA",
-      "Pantheon",
-      "QUIC",
-      "Salesforce Hosted",
-      "Workday",
-      "YouTube"
     ]
   }
 ]
