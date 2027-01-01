@@ -1,5 +1,20 @@
 [
   {
+    "domain": "priverv.eu",
+    "title": "Vi skaber og driver internetvirksomheder ⁃ Priverv",
+    "business_name": "",
+    "country": "DNK",
+    "seo_score": 77,
+    "tech_spend": 360,
+    "crawled_at": "2027-01-01T07:59:13.577384864Z",
+    "technologies": [
+      "Apache",
+      "Better Stack",
+      "LinkedIn Insights",
+      "LinkedIn Pixel"
+    ]
+  },
+  {
     "domain": "midstatedesignandbranding.com",
     "title": "MidState Design - Contemporary WordPress Design",
     "business_name": "MidState Design",
@@ -1196,21 +1211,6 @@
       "YouTube",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "priverv.dk",
-    "title": "Vi skaber og driver internetvirksomheder ⁃ Priverv",
-    "business_name": "",
-    "country": "DNK",
-    "seo_score": 67,
-    "tech_spend": 360,
-    "crawled_at": "2026-10-21T23:23:05.155982688Z",
-    "technologies": [
-      "Apache",
-      "Better Stack",
-      "LinkedIn Insights",
-      "LinkedIn Pixel"
     ]
   },
   {
@@ -4733,26 +4733,6 @@
       "UTF-8",
       "Vercel",
       "shadcn ui"
-    ]
-  },
-  {
-    "domain": "rills.ai",
-    "title": "Rills | Supervised AI Workflow Automation",
-    "business_name": "Rills",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 600,
-    "crawled_at": "2026-04-22T20:29:19.989050437Z",
-    "technologies": [
-      "Better Stack",
-      "Content Delivery Network",
-      "Microdata for Google Shopping",
-      "Next.js",
-      "Python",
-      "Radix UI",
-      "Tailwind CSS",
-      "UTF-8",
-      "Vercel"
     ]
   }
 ]
