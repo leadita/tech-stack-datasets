@@ -1,5 +1,32 @@
 [
   {
+    "domain": "experiancemor.com",
+    "title": "Premium Roofing With A Twist | Protect Your Home With MOR+",
+    "business_name": "MOR+",
+    "country": "ZAF",
+    "seo_score": 77,
+    "tech_spend": 16980,
+    "crawled_at": "2027-01-01T04:41:16.455361847Z",
+    "technologies": [
+      "Cloudflare",
+      "Fireblade",
+      "GZIP Module",
+      "Google My Business",
+      "Investor Relations",
+      "Microdata for Google Shopping",
+      "NFOrce Internet",
+      "Next.js",
+      "Paperform",
+      "Pleroma",
+      "QUIC",
+      "Radix UI",
+      "Tailwind CSS",
+      "Thank You",
+      "UTF-8",
+      "shadcn ui"
+    ]
+  },
+  {
     "domain": "payup.wtf",
     "title": "#PayUp",
     "business_name": "",
@@ -11424,33 +11451,6 @@
       "UTF-8",
       "University or College",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "experiencemor.com",
-    "title": "Premium Roofing With A Twist | Protect Your Home With MOR+",
-    "business_name": "MOR+",
-    "country": "ZAF",
-    "seo_score": 82,
-    "tech_spend": 16980,
-    "crawled_at": "2026-09-15T15:02:38.116048446Z",
-    "technologies": [
-      "Cloudflare",
-      "Fireblade",
-      "GZIP Module",
-      "Google My Business",
-      "Investor Relations",
-      "Microdata for Google Shopping",
-      "NFOrce Internet",
-      "Next.js",
-      "Paperform",
-      "Pleroma",
-      "QUIC",
-      "Radix UI",
-      "Tailwind CSS",
-      "Thank You",
-      "UTF-8",
-      "shadcn ui"
     ]
   },
   {
