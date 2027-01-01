@@ -1,5 +1,22 @@
 [
   {
+    "domain": "esgdatasources.com",
+    "title": "ESG Data Sources - A Curated List with Data Sources for ESG Insights",
+    "business_name": "",
+    "country": "",
+    "seo_score": 30,
+    "tech_spend": "",
+    "crawled_at": "2027-01-01T12:24:00.329873296Z",
+    "technologies": [
+      "Algolia",
+      "Content Delivery Network",
+      "Netlify",
+      "Parcel",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "environmentalfair.org",
     "title": "Environmental Fair - Lac Qui Parle Soil And Water Conservation District",
     "business_name": "",
@@ -21928,53 +21945,6 @@
       "Smart App Banner",
       "Tailwind CSS",
       "UTF-8"
-    ]
-  },
-  {
-    "domain": "khanbrothersfan.com",
-    "title": "Khan Brothers Fan",
-    "business_name": "",
-    "country": "BGD",
-    "seo_score": 60,
-    "tech_spend": 1203,
-    "crawled_at": "2026-10-07T16:53:08.284322513Z",
-    "technologies": [
-      "Algolia",
-      "Alternate Protocol",
-      "AutoComplete",
-      "Automattic",
-      "Contact Form Plugin",
-      "EmbedPress",
-      "Facebook Conversion Tracking",
-      "Facebook Login",
-      "Facebook Messenger Platform",
-      "Facebook Pixel",
-      "Facebook Reseller",
-      "Facebook Tag API",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Google Related Website Sites",
-      "Instagram Follow Button",
-      "Jetpack",
-      "LiteSpeed",
-      "LottieFiles",
-      "PHP",
-      "QUIC",
-      "Theme In WP",
-      "Twitter Ads",
-      "UTF-8",
-      "Variation Swatches for WooCommerce",
-      "Vector Internet Services",
-      "Woo Themes",
-      "WooCommerce",
-      "WooCommerce Checkout",
-      "WordPress",
-      "WordPress Multisite",
-      "WordPress Stats",
-      "eLand",
-      "jQuery",
-      "jsDelivr"
     ]
   }
 ]
