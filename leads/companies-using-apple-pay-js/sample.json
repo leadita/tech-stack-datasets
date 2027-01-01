@@ -11659,34 +11659,5 @@
       "jQuery",
       "reCAPTCHA"
     ]
-  },
-  {
-    "domain": "youngrich.co",
-    "title": "www.youngrich.co",
-    "business_name": "",
-    "country": "",
-    "seo_score": 67,
-    "tech_spend": 79168,
-    "crawled_at": "2026-04-22T21:19:06.681152147Z",
-    "technologies": [
-      "17TRACK",
-      "Alternate Protocol",
-      "Apple Pay JS",
-      "Aruba",
-      "Cart.com",
-      "Cloudflare",
-      "ETranslate",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Microdata for Google Shopping",
-      "QUIC",
-      "Subversion",
-      "UTF-8",
-      "WhatsApp Sharing",
-      "YouTube",
-      "eLand",
-      "jQuery"
-    ]
   }
 ]
