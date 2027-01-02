@@ -5068,47 +5068,5 @@
       "WordPress SEO Structured Data Schema Plugin",
       "eLand"
     ]
-  },
-  {
-    "domain": "wheelswanted.com",
-    "title": "WheelsWanted.com | The World’s Largest Auto Broker - Sell or Buy Cars Easily",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 82,
-    "tech_spend": 15976,
-    "crawled_at": "2026-04-23T02:50:20.009346731Z",
-    "technologies": [
-      "AWS WAF Challenge",
-      "Alternate Protocol",
-      "Amazon CloudFront",
-      "Amazon S3 CDN",
-      "CDN JS",
-      "CloudFront",
-      "Cloudflare",
-      "Cloudflare CDN",
-      "Content Delivery Network",
-      "Edmunds",
-      "EmbedPress",
-      "Font Awesome",
-      "Google Analytics",
-      "Google Tag Manager",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "LiteSpeed",
-      "Microdata for Google Shopping",
-      "Nginx",
-      "PHP",
-      "QUIC",
-      "Storyblocks",
-      "Tailwind CSS",
-      "Theme In WP",
-      "Thumbor",
-      "Twitter Ads",
-      "UTF-8",
-      "WordPress",
-      "WordPress Multisite",
-      "jQuery",
-      "jsDelivr"
-    ]
   }
 ]

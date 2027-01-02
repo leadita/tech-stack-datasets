@@ -9606,23 +9606,5 @@
       "Wangsu",
       "Website Tonight"
     ]
-  },
-  {
-    "domain": "nelsonautomechanic.com",
-    "title": "Nelson Auto Mechanic Services",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 12003,
-    "crawled_at": "2026-04-23T08:24:07.726406642Z",
-    "technologies": [
-      "Bulma",
-      "DealerInspire",
-      "GZIP Module",
-      "Google Cloud DNS",
-      "Google Font API",
-      "Nginx",
-      "Tailwind CSS"
-    ]
   }
 ]
