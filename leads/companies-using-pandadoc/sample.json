@@ -1,5 +1,26 @@
 [
   {
+    "domain": "alexeiciobanu.com",
+    "title": "Alexei Ciobanu — Product Leader",
+    "business_name": "",
+    "country": "DEU",
+    "seo_score": 92,
+    "tech_spend": 5428,
+    "crawled_at": "2027-01-02T15:53:08.406067447Z",
+    "technologies": [
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Microdata for Google Shopping",
+      "PandaDoc",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "ellelavon.com",
     "title": "Elle Lavon | Men's Personal Stylist",
     "business_name": "",
