@@ -1,5 +1,25 @@
 [
   {
+    "domain": "bluelakesearch.com",
+    "title": "Blue Lake Search | Home | Grand Rapids IT Staffing Services",
+    "business_name": "",
+    "country": "",
+    "seo_score": 62,
+    "tech_spend": 2268,
+    "crawled_at": "2027-01-02T09:13:00.323971447Z",
+    "technologies": [
+      "B12",
+      "DAV",
+      "Django",
+      "GZIP Module",
+      "GitHub Hosting",
+      "Google My Business",
+      "Perl",
+      "QUIC",
+      "reCAPTCHA"
+    ]
+  },
+  {
     "domain": "talentcookbook.io",
     "title": "talent cookbook - Home",
     "business_name": "",
@@ -7448,26 +7468,6 @@
       "Vector Internet Services",
       "Yandex Hosting",
       "Yandex Metrika",
-      "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "bluelakesearch.com",
-    "title": "Blue Lake Search | Home | Grand Rapids IT Staffing Services",
-    "business_name": "",
-    "country": "",
-    "seo_score": 57,
-    "tech_spend": 708,
-    "crawled_at": "2026-04-23T08:05:58.789111001Z",
-    "technologies": [
-      "B12",
-      "DAV",
-      "Django",
-      "GZIP Module",
-      "GitHub Hosting",
-      "Google My Business",
-      "Perl",
-      "QUIC",
       "reCAPTCHA"
     ]
   }
