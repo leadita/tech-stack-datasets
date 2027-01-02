@@ -1,5 +1,19 @@
 [
   {
+    "domain": "vega76.cz",
+    "title": "Vega's card",
+    "business_name": "",
+    "country": "",
+    "seo_score": 45,
+    "tech_spend": "",
+    "crawled_at": "2027-01-02T06:30:42.263693998Z",
+    "technologies": [
+      "Bitwarden Passwordless",
+      "GitHub Hosting",
+      "UTF-8"
+    ]
+  },
+  {
     "domain": "ubuntu-ideas.com",
     "title": "UbuntuIdeas | 303 Self-Hosted Apps & Guides",
     "business_name": "",
@@ -18820,39 +18834,6 @@
       "UTF-8",
       "University or College",
       "Vercel"
-    ]
-  },
-  {
-    "domain": "lemmybefree.net",
-    "title": "LemmyBeFree - A chill, relatively pro-freedom of speech and laxist instance. That doesn't mean you can do whatever you want though! We fight censorship.",
-    "business_name": "",
-    "country": "USA",
-    "seo_score": 72,
-    "tech_spend": 4005,
-    "crawled_at": "2026-04-24T03:53:19.993646344Z",
-    "technologies": [
-      "Adult Content",
-      "Alternate Protocol",
-      "Amazon WAF Blocked",
-      "App Store",
-      "Apture Linking Platform",
-      "Bitwarden Passwordless",
-      "Corporate Governance and Regulatory Compliance",
-      "DAV",
-      "Express",
-      "GZIP Module",
-      "Giphy",
-      "GitHub Hosting",
-      "Idaq",
-      "NFOrce Internet",
-      "Nginx",
-      "Perl",
-      "Sapper",
-      "Tailwind CSS",
-      "UTF-8",
-      "WordPress",
-      "Yahoo Image CDN",
-      "YouTube"
     ]
   }
 ]

@@ -1,5 +1,38 @@
 [
   {
+    "domain": "anvil.so",
+    "title": "Engineering & Construction Inspections | Drone-Based 3D Solutions for Smarter Workflows - Anvil Labs",
+    "business_name": "",
+    "country": "",
+    "seo_score": 67,
+    "tech_spend": 33028,
+    "crawled_at": "2027-01-02T04:29:27.493055581Z",
+    "technologies": [
+      "AJAX Libraries API",
+      "Amazon",
+      "Amazon CloudFront",
+      "Apture Linking Platform",
+      "Auth0",
+      "CloudFront",
+      "Cloudflare",
+      "Content Delivery Network",
+      "Fireblade",
+      "GZIP Module",
+      "Google",
+      "Google Analytics",
+      "Google Cloud DNS",
+      "Google Font API",
+      "Google Related Website Sites",
+      "Google Tag Manager",
+      "HubSpot Conversations",
+      "Hubspot",
+      "IcoMoon",
+      "Tailwind CSS",
+      "UTF-8",
+      "WF Cookie Consent"
+    ]
+  },
+  {
     "domain": "aestheticuniversity.com",
     "title": "Aesthetic University - Aesthetic University",
     "business_name": "",
@@ -22049,35 +22082,6 @@
       "eLand",
       "jQuery",
       "jsDelivr"
-    ]
-  },
-  {
-    "domain": "teachyourai.ai",
-    "title": "Businezz X - Webflow Ecommerce website template",
-    "business_name": "",
-    "country": "",
-    "seo_score": 62,
-    "tech_spend": 20283,
-    "crawled_at": "2026-04-27T04:53:19.989505942Z",
-    "technologies": [
-      "Amazon",
-      "Amazon CloudFront",
-      "Auth0",
-      "CloudFront",
-      "Coming Soon Page",
-      "Content Delivery Network",
-      "DAV",
-      "Endis",
-      "GZIP Module",
-      "IcoMoon",
-      "Instagram Follow Button",
-      "Tailwind CSS",
-      "Twitter Ads",
-      "UTF-8",
-      "Vercel",
-      "WF Cookie Consent",
-      "Webflow",
-      "YouTube"
     ]
   }
 ]
