@@ -1,5 +1,29 @@
 [
   {
+    "domain": "boksing.tv",
+    "title": "Knockout.no - Live Stream Boxing",
+    "business_name": "",
+    "country": "",
+    "seo_score": 77,
+    "tech_spend": 3060,
+    "crawled_at": "2027-01-01T17:34:09.067264091Z",
+    "technologies": [
+      "Alternate Protocol",
+      "ArvanCloud",
+      "Content Delivery Network",
+      "Fastly",
+      "GZIP Module",
+      "Ghost",
+      "Google Analytics",
+      "Google Tag Manager",
+      "Microdata for Google Shopping",
+      "OpenResty",
+      "Stripe",
+      "UTF-8",
+      "jsDelivr"
+    ]
+  },
+  {
     "domain": "glowingbud.com",
     "title": "eSIM Applications |eSIM Solutions Provider | B2C & B2B| Glowing Bud",
     "business_name": "",
@@ -37,30 +61,6 @@
       "jQuery",
       "jsDelivr",
       "reCAPTCHA"
-    ]
-  },
-  {
-    "domain": "idrett.tv",
-    "title": "Knockout.no - Live Stream Boxing",
-    "business_name": "",
-    "country": "",
-    "seo_score": 77,
-    "tech_spend": 3060,
-    "crawled_at": "2027-01-01T00:11:06.000872032Z",
-    "technologies": [
-      "Alternate Protocol",
-      "ArvanCloud",
-      "Content Delivery Network",
-      "Fastly",
-      "GZIP Module",
-      "Ghost",
-      "Google Analytics",
-      "Google Tag Manager",
-      "Microdata for Google Shopping",
-      "OpenResty",
-      "Stripe",
-      "UTF-8",
-      "jsDelivr"
     ]
   },
   {
